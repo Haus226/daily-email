@@ -48244,3 +48244,36 @@ INFO     2026-11-29 14:01:38 [scraper.py:171] 🔗 [HN #10] URL: https://adamgre
 INFO     2026-11-29 14:01:38 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-11-29 14:01:38 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-11-29 18:33:12 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-11-29 18:33:12 [scraper.py:170] 📥 [HN #1] TrojanMaxxing: One-shotting VLM backdoors with weight-space programming
+INFO     2026-11-29 18:33:12 [scraper.py:171] 🔗 [HN #1] URL: https://arxiv.org/abs/2611.27425
+INFO     2026-11-29 18:33:12 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-11-29 18:33:13 [scraper.py:170] 📥 [HN #2] If you want failover to work well, use it often
+INFO     2026-11-29 18:33:13 [scraper.py:171] 🔗 [HN #2] URL: https://bencane.com/posts/2026-11-25-failover-often/
+INFO     2026-11-29 18:33:13 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-11-29 18:33:13 [scraper.py:170] 📥 [HN #3] Microplastics in Household Dust
+INFO     2026-11-29 18:33:13 [scraper.py:171] 🔗 [HN #3] URL: https://idw-online.de/en/news881452
+INFO     2026-11-29 18:33:13 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-11-29 18:33:13 [scraper.py:170] 📥 [HN #4] Nearly 2B credentials exposed in a publicly accessible database
+INFO     2026-11-29 18:33:13 [scraper.py:171] 🔗 [HN #4] URL: https://www.expressvpn.com/research/2billion-credentials-exposed
+INFO     2026-11-29 18:33:13 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-11-29 18:33:13 [scraper.py:170] 📥 [HN #5] Google Antigravity ACP using "custom-agent" consumes 4x quota per token
+INFO     2026-11-29 18:33:13 [scraper.py:171] 🔗 [HN #5] URL: https://github.com/google-antigravity/antigravity-cli/issues/1890
+INFO     2026-11-29 18:33:13 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-11-29 18:33:13 [scraper.py:170] 📥 [HN #6] Borland's DOS compilers, rebuilt from their own binaries
+INFO     2026-11-29 18:33:13 [scraper.py:171] 🔗 [HN #6] URL: https://github.com/abedegno/borland-reborn
+INFO     2026-11-29 18:33:13 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-11-29 18:33:13 [scraper.py:170] 📥 [HN #7] Salesforce: Turning a Freescale Dev Board into a Macintosh
+INFO     2026-11-29 18:33:13 [scraper.py:171] 🔗 [HN #7] URL: https://bbenchoff.com/pages/Salesforce.html
+INFO     2026-11-29 18:33:13 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-11-29 18:33:14 [scraper.py:170] 📥 [HN #8] An exhaustive review of design tool hover areas
+INFO     2026-11-29 18:33:14 [scraper.py:171] 🔗 [HN #8] URL: https://tldraw.dev/blog/a-review-of-design-tool-hover-areas
+INFO     2026-11-29 18:33:14 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-11-29 18:33:14 [scraper.py:170] 📥 [HN #9] Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege
+INFO     2026-11-29 18:33:14 [scraper.py:171] 🔗 [HN #9] URL: https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/
+INFO     2026-11-29 18:33:14 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-11-29 18:33:14 [scraper.py:170] 📥 [HN #10] Your family should have a shared two-factor authentication code
+INFO     2026-11-29 18:33:14 [scraper.py:171] 🔗 [HN #10] URL: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/
+INFO     2026-11-29 18:33:14 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-11-29 18:33:14 [scraper.py:178] 🎉 [HN] All done.
+
