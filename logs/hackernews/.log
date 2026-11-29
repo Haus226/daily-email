@@ -48178,3 +48178,36 @@ INFO     2026-11-28 17:59:41 [scraper.py:171] 🔗 [HN #10] URL: https://www.qua
 INFO     2026-11-28 17:59:41 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-11-28 17:59:41 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-11-29 07:00:09 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-11-29 07:00:10 [scraper.py:170] 📥 [HN #1] Attention Kmart shoppers – music played over the store PA
+INFO     2026-11-29 07:00:10 [scraper.py:171] 🔗 [HN #1] URL: https://www.attentionshoppers.net/
+INFO     2026-11-29 07:00:10 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-11-29 07:00:10 [scraper.py:170] 📥 [HN #2] Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]
+INFO     2026-11-29 07:00:10 [scraper.py:171] 🔗 [HN #2] URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf
+INFO     2026-11-29 07:00:10 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-11-29 07:00:10 [scraper.py:170] 📥 [HN #3] Optimizing Rustc's next trait solver
+INFO     2026-11-29 07:00:10 [scraper.py:171] 🔗 [HN #3] URL: https://donsz.nl/blog/optimizing-rustcs-next-trait-solver
+INFO     2026-11-29 07:00:10 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-11-29 07:00:10 [scraper.py:170] 📥 [HN #4] PocketBase has moved off GitHub
+INFO     2026-11-29 07:00:10 [scraper.py:171] 🔗 [HN #4] URL: https://github.com/pocketbase/pocketbase/issues/7872
+INFO     2026-11-29 07:00:10 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-11-29 07:00:11 [scraper.py:170] 📥 [HN #5] Show HN: I made a tiny live replica of SFO
+INFO     2026-11-29 07:00:11 [scraper.py:171] 🔗 [HN #5] URL: https://tinysfo.com/
+INFO     2026-11-29 07:00:11 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-11-29 07:00:11 [scraper.py:170] 📥 [HN #6] The importance of understanding what the fuck is going on
+INFO     2026-11-29 07:00:11 [scraper.py:171] 🔗 [HN #6] URL: https://blog.jsbarretto.com/post/understanding
+INFO     2026-11-29 07:00:11 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-11-29 07:00:11 [scraper.py:170] 📥 [HN #7] Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan
+INFO     2026-11-29 07:00:11 [scraper.py:171] 🔗 [HN #7] URL: https://adamgreenough.net/blog/wordpress-php-versions/
+INFO     2026-11-29 07:00:11 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-11-29 07:00:11 [scraper.py:170] 📥 [HN #8] Show HN: RK3588 QEMU emulator running unmodified Armbian images
+INFO     2026-11-29 07:00:11 [scraper.py:171] 🔗 [HN #8] URL: https://github.com/petabyt/clanker-rkqemu
+INFO     2026-11-29 07:00:11 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-11-29 07:00:11 [scraper.py:170] 📥 [HN #9] People who refuse to let their gadgets die
+INFO     2026-11-29 07:00:11 [scraper.py:171] 🔗 [HN #9] URL: https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/
+INFO     2026-11-29 07:00:11 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-11-29 07:00:11 [scraper.py:170] 📥 [HN #10] Gmail "Send as" ends January 2027
+INFO     2026-11-29 07:00:11 [scraper.py:171] 🔗 [HN #10] URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing
+INFO     2026-11-29 07:00:11 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-11-29 07:00:11 [scraper.py:178] 🎉 [HN] All done.
+
