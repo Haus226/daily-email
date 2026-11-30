@@ -48277,3 +48277,36 @@ INFO     2026-11-29 18:33:14 [scraper.py:171] 🔗 [HN #10] URL: https://shkspr.
 INFO     2026-11-29 18:33:14 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-11-29 18:33:14 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-11-30 07:48:29 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-11-30 07:48:29 [scraper.py:170] 📥 [HN #1] Sudoku's Hidden Rule
+INFO     2026-11-30 07:48:29 [scraper.py:171] 🔗 [HN #1] URL: https://cyrusjavan.com/posts/solving-with-uniqueness/
+INFO     2026-11-30 07:48:29 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-11-30 07:48:29 [scraper.py:170] 📥 [HN #2] The state of Rust allocators in 2026: stabilised
+INFO     2026-11-30 07:48:29 [scraper.py:171] 🔗 [HN #2] URL: https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/
+INFO     2026-11-30 07:48:29 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-11-30 07:48:29 [scraper.py:170] 📥 [HN #3] Claude and I found a dwarf planet candidate
+INFO     2026-11-30 07:48:29 [scraper.py:171] 🔗 [HN #3] URL: https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate
+INFO     2026-11-30 07:48:29 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-11-30 07:48:29 [scraper.py:170] 📥 [HN #4] Post-quantum encryption adoption
+INFO     2026-11-30 07:48:29 [scraper.py:171] 🔗 [HN #4] URL: https://radar.cloudflare.com/post-quantum
+INFO     2026-11-30 07:48:29 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-11-30 07:48:30 [scraper.py:170] 📥 [HN #5] Ozempic indirectly boosts fertility, causing surprise pregnancies
+INFO     2026-11-30 07:48:30 [scraper.py:171] 🔗 [HN #5] URL: https://health.clevelandclinic.org/ozempic-babies
+INFO     2026-11-30 07:48:30 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-11-30 07:48:30 [scraper.py:170] 📥 [HN #6] If you want failover to work well, use it often
+INFO     2026-11-30 07:48:30 [scraper.py:171] 🔗 [HN #6] URL: https://bencane.com/posts/2026-11-25-failover-often/
+INFO     2026-11-30 07:48:30 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-11-30 07:48:30 [scraper.py:170] 📥 [HN #7] Self-hosted software development factory
+INFO     2026-11-30 07:48:30 [scraper.py:171] 🔗 [HN #7] URL: https://kudmitry.com/articles/self-hosted-software-development-factory/
+INFO     2026-11-30 07:48:30 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-11-30 07:48:30 [scraper.py:170] 📥 [HN #8] Cyanobacterium can adapt to simulated Martian conditions
+INFO     2026-11-30 07:48:30 [scraper.py:171] 🔗 [HN #8] URL: https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/
+INFO     2026-11-30 07:48:30 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-11-30 07:48:30 [scraper.py:170] 📥 [HN #9] Lessons from Charlie Munger's Harvard School Commencement Speech
+INFO     2026-11-30 07:48:30 [scraper.py:171] 🔗 [HN #9] URL: https://www.umr.io/blog/charlie-munger-harvard-speech
+INFO     2026-11-30 07:48:30 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-11-30 07:48:30 [scraper.py:170] 📥 [HN #10] Historic Great Lakes Bulker Departs for Boneyard
+INFO     2026-11-30 07:48:30 [scraper.py:171] 🔗 [HN #10] URL: https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard
+INFO     2026-11-30 07:48:30 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-11-30 07:48:30 [scraper.py:178] 🎉 [HN] All done.
+
