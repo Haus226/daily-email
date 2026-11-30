@@ -24640,3 +24640,24 @@ INFO     2026-11-30 16:43:19 [scraper.py:154] ✅ [EO] Successfully fetched.
 
 INFO     2026-11-30 16:43:19 [scraper.py:154] ✅ [EO] Successfully fetched.
 
+INFO     2026-11-30 23:09:25 [scraper.py:111] 🚀 [EO] Starting to fetch Earth Observatory Image of the Day
+INFO     2026-11-30 23:09:26 [scraper.py:76] 🚀 [EO] Starting to fetch LLM Summary
+INFO     2026-11-30 23:09:26 [scraper.py:97] 🤖 [EO] LLM Summary fetched successfully: No summary available
+INFO     2026-11-30 23:09:26 [scraper.py:133] 📥 [EO] Title: Alpenglow Bathes Himalayas in Gold
+INFO     2026-11-30 23:09:26 [scraper.py:134] 🖼️ [EO] Image URL: https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg?fit=clip&w=300&h=200
+INFO     2026-11-30 23:09:26 [scraper.py:154] ✅ [EO] Successfully fetched.
+
+INFO     2026-11-30 23:09:26 [scraper.py:111] 🚀 [EO] Starting to fetch Earth Observatory Image of the Day
+INFO     2026-11-30 23:09:26 [scraper.py:111] 🚀 [EO] Starting to fetch Earth Observatory Image of the Day
+INFO     2026-11-30 23:09:26 [scraper.py:76] 🚀 [EO] Starting to fetch LLM Summary
+INFO     2026-11-30 23:09:26 [scraper.py:76] 🚀 [EO] Starting to fetch LLM Summary
+INFO     2026-11-30 23:09:27 [scraper.py:97] 🤖 [EO] LLM Summary fetched successfully: No summary available
+INFO     2026-11-30 23:09:27 [scraper.py:97] 🤖 [EO] LLM Summary fetched successfully: No summary available
+INFO     2026-11-30 23:09:27 [scraper.py:133] 📥 [EO] Title: Alpenglow Bathes Himalayas in Gold
+INFO     2026-11-30 23:09:27 [scraper.py:133] 📥 [EO] Title: Alpenglow Bathes Himalayas in Gold
+INFO     2026-11-30 23:09:27 [scraper.py:134] 🖼️ [EO] Image URL: https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg?fit=clip&w=300&h=200
+INFO     2026-11-30 23:09:27 [scraper.py:134] 🖼️ [EO] Image URL: https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg?fit=clip&w=300&h=200
+INFO     2026-11-30 23:09:27 [scraper.py:154] ✅ [EO] Successfully fetched.
+
+INFO     2026-11-30 23:09:27 [scraper.py:154] ✅ [EO] Successfully fetched.
+

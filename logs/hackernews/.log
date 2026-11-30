@@ -48343,3 +48343,36 @@ INFO     2026-11-30 16:43:20 [scraper.py:171] 🔗 [HN #10] URL: https://techxpl
 INFO     2026-11-30 16:43:20 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-11-30 16:43:20 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-11-30 23:09:26 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-11-30 23:09:26 [scraper.py:170] 📥 [HN #1] CrowdGPT – A Collaboratively Trained AI
+INFO     2026-11-30 23:09:26 [scraper.py:171] 🔗 [HN #1] URL: https://www.crowdgpt.net/
+INFO     2026-11-30 23:09:26 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-11-30 23:09:26 [scraper.py:170] 📥 [HN #2] Cryptanalytic result from Anthropic: paper title leaked
+INFO     2026-11-30 23:09:26 [scraper.py:171] 🔗 [HN #2] URL: https://twitter.com/justalexoki/status/2127397764250456277
+INFO     2026-11-30 23:09:26 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-11-30 23:09:27 [scraper.py:170] 📥 [HN #3] Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)
+INFO     2026-11-30 23:09:27 [scraper.py:171] 🔗 [HN #3] URL: https://cirg.org/statements/1/?dedupe
+INFO     2026-11-30 23:09:27 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-11-30 23:09:27 [scraper.py:170] 📥 [HN #4] Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs
+INFO     2026-11-30 23:09:27 [scraper.py:171] 🔗 [HN #4] URL: https://github.com/QuixiAI/nvdriver
+INFO     2026-11-30 23:09:27 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-11-30 23:09:27 [scraper.py:170] 📥 [HN #5] Usb2shell: Root on Linux from a USB Plug-In
+INFO     2026-11-30 23:09:27 [scraper.py:171] 🔗 [HN #5] URL: https://usb2shell.com/
+INFO     2026-11-30 23:09:27 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-11-30 23:09:27 [scraper.py:170] 📥 [HN #6] Quantum Quasi-polynomial algorithms for lattice problems
+INFO     2026-11-30 23:09:27 [scraper.py:171] 🔗 [HN #6] URL: https://scottaaronson.blog/?p=10405
+INFO     2026-11-30 23:09:27 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-11-30 23:09:27 [scraper.py:170] 📥 [HN #7] Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]
+INFO     2026-11-30 23:09:27 [scraper.py:171] 🔗 [HN #7] URL: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf
+INFO     2026-11-30 23:09:27 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-11-30 23:09:28 [scraper.py:170] 📥 [HN #8] Behringer shuts down its German development center after 37 Years
+INFO     2026-11-30 23:09:28 [scraper.py:171] 🔗 [HN #8] URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html
+INFO     2026-11-30 23:09:28 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-11-30 23:09:28 [scraper.py:170] 📥 [HN #9] I built an LLM where Gemini 4 wrote the initial weights as code
+INFO     2026-11-30 23:09:28 [scraper.py:171] 🔗 [HN #9] URL: https://weights-as-code.pages.dev/
+INFO     2026-11-30 23:09:28 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-11-30 23:09:28 [scraper.py:170] 📥 [HN #10] We Must Pace the Frontier, Part 2
+INFO     2026-11-30 23:09:28 [scraper.py:171] 🔗 [HN #10] URL: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+INFO     2026-11-30 23:09:28 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-11-30 23:09:28 [scraper.py:178] 🎉 [HN] All done.
+
