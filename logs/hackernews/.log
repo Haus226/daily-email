@@ -48409,3 +48409,36 @@ INFO     2026-12-01 15:42:32 [scraper.py:171] 🔗 [HN #10] URL: https://www.bag
 INFO     2026-12-01 15:42:32 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-01 15:42:32 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-01 23:37:18 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-01 23:37:18 [scraper.py:170] 📥 [HN #1] Warren Buffett has died
+INFO     2026-12-01 23:37:18 [scraper.py:171] 🔗 [HN #1] URL: https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html
+INFO     2026-12-01 23:37:18 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-01 23:37:19 [scraper.py:170] 📥 [HN #2] Amazon Ergo: A fast, cost-effective open-weights model
+INFO     2026-12-01 23:37:19 [scraper.py:171] 🔗 [HN #2] URL: https://www.aboutamazon.com/amazon-ergo
+INFO     2026-12-01 23:37:19 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-01 23:37:19 [scraper.py:170] 📥 [HN #3] Advent of Code 2026
+INFO     2026-12-01 23:37:19 [scraper.py:171] 🔗 [HN #3] URL: https://adventofcode.com/
+INFO     2026-12-01 23:37:19 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-01 23:37:19 [scraper.py:170] 📥 [HN #4] ATProto's private data protocol is now in beta
+INFO     2026-12-01 23:37:19 [scraper.py:171] 🔗 [HN #4] URL: https://atproto.com/blog/the-spaces-public-beta-is-now-live
+INFO     2026-12-01 23:37:19 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-01 23:37:19 [scraper.py:170] 📥 [HN #5] Bacteria linked to inflammatory bowel disease identified with help from gamers
+INFO     2026-12-01 23:37:19 [scraper.py:171] 🔗 [HN #5] URL: https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers
+INFO     2026-12-01 23:37:19 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-01 23:37:19 [scraper.py:170] 📥 [HN #6] Ty 1.0: Fast Python type checker and language server
+INFO     2026-12-01 23:37:19 [scraper.py:171] 🔗 [HN #6] URL: https://astral.sh/blog/ty-1.0
+INFO     2026-12-01 23:37:19 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-01 23:37:19 [scraper.py:170] 📥 [HN #7] Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)
+INFO     2026-12-01 23:37:19 [scraper.py:171] 🔗 [HN #7] URL: https://caveman.so/news/introducing-caveling-2-mini
+INFO     2026-12-01 23:37:19 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-01 23:37:20 [scraper.py:170] 📥 [HN #8] Z2RAM Claims SRAM Memory Speeds at Much Greater Density
+INFO     2026-12-01 23:37:20 [scraper.py:171] 🔗 [HN #8] URL: https://spectrum.ieee.org/sram-memory-z2ram
+INFO     2026-12-01 23:37:20 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-01 23:37:20 [scraper.py:170] 📥 [HN #9] Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses
+INFO     2026-12-01 23:37:20 [scraper.py:171] 🔗 [HN #9] URL: https://www.requesty.ai/blog/claude-5-minute-prompt-cache
+INFO     2026-12-01 23:37:20 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-01 23:37:20 [scraper.py:170] 📥 [HN #10] CellGemma: Predicting cell responses to help accelerate cancer research
+INFO     2026-12-01 23:37:20 [scraper.py:171] 🔗 [HN #10] URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
+INFO     2026-12-01 23:37:20 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-01 23:37:20 [scraper.py:178] 🎉 [HN] All done.
+
