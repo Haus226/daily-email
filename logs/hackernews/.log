@@ -48442,3 +48442,36 @@ INFO     2026-12-01 23:37:20 [scraper.py:171] 🔗 [HN #10] URL: https://blog.go
 INFO     2026-12-01 23:37:20 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-01 23:37:20 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-02 07:36:02 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-02 07:36:02 [scraper.py:170] 📥 [HN #1] Amazon Ergo: A fast, cost-effective open-weights model
+INFO     2026-12-02 07:36:02 [scraper.py:171] 🔗 [HN #1] URL: https://www.aboutamazon.com/amazon-ergo
+INFO     2026-12-02 07:36:02 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-02 07:36:02 [scraper.py:170] 📥 [HN #2] TinyGo 0.45.0 Released
+INFO     2026-12-02 07:36:02 [scraper.py:171] 🔗 [HN #2] URL: https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0
+INFO     2026-12-02 07:36:02 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-02 07:36:02 [scraper.py:170] 📥 [HN #3] Code-driven AI illustrations are more useful than images from image models
+INFO     2026-12-02 07:36:02 [scraper.py:171] 🔗 [HN #3] URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
+INFO     2026-12-02 07:36:02 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-02 07:36:03 [scraper.py:170] 📥 [HN #4] OpenMono: The open-source mono font
+INFO     2026-12-02 07:36:03 [scraper.py:171] 🔗 [HN #4] URL: https://openmono.com/
+INFO     2026-12-02 07:36:03 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-02 07:36:03 [scraper.py:170] 📥 [HN #5] Advent of Code 2026
+INFO     2026-12-02 07:36:03 [scraper.py:171] 🔗 [HN #5] URL: https://adventofcode.com/
+INFO     2026-12-02 07:36:03 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-02 07:36:03 [scraper.py:170] 📥 [HN #6] Paprika Powers This Village in Serbia
+INFO     2026-12-02 07:36:03 [scraper.py:171] 🔗 [HN #6] URL: https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html
+INFO     2026-12-02 07:36:03 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-02 07:36:04 [scraper.py:170] 📥 [HN #7] Bacteria linked to inflammatory bowel disease identified with help from gamers
+INFO     2026-12-02 07:36:04 [scraper.py:171] 🔗 [HN #7] URL: https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers
+INFO     2026-12-02 07:36:04 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-02 07:36:04 [scraper.py:170] 📥 [HN #8] Ty 1.0: Fast Python type checker and language server
+INFO     2026-12-02 07:36:04 [scraper.py:171] 🔗 [HN #8] URL: https://astral.sh/blog/ty-1.0
+INFO     2026-12-02 07:36:04 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-02 07:36:04 [scraper.py:170] 📥 [HN #9] Michael Levin's "Platonic Space Hypothesis" aims to explain emergent behavior
+INFO     2026-12-02 07:36:04 [scraper.py:171] 🔗 [HN #9] URL: https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/
+INFO     2026-12-02 07:36:04 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-02 07:36:04 [scraper.py:170] 📥 [HN #10] Cognitive Surrender – Addyosmani.com
+INFO     2026-12-02 07:36:04 [scraper.py:171] 🔗 [HN #10] URL: https://addyosmani.com/blog/cognitive-surrender/
+INFO     2026-12-02 07:36:04 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-02 07:36:04 [scraper.py:178] 🎉 [HN] All done.
+
