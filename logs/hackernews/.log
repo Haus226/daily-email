@@ -48475,3 +48475,36 @@ INFO     2026-12-02 07:36:04 [scraper.py:171] 🔗 [HN #10] URL: https://addyosm
 INFO     2026-12-02 07:36:04 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-02 07:36:04 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-02 21:16:35 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-02 21:16:35 [scraper.py:170] 📥 [HN #1] NSA advises immediate transition to post-quantum cryptography
+INFO     2026-12-02 21:16:35 [scraper.py:171] 🔗 [HN #1] URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+INFO     2026-12-02 21:16:35 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-02 21:16:35 [scraper.py:170] 📥 [HN #2] What to Make of the NSA Advisory
+INFO     2026-12-02 21:16:35 [scraper.py:171] 🔗 [HN #2] URL: https://words.filippo.io/nsa-advisory/
+INFO     2026-12-02 21:16:35 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-02 21:16:36 [scraper.py:170] 📥 [HN #3] Anthropic and OpenAI should release their secret internal models
+INFO     2026-12-02 21:16:36 [scraper.py:171] 🔗 [HN #3] URL: https://www.dwarkesh.com/p/no-internal-external-gap
+INFO     2026-12-02 21:16:36 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-02 21:16:36 [scraper.py:170] 📥 [HN #4] Apple honors Warren Buffett on their homepage
+INFO     2026-12-02 21:16:36 [scraper.py:171] 🔗 [HN #4] URL: https://www.apple.com
+INFO     2026-12-02 21:16:36 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-02 21:16:36 [scraper.py:170] 📥 [HN #5] Amber Eye: a Slay the Spire engine approaching top-level play
+INFO     2026-12-02 21:16:36 [scraper.py:171] 🔗 [HN #5] URL: https://8e9f.github.io/amber_eye/
+INFO     2026-12-02 21:16:36 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-02 21:16:36 [scraper.py:170] 📥 [HN #6] Zig gets improved float parser/formatter
+INFO     2026-12-02 21:16:36 [scraper.py:171] 🔗 [HN #6] URL: https://codeberg.org/ziglang/zig/pulls/37793
+INFO     2026-12-02 21:16:36 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-02 21:16:37 [scraper.py:170] 📥 [HN #7] The end of freelance web development
+INFO     2026-12-02 21:16:37 [scraper.py:171] 🔗 [HN #7] URL: https://marcarea.com/weblog/2026/11/04/ai-and-me
+INFO     2026-12-02 21:16:37 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-02 21:16:37 [scraper.py:170] 📥 [HN #8] Truss: A programming language optimized for agent-written software
+INFO     2026-12-02 21:16:37 [scraper.py:171] 🔗 [HN #8] URL: https://github.com/finiteloop/truss
+INFO     2026-12-02 21:16:37 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-02 21:16:37 [scraper.py:170] 📥 [HN #9] Nvidia Partners with SpaceX to Launch Datacenters into Space
+INFO     2026-12-02 21:16:37 [scraper.py:171] 🔗 [HN #9] URL: https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880
+INFO     2026-12-02 21:16:37 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-02 21:16:37 [scraper.py:170] 📥 [HN #10] Subminute CI
+INFO     2026-12-02 21:16:37 [scraper.py:171] 🔗 [HN #10] URL: https://engineering.moab.com/posts/subminute-ci/
+INFO     2026-12-02 21:16:37 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-02 21:16:37 [scraper.py:178] 🎉 [HN] All done.
+
