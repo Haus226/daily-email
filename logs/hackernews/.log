@@ -48508,3 +48508,36 @@ INFO     2026-12-02 21:16:37 [scraper.py:171] 🔗 [HN #10] URL: https://enginee
 INFO     2026-12-02 21:16:37 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-02 21:16:37 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-03 04:45:29 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-03 04:45:30 [scraper.py:170] 📥 [HN #1] NSA advises immediate transition to post-quantum cryptography
+INFO     2026-12-03 04:45:30 [scraper.py:171] 🔗 [HN #1] URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+INFO     2026-12-03 04:45:30 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-03 04:45:30 [scraper.py:170] 📥 [HN #2] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
+INFO     2026-12-03 04:45:30 [scraper.py:171] 🔗 [HN #2] URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html
+INFO     2026-12-03 04:45:30 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-03 04:45:30 [scraper.py:170] 📥 [HN #3] What to Make of the NSA Advisory
+INFO     2026-12-03 04:45:30 [scraper.py:171] 🔗 [HN #3] URL: https://words.filippo.io/nsa-advisory/
+INFO     2026-12-03 04:45:30 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-03 04:45:30 [scraper.py:170] 📥 [HN #4] The E-ink Computing Challenge
+INFO     2026-12-03 04:45:30 [scraper.py:171] 🔗 [HN #4] URL: https://riddle.press/the-e-ink-computing-challenge/
+INFO     2026-12-03 04:45:30 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-03 04:45:31 [scraper.py:170] 📥 [HN #5] Agent Harnesses Need Their eBPF
+INFO     2026-12-03 04:45:31 [scraper.py:171] 🔗 [HN #5] URL: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/
+INFO     2026-12-03 04:45:31 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-03 04:45:31 [scraper.py:170] 📥 [HN #6] The end of freelance web development
+INFO     2026-12-03 04:45:31 [scraper.py:171] 🔗 [HN #6] URL: https://marcarea.com/weblog/2026/11/04/ai-and-me
+INFO     2026-12-03 04:45:31 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-03 04:45:31 [scraper.py:170] 📥 [HN #7] Nvidia partners with SpaceX to launch datacenters into space
+INFO     2026-12-03 04:45:31 [scraper.py:171] 🔗 [HN #7] URL: https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880
+INFO     2026-12-03 04:45:31 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-03 04:45:31 [scraper.py:170] 📥 [HN #8] The Michigan Left is a clever highway fix for cutting left-turn crashes
+INFO     2026-12-03 04:45:31 [scraper.py:171] 🔗 [HN #8] URL: https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/
+INFO     2026-12-03 04:45:31 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-03 04:45:31 [scraper.py:170] 📥 [HN #9] After a year of tinkering, my factory is finally running smoothly
+INFO     2026-12-03 04:45:31 [scraper.py:171] 🔗 [HN #9] URL: https://twitter.com/Steve_Yegge/status/2127977854944288923
+INFO     2026-12-03 04:45:31 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-03 04:45:32 [scraper.py:170] 📥 [HN #10] Zig gets improved float parser/formatter
+INFO     2026-12-03 04:45:32 [scraper.py:171] 🔗 [HN #10] URL: https://codeberg.org/ziglang/zig/pulls/37793
+INFO     2026-12-03 04:45:32 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-03 04:45:32 [scraper.py:178] 🎉 [HN] All done.
+
