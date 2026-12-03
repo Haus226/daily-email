@@ -48541,3 +48541,36 @@ INFO     2026-12-03 04:45:32 [scraper.py:171] 🔗 [HN #10] URL: https://codeber
 INFO     2026-12-03 04:45:32 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-03 04:45:32 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-03 12:18:56 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-03 12:18:56 [scraper.py:170] 📥 [HN #1] Anatomy of an AI Kill Chain
+INFO     2026-12-03 12:18:56 [scraper.py:171] 🔗 [HN #1] URL: https://ai-killchain.airwars.org
+INFO     2026-12-03 12:18:56 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-03 12:18:56 [scraper.py:170] 📥 [HN #2] NSA advises immediate transition to post-quantum cryptography
+INFO     2026-12-03 12:18:56 [scraper.py:171] 🔗 [HN #2] URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+INFO     2026-12-03 12:18:56 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-03 12:18:56 [scraper.py:170] 📥 [HN #3] Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios
+INFO     2026-12-03 12:18:56 [scraper.py:171] 🔗 [HN #3] URL: https://github.com/welcome-to-the-sunny-side/misa77/tree/main
+INFO     2026-12-03 12:18:56 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-03 12:18:57 [scraper.py:170] 📥 [HN #4] Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)
+INFO     2026-12-03 12:18:57 [scraper.py:171] 🔗 [HN #4] URL: https://data.yappman.com/shelf-price-index/
+INFO     2026-12-03 12:18:57 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-03 12:18:57 [scraper.py:170] 📥 [HN #5] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
+INFO     2026-12-03 12:18:57 [scraper.py:171] 🔗 [HN #5] URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html
+INFO     2026-12-03 12:18:57 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-03 12:18:57 [scraper.py:170] 📥 [HN #6] What to Make of the NSA Advisory
+INFO     2026-12-03 12:18:57 [scraper.py:171] 🔗 [HN #6] URL: https://words.filippo.io/nsa-advisory/
+INFO     2026-12-03 12:18:57 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-03 12:18:57 [scraper.py:170] 📥 [HN #7] Agent harnesses need their eBPF
+INFO     2026-12-03 12:18:57 [scraper.py:171] 🔗 [HN #7] URL: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/
+INFO     2026-12-03 12:18:57 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-03 12:18:57 [scraper.py:170] 📥 [HN #8] The end of freelance web development
+INFO     2026-12-03 12:18:57 [scraper.py:171] 🔗 [HN #8] URL: https://marcarea.com/weblog/2026/11/04/ai-and-me
+INFO     2026-12-03 12:18:57 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-03 12:18:58 [scraper.py:170] 📥 [HN #9] The E-ink Computing Challenge
+INFO     2026-12-03 12:18:58 [scraper.py:171] 🔗 [HN #9] URL: https://riddle.press/the-e-ink-computing-challenge/
+INFO     2026-12-03 12:18:58 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-03 12:18:58 [scraper.py:170] 📥 [HN #10] Nvidia partners with SpaceX to launch datacenters into space
+INFO     2026-12-03 12:18:58 [scraper.py:171] 🔗 [HN #10] URL: https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880
+INFO     2026-12-03 12:18:58 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-03 12:18:58 [scraper.py:178] 🎉 [HN] All done.
+
