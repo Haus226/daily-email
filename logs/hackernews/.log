@@ -48607,3 +48607,36 @@ INFO     2026-12-04 00:51:42 [scraper.py:171] 🔗 [HN #10] URL: https://github.
 INFO     2026-12-04 00:51:42 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-04 00:51:42 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-04 05:49:31 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-04 05:49:31 [scraper.py:170] 📥 [HN #1] Memtest86 v9.10 adds NUMA support for multi-socket servers
+INFO     2026-12-04 05:49:31 [scraper.py:171] 🔗 [HN #1] URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10
+INFO     2026-12-04 05:49:31 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-04 05:49:31 [scraper.py:170] 📥 [HN #2] I quit big tech to build with AI
+INFO     2026-12-04 05:49:31 [scraper.py:171] 🔗 [HN #2] URL: https://drawsolve.com/blog/building-with-ai
+INFO     2026-12-04 05:49:31 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-04 05:49:31 [scraper.py:170] 📥 [HN #3] Qwen4-35B-A3B
+INFO     2026-12-04 05:49:31 [scraper.py:171] 🔗 [HN #3] URL: https://huggingface.co/Qwen/Qwen4-35B-A3B
+INFO     2026-12-04 05:49:31 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-04 05:49:31 [scraper.py:170] 📥 [HN #4] How far behind are open-weight models?
+INFO     2026-12-04 05:49:31 [scraper.py:171] 🔗 [HN #4] URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html
+INFO     2026-12-04 05:49:31 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-04 05:49:32 [scraper.py:170] 📥 [HN #5] Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090
+INFO     2026-12-04 05:49:32 [scraper.py:171] 🔗 [HN #5] URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090
+INFO     2026-12-04 05:49:32 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-04 05:49:32 [scraper.py:170] 📥 [HN #6] Rex is now available to everyone
+INFO     2026-12-04 05:49:32 [scraper.py:171] 🔗 [HN #6] URL: https://www.superlogical.com/updates/rex-available-to-everyone
+INFO     2026-12-04 05:49:32 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-04 05:49:32 [scraper.py:170] 📥 [HN #7] Post-quantum key exchange in Tailscale v1.106
+INFO     2026-12-04 05:49:32 [scraper.py:171] 🔗 [HN #7] URL: https://tailscale.com/blog/pqc-key-exchange
+INFO     2026-12-04 05:49:32 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-04 05:49:32 [scraper.py:170] 📥 [HN #8] Cloudflare will be fully post-quantum in 2027
+INFO     2026-12-04 05:49:32 [scraper.py:171] 🔗 [HN #8] URL: https://blog.cloudflare.com/project-quantum-leap/
+INFO     2026-12-04 05:49:32 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-04 05:49:32 [scraper.py:170] 📥 [HN #9] MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model
+INFO     2026-12-04 05:49:32 [scraper.py:171] 🔗 [HN #9] URL: https://github.com/MiniMax-AI/MiniMax-M4
+INFO     2026-12-04 05:49:32 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-04 05:49:32 [scraper.py:170] 📥 [HN #10] Laravel for COBOL
+INFO     2026-12-04 05:49:32 [scraper.py:171] 🔗 [HN #10] URL: https://github.com/pihedy/laravel-cobol
+INFO     2026-12-04 05:49:32 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-04 05:49:32 [scraper.py:178] 🎉 [HN] All done.
+
