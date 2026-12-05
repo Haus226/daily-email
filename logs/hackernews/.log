@@ -48673,3 +48673,36 @@ INFO     2026-12-04 18:47:08 [scraper.py:171] 🔗 [HN #10] URL: https://github.
 INFO     2026-12-04 18:47:08 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-04 18:47:08 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-05 07:20:06 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-05 07:20:07 [scraper.py:170] 📥 [HN #1] My OpenAI Dot made a discovery without me asking
+INFO     2026-12-05 07:20:07 [scraper.py:171] 🔗 [HN #1] URL: https://echo.ls/dots-cwc/
+INFO     2026-12-05 07:20:07 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-05 07:20:07 [scraper.py:170] 📥 [HN #2] What broke when I enabled PQC for Git and SSH
+INFO     2026-12-05 07:20:07 [scraper.py:171] 🔗 [HN #2] URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f
+INFO     2026-12-05 07:20:07 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-05 07:20:08 [scraper.py:170] 📥 [HN #3] BetterSPICE is a free, open-source SPICE circuit simulator
+INFO     2026-12-05 07:20:08 [scraper.py:171] 🔗 [HN #3] URL: https://bspicesim.com/
+INFO     2026-12-05 07:20:08 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-05 07:20:08 [scraper.py:170] 📥 [HN #4] OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]
+INFO     2026-12-05 07:20:08 [scraper.py:171] 🔗 [HN #4] URL: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf
+INFO     2026-12-05 07:20:08 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-05 07:20:09 [scraper.py:170] 📥 [HN #5] Did AI rediscover a cryptographic attack NSA had known since 2015?
+INFO     2026-12-05 07:20:09 [scraper.py:171] 🔗 [HN #5] URL: https://an.dywa.ng/ecc.html
+INFO     2026-12-05 07:20:09 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-05 07:20:09 [scraper.py:170] 📥 [HN #6] How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519
+INFO     2026-12-05 07:20:09 [scraper.py:171] 🔗 [HN #6] URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys
+INFO     2026-12-05 07:20:09 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-05 07:20:09 [scraper.py:170] 📥 [HN #7] OpenAI's matrix multiplication paper solved a harder problem in computer science
+INFO     2026-12-05 07:20:09 [scraper.py:171] 🔗 [HN #7] URL: https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/
+INFO     2026-12-05 07:20:09 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-05 07:20:09 [scraper.py:170] 📥 [HN #8] Tinybrowser: A browser running directly in the browser
+INFO     2026-12-05 07:20:09 [scraper.py:171] 🔗 [HN #8] URL: https://tinybrowser.ericc.ch/
+INFO     2026-12-05 07:20:09 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-05 07:20:10 [scraper.py:170] 📥 [HN #9] CleanYourTV: Remove Ads and Bloat from Android TV and Google TV
+INFO     2026-12-05 07:20:10 [scraper.py:171] 🔗 [HN #9] URL: https://cleanyour.tv
+INFO     2026-12-05 07:20:10 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-05 07:20:10 [scraper.py:170] 📥 [HN #10] Into which trinitarian heresy hath ye fallen?
+INFO     2026-12-05 07:20:10 [scraper.py:171] 🔗 [HN #10] URL: https://blesswrong.com
+INFO     2026-12-05 07:20:10 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-05 07:20:10 [scraper.py:178] 🎉 [HN] All done.
+
