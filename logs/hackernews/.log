@@ -48739,3 +48739,36 @@ INFO     2026-12-05 14:07:06 [scraper.py:171] 🔗 [HN #10] URL: https://nordlen
 INFO     2026-12-05 14:07:06 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-05 14:07:06 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-05 18:39:37 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-05 18:39:37 [scraper.py:170] 📥 [HN #1] Joint statement from Anthropic and OpenAI on recent advances in cryptography
+INFO     2026-12-05 18:39:37 [scraper.py:171] 🔗 [HN #1] URL: https://www.anthropic.com/news/joint-statement-cryptography
+INFO     2026-12-05 18:39:37 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-05 18:39:37 [scraper.py:170] 📥 [HN #2] OpenSSH: "switch default key type generated to ECDSA NISTP384"
+INFO     2026-12-05 18:39:37 [scraper.py:171] 🔗 [HN #2] URL: https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8
+INFO     2026-12-05 18:39:37 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-05 18:39:38 [scraper.py:170] 📥 [HN #3] Mistral Vibe: The coding agent for chonky codebases
+INFO     2026-12-05 18:39:38 [scraper.py:171] 🔗 [HN #3] URL: https://mistral.ai/products/vibe/
+INFO     2026-12-05 18:39:38 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-05 18:39:38 [scraper.py:170] 📥 [HN #4] Google Play Integrity locks out alternative operating systems
+INFO     2026-12-05 18:39:38 [scraper.py:171] 🔗 [HN #4] URL: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems
+INFO     2026-12-05 18:39:38 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-05 18:39:38 [scraper.py:170] 📥 [HN #5] Why not rewrite ESLint in Rust?
+INFO     2026-12-05 18:39:38 [scraper.py:171] 🔗 [HN #5] URL: https://github.com/eslint/eslint/discussions/21626
+INFO     2026-12-05 18:39:38 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-05 18:39:38 [scraper.py:170] 📥 [HN #6] Reinforcement Learning from Verifiable Rewards (eBook)
+INFO     2026-12-05 18:39:38 [scraper.py:171] 🔗 [HN #6] URL: https://rlvrbook.com/
+INFO     2026-12-05 18:39:38 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-05 18:39:39 [scraper.py:170] 📥 [HN #7] OpenEMR Electronic Health Record Platform Under Siege
+INFO     2026-12-05 18:39:39 [scraper.py:171] 🔗 [HN #7] URL: https://www.vulncheck.com/blog/openemr-under-siege
+INFO     2026-12-05 18:39:39 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-05 18:39:40 [scraper.py:170] 📥 [HN #8] AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment
+INFO     2026-12-05 18:39:40 [scraper.py:171] 🔗 [HN #8] URL: https://journals.sagepub.com/doi/10.1177/10949968261487442
+INFO     2026-12-05 18:39:40 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-05 18:39:40 [scraper.py:170] 📥 [HN #9] OpenAI mcpfs: MCP Filesystem Tools
+INFO     2026-12-05 18:39:40 [scraper.py:171] 🔗 [HN #9] URL: https://github.com/openai/mcpfs
+INFO     2026-12-05 18:39:40 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-05 18:39:40 [scraper.py:170] 📥 [HN #10] Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic
+INFO     2026-12-05 18:39:40 [scraper.py:171] 🔗 [HN #10] URL: https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/
+INFO     2026-12-05 18:39:40 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-05 18:39:40 [scraper.py:178] 🎉 [HN] All done.
+
