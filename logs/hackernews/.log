@@ -48805,3 +48805,36 @@ INFO     2026-12-06 07:06:51 [scraper.py:171] 🔗 [HN #10] URL: https://github.
 INFO     2026-12-06 07:06:51 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-06 07:06:51 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-06 14:16:38 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-06 14:16:39 [scraper.py:170] 📥 [HN #1] OpenSSH adds support for composite ML-DSA 87 / ECDSA p384
+INFO     2026-12-06 14:16:39 [scraper.py:171] 🔗 [HN #1] URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94
+INFO     2026-12-06 14:16:39 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-06 14:16:39 [scraper.py:170] 📥 [HN #2] How Hot Are Mitochondria?
+INFO     2026-12-06 14:16:39 [scraper.py:171] 🔗 [HN #2] URL: https://matthewleighton.substack.com/p/how-hot-are-mitochondria
+INFO     2026-12-06 14:16:39 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-06 14:16:39 [scraper.py:170] 📥 [HN #3] MAI Transcribe 2.5: The new frontier of speech recognition
+INFO     2026-12-06 14:16:39 [scraper.py:171] 🔗 [HN #3] URL: https://microsoft.ai/news/mai-transcribe-2-5/
+INFO     2026-12-06 14:16:39 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-06 14:16:39 [scraper.py:170] 📥 [HN #4] Joint statement from Anthropic and OpenAI on recent advances in cryptography
+INFO     2026-12-06 14:16:39 [scraper.py:171] 🔗 [HN #4] URL: https://www.anthropic.com/news/joint-statement-cryptography
+INFO     2026-12-06 14:16:39 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-06 14:16:39 [scraper.py:170] 📥 [HN #5] Snakes can cartwheel, hilarious new slow-motion footage shows
+INFO     2026-12-06 14:16:39 [scraper.py:171] 🔗 [HN #5] URL: https://www.sciencefocus.com/news/snakes-cartwheel-footage
+INFO     2026-12-06 14:16:39 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-06 14:16:39 [scraper.py:170] 📥 [HN #6] Minisign 2 Is Here
+INFO     2026-12-06 14:16:39 [scraper.py:171] 🔗 [HN #6] URL: https://00f.net/2026/12/04/minisign2/
+INFO     2026-12-06 14:16:39 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-06 14:16:40 [scraper.py:170] 📥 [HN #7] Intel confirms Hyper-Threading flaw in several CPUs
+INFO     2026-12-06 14:16:40 [scraper.py:171] 🔗 [HN #7] URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m
+INFO     2026-12-06 14:16:40 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-06 14:16:40 [scraper.py:170] 📥 [HN #8] Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens
+INFO     2026-12-06 14:16:40 [scraper.py:171] 🔗 [HN #8] URL: https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens
+INFO     2026-12-06 14:16:40 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-06 14:16:40 [scraper.py:170] 📥 [HN #9] Gaia unveils two-billion-star map of our galaxy and beyond
+INFO     2026-12-06 14:16:40 [scraper.py:171] 🔗 [HN #9] URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond
+INFO     2026-12-06 14:16:40 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-06 14:16:40 [scraper.py:170] 📥 [HN #10] The bitter lesson for agent memory
+INFO     2026-12-06 14:16:40 [scraper.py:171] 🔗 [HN #10] URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+INFO     2026-12-06 14:16:40 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-06 14:16:40 [scraper.py:178] 🎉 [HN] All done.
+
