@@ -48937,3 +48937,36 @@ INFO     2026-12-07 16:46:56 [scraper.py:171] 🔗 [HN #10] URL: https://wasmdro
 INFO     2026-12-07 16:46:56 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-07 16:46:56 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-07 23:38:39 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-07 23:38:40 [scraper.py:170] 📥 [HN #1] Unprivileged users can hijack TCP ports on Linux kernels since 4.11
+INFO     2026-12-07 23:38:40 [scraper.py:171] 🔗 [HN #1] URL: https://www.openwall.com/lists/oss-security/2026/12/07/3
+INFO     2026-12-07 23:38:40 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-07 23:38:40 [scraper.py:170] 📥 [HN #2] Thank You HN: Six Years of Mathematics
+INFO     2026-12-07 23:38:40 [scraper.py:171] 🔗 [HN #2] URL: https://news.ycombinator.com/item?id=50798828
+INFO     2026-12-07 23:38:40 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-07 23:38:40 [scraper.py:170] 📥 [HN #3] 21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets
+INFO     2026-12-07 23:38:40 [scraper.py:171] 🔗 [HN #3] URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
+INFO     2026-12-07 23:38:40 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-07 23:38:40 [scraper.py:170] 📥 [HN #4] Cohere Transcribe 2: Open-Weight Speech Recognition
+INFO     2026-12-07 23:38:40 [scraper.py:171] 🔗 [HN #4] URL: https://cohere.com/blog/transcribe-2
+INFO     2026-12-07 23:38:40 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-07 23:38:40 [scraper.py:170] 📥 [HN #5] They are vibecoding in the field
+INFO     2026-12-07 23:38:40 [scraper.py:171] 🔗 [HN #5] URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/
+INFO     2026-12-07 23:38:40 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-07 23:38:40 [scraper.py:170] 📥 [HN #6] Small acts of kindness matter more than you think (2023)
+INFO     2026-12-07 23:38:40 [scraper.py:171] 🔗 [HN #6] URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap
+INFO     2026-12-07 23:38:40 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-07 23:38:41 [scraper.py:170] 📥 [HN #7] Ask HN: Is Learning a Waste of Time?
+INFO     2026-12-07 23:38:41 [scraper.py:171] 🔗 [HN #7] URL: https://news.ycombinator.com/item?id=50797973
+INFO     2026-12-07 23:38:41 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-07 23:38:41 [scraper.py:170] 📥 [HN #8] OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o
+INFO     2026-12-07 23:38:41 [scraper.py:171] 🔗 [HN #8] URL: https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d
+INFO     2026-12-07 23:38:41 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-07 23:38:41 [scraper.py:170] 📥 [HN #9] Ask HN: Is AI "Skill" Irrelevant?
+INFO     2026-12-07 23:38:41 [scraper.py:171] 🔗 [HN #9] URL: https://news.ycombinator.com/item?id=50796504
+INFO     2026-12-07 23:38:41 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-07 23:38:41 [scraper.py:170] 📥 [HN #10] Critical Vulnerability Chain in TeamViewer Clients
+INFO     2026-12-07 23:38:41 [scraper.py:171] 🔗 [HN #10] URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/
+INFO     2026-12-07 23:38:41 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-07 23:38:41 [scraper.py:178] 🎉 [HN] All done.
+
