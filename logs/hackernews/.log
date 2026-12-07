@@ -48904,3 +48904,36 @@ INFO     2026-12-07 07:43:46 [scraper.py:171] 🔗 [HN #10] URL: https://github.
 INFO     2026-12-07 07:43:46 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-07 07:43:46 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-07 16:46:53 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-07 16:46:54 [scraper.py:170] 📥 [HN #1] Materia-UI: A Final Fantasy VII UI component library
+INFO     2026-12-07 16:46:54 [scraper.py:171] 🔗 [HN #1] URL: https://www.materia-ui.com/
+INFO     2026-12-07 16:46:54 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-07 16:46:54 [scraper.py:170] 📥 [HN #2] RCE Exploit in TeamViewer
+INFO     2026-12-07 16:46:54 [scraper.py:171] 🔗 [HN #2] URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/
+INFO     2026-12-07 16:46:54 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-07 16:46:54 [scraper.py:170] 📥 [HN #3] Bento: Take Software Apart
+INFO     2026-12-07 16:46:54 [scraper.py:171] 🔗 [HN #3] URL: https://takeitapart.app/
+INFO     2026-12-07 16:46:54 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-07 16:46:55 [scraper.py:170] 📥 [HN #4] Lawmakers Probe Data Security at ID Verification Firms
+INFO     2026-12-07 16:46:55 [scraper.py:171] 🔗 [HN #4] URL: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/
+INFO     2026-12-07 16:46:55 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-07 16:46:55 [scraper.py:170] 📥 [HN #5] If you use Tokio, you should override the default allocator
+INFO     2026-12-07 16:46:55 [scraper.py:171] 🔗 [HN #5] URL: https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/
+INFO     2026-12-07 16:46:55 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-07 16:46:56 [scraper.py:170] 📥 [HN #6] No Internet, No Problem: LoRa for an Off-Grid Alpine Hut
+INFO     2026-12-07 16:46:56 [scraper.py:171] 🔗 [HN #6] URL: https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/
+INFO     2026-12-07 16:46:56 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-07 16:46:56 [scraper.py:170] 📥 [HN #7] Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies
+INFO     2026-12-07 16:46:56 [scraper.py:171] 🔗 [HN #7] URL: https://arxiv.org/abs/2612.07426
+INFO     2026-12-07 16:46:56 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-07 16:46:56 [scraper.py:170] 📥 [HN #8] Ask HN: Were you notified by DoorDash about its 274M-account data breach?
+INFO     2026-12-07 16:46:56 [scraper.py:171] 🔗 [HN #8] URL: https://news.ycombinator.com/item?id=50795410
+INFO     2026-12-07 16:46:56 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-07 16:46:56 [scraper.py:170] 📥 [HN #9] Tesla and SpaceX end talks over blockbuster merger
+INFO     2026-12-07 16:46:56 [scraper.py:171] 🔗 [HN #9] URL: https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2
+INFO     2026-12-07 16:46:56 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-07 16:46:56 [scraper.py:170] 📥 [HN #10] Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)
+INFO     2026-12-07 16:46:56 [scraper.py:171] 🔗 [HN #10] URL: https://wasmdroid.dev/
+INFO     2026-12-07 16:46:56 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-07 16:46:56 [scraper.py:178] 🎉 [HN] All done.
+
