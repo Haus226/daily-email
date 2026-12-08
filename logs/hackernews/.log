@@ -49003,3 +49003,36 @@ INFO     2026-12-08 10:43:33 [scraper.py:171] 🔗 [HN #10] URL: https://datasci
 INFO     2026-12-08 10:43:33 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-08 10:43:33 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-08 16:27:49 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-08 16:27:49 [scraper.py:170] 📥 [HN #1] Security Update Regarding HashiCorp CI Systems
+INFO     2026-12-08 16:27:49 [scraper.py:171] 🔗 [HN #1] URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
+INFO     2026-12-08 16:27:49 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-08 16:27:49 [scraper.py:170] 📥 [HN #2] Donald Knuth, Near the End
+INFO     2026-12-08 16:27:49 [scraper.py:171] 🔗 [HN #2] URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end
+INFO     2026-12-08 16:27:49 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-08 16:27:49 [scraper.py:170] 📥 [HN #3] Updates to R2 Pricing in 2027
+INFO     2026-12-08 16:27:49 [scraper.py:171] 🔗 [HN #3] URL: https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/
+INFO     2026-12-08 16:27:49 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-08 16:27:49 [scraper.py:170] 📥 [HN #4] Australia Post hacked, data of 5M customers accessed
+INFO     2026-12-08 16:27:49 [scraper.py:171] 🔗 [HN #4] URL: https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html
+INFO     2026-12-08 16:27:49 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-08 16:27:50 [scraper.py:170] 📥 [HN #5] Ten years ago I asked HN for help
+INFO     2026-12-08 16:27:50 [scraper.py:171] 🔗 [HN #5] URL: https://news.ycombinator.com/item?id=50805617
+INFO     2026-12-08 16:27:50 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-08 16:27:50 [scraper.py:170] 📥 [HN #6] 'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down
+INFO     2026-12-08 16:27:50 [scraper.py:171] 🔗 [HN #6] URL: https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en
+INFO     2026-12-08 16:27:50 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-08 16:27:50 [scraper.py:170] 📥 [HN #7] Show HN: Gaussian Splat of a Blue Morpho Didius
+INFO     2026-12-08 16:27:50 [scraper.py:171] 🔗 [HN #7] URL: https://superspl.at/scene/5a0f9818
+INFO     2026-12-08 16:27:50 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-08 16:27:51 [scraper.py:170] 📥 [HN #8] Repurposing dark fiber for high-resolution surveillance of urban wildlife
+INFO     2026-12-08 16:27:51 [scraper.py:171] 🔗 [HN #8] URL: https://www.nature.com/articles/s43247-025-02904-y
+INFO     2026-12-08 16:27:51 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-08 16:27:51 [scraper.py:170] 📥 [HN #9] Thank You HN: Six Years of Mathematics
+INFO     2026-12-08 16:27:51 [scraper.py:171] 🔗 [HN #9] URL: https://news.ycombinator.com/item?id=50798828
+INFO     2026-12-08 16:27:51 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-08 16:27:51 [scraper.py:170] 📥 [HN #10] Unprivileged users can hijack TCP ports on Linux kernels since 4.11
+INFO     2026-12-08 16:27:51 [scraper.py:171] 🔗 [HN #10] URL: https://www.openwall.com/lists/oss-security/2026/12/07/3
+INFO     2026-12-08 16:27:51 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-08 16:27:51 [scraper.py:178] 🎉 [HN] All done.
+
