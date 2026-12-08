@@ -48970,3 +48970,36 @@ INFO     2026-12-07 23:38:41 [scraper.py:171] 🔗 [HN #10] URL: https://www.tea
 INFO     2026-12-07 23:38:41 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-07 23:38:41 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-08 10:43:30 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-08 10:43:31 [scraper.py:170] 📥 [HN #1] Ten years ago I asked HN for help
+INFO     2026-12-08 10:43:31 [scraper.py:171] 🔗 [HN #1] URL: https://news.ycombinator.com/item?id=50805617
+INFO     2026-12-08 10:43:31 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-08 10:43:31 [scraper.py:170] 📥 [HN #2] Thank You HN: Six Years of Mathematics
+INFO     2026-12-08 10:43:31 [scraper.py:171] 🔗 [HN #2] URL: https://news.ycombinator.com/item?id=50798828
+INFO     2026-12-08 10:43:31 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-08 10:43:31 [scraper.py:170] 📥 [HN #3] Unprivileged users can hijack TCP ports on Linux kernels since 4.11
+INFO     2026-12-08 10:43:31 [scraper.py:171] 🔗 [HN #3] URL: https://www.openwall.com/lists/oss-security/2026/12/07/3
+INFO     2026-12-08 10:43:31 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-08 10:43:31 [scraper.py:170] 📥 [HN #4] Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'
+INFO     2026-12-08 10:43:31 [scraper.py:171] 🔗 [HN #4] URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/
+INFO     2026-12-08 10:43:31 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-08 10:43:32 [scraper.py:170] 📥 [HN #5] Ask HN: Is learning a waste of time?
+INFO     2026-12-08 10:43:32 [scraper.py:171] 🔗 [HN #5] URL: https://news.ycombinator.com/item?id=50797973
+INFO     2026-12-08 10:43:32 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-08 10:43:32 [scraper.py:170] 📥 [HN #6] Finding a zero-day RCE in Zoom's custom video codec
+INFO     2026-12-08 10:43:32 [scraper.py:171] 🔗 [HN #6] URL: https://mrbruh.com/zoom/
+INFO     2026-12-08 10:43:32 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-08 10:43:32 [scraper.py:170] 📥 [HN #7] Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures
+INFO     2026-12-08 10:43:32 [scraper.py:171] 🔗 [HN #7] URL: https://twitter.com/__alpoge__/status/2130080183470411888
+INFO     2026-12-08 10:43:32 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-08 10:43:32 [scraper.py:170] 📥 [HN #8] 21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets
+INFO     2026-12-08 10:43:32 [scraper.py:171] 🔗 [HN #8] URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
+INFO     2026-12-08 10:43:32 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-08 10:43:32 [scraper.py:170] 📥 [HN #9] Ask HN: Is AI "Skill" Irrelevant?
+INFO     2026-12-08 10:43:32 [scraper.py:171] 🔗 [HN #9] URL: https://news.ycombinator.com/item?id=50796504
+INFO     2026-12-08 10:43:32 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-08 10:43:33 [scraper.py:170] 📥 [HN #10] Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years
+INFO     2026-12-08 10:43:33 [scraper.py:171] 🔗 [HN #10] URL: https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/
+INFO     2026-12-08 10:43:33 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-08 10:43:33 [scraper.py:178] 🎉 [HN] All done.
+
