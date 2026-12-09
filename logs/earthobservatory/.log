@@ -25102,3 +25102,24 @@ INFO     2026-12-08 21:47:39 [scraper.py:154] ✅ [EO] Successfully fetched.
 
 INFO     2026-12-08 21:47:39 [scraper.py:154] ✅ [EO] Successfully fetched.
 
+INFO     2026-12-09 10:57:53 [scraper.py:111] 🚀 [EO] Starting to fetch Earth Observatory Image of the Day
+INFO     2026-12-09 10:57:54 [scraper.py:76] 🚀 [EO] Starting to fetch LLM Summary
+INFO     2026-12-09 10:57:54 [scraper.py:97] 🤖 [EO] LLM Summary fetched successfully: No summary available
+INFO     2026-12-09 10:57:54 [scraper.py:133] 📥 [EO] Title: Hunting for Hidden Fires in the Amazon
+INFO     2026-12-09 10:57:54 [scraper.py:134] 🖼️ [EO] Image URL: https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?fit=clip&w=300&h=200
+INFO     2026-12-09 10:57:54 [scraper.py:154] ✅ [EO] Successfully fetched.
+
+INFO     2026-12-09 10:57:54 [scraper.py:111] 🚀 [EO] Starting to fetch Earth Observatory Image of the Day
+INFO     2026-12-09 10:57:54 [scraper.py:111] 🚀 [EO] Starting to fetch Earth Observatory Image of the Day
+INFO     2026-12-09 10:57:55 [scraper.py:76] 🚀 [EO] Starting to fetch LLM Summary
+INFO     2026-12-09 10:57:55 [scraper.py:76] 🚀 [EO] Starting to fetch LLM Summary
+INFO     2026-12-09 10:57:55 [scraper.py:97] 🤖 [EO] LLM Summary fetched successfully: No summary available
+INFO     2026-12-09 10:57:55 [scraper.py:97] 🤖 [EO] LLM Summary fetched successfully: No summary available
+INFO     2026-12-09 10:57:55 [scraper.py:133] 📥 [EO] Title: Hunting for Hidden Fires in the Amazon
+INFO     2026-12-09 10:57:55 [scraper.py:133] 📥 [EO] Title: Hunting for Hidden Fires in the Amazon
+INFO     2026-12-09 10:57:55 [scraper.py:134] 🖼️ [EO] Image URL: https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?fit=clip&w=300&h=200
+INFO     2026-12-09 10:57:55 [scraper.py:134] 🖼️ [EO] Image URL: https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?fit=clip&w=300&h=200
+INFO     2026-12-09 10:57:55 [scraper.py:154] ✅ [EO] Successfully fetched.
+
+INFO     2026-12-09 10:57:55 [scraper.py:154] ✅ [EO] Successfully fetched.
+
