@@ -49102,3 +49102,36 @@ INFO     2026-12-09 10:57:57 [scraper.py:171] 🔗 [HN #10] URL: https://openrou
 INFO     2026-12-09 10:57:57 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-09 10:57:57 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-09 18:45:45 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-09 18:45:45 [scraper.py:170] 📥 [HN #1] Theta. The first foundation model of neural networks
+INFO     2026-12-09 18:45:45 [scraper.py:171] 🔗 [HN #1] URL: https://weightspacelabs.ai/theta/
+INFO     2026-12-09 18:45:45 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-09 18:45:45 [scraper.py:170] 📥 [HN #2] Solitaire shows ads on Windows 11, charges $19.99 a year to remove them
+INFO     2026-12-09 18:45:45 [scraper.py:171] 🔗 [HN #2] URL: https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/
+INFO     2026-12-09 18:45:45 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-09 18:45:45 [scraper.py:170] 📥 [HN #3] The Internet Needs New Locks. Don't Let NSA Pick Them (Christopher Soghoian)
+INFO     2026-12-09 18:45:45 [scraper.py:171] 🔗 [HN #3] URL: https://soghoian.net/blog/internet-needs-new-locks/
+INFO     2026-12-09 18:45:45 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-09 18:45:46 [scraper.py:170] 📥 [HN #4] HashiCorp has identified unauthorized access to HCP Terraform
+INFO     2026-12-09 18:45:46 [scraper.py:171] 🔗 [HN #4] URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844
+INFO     2026-12-09 18:45:46 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-09 18:45:46 [scraper.py:170] 📥 [HN #5] Anthropic tries to block Claude from being used to crack security systems
+INFO     2026-12-09 18:45:46 [scraper.py:171] 🔗 [HN #5] URL: https://www.bbc.com/news/articles/cmg46px4gee7o
+INFO     2026-12-09 18:45:46 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-09 18:45:46 [scraper.py:170] 📥 [HN #6] Anneal – Formal verification for Rust programs in Lean 4
+INFO     2026-12-09 18:45:46 [scraper.py:171] 🔗 [HN #6] URL: https://github.com/google/anneal
+INFO     2026-12-09 18:45:46 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-09 18:45:46 [scraper.py:170] 📥 [HN #7] SwiftCrossUI
+INFO     2026-12-09 18:45:46 [scraper.py:171] 🔗 [HN #7] URL: https://swiftcrossui.dev
+INFO     2026-12-09 18:45:46 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-09 18:45:46 [scraper.py:170] 📥 [HN #8] Kodak Revives Microfilm for Long-Term Records Preservation
+INFO     2026-12-09 18:45:46 [scraper.py:171] 🔗 [HN #8] URL: https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/
+INFO     2026-12-09 18:45:46 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-09 18:45:47 [scraper.py:170] 📥 [HN #9] Understanding the VP ≠ VNP Proof
+INFO     2026-12-09 18:45:47 [scraper.py:171] 🔗 [HN #9] URL: https://www.daniellowengrub.com/blog/2026/11/29/vnp
+INFO     2026-12-09 18:45:47 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-09 18:45:47 [scraper.py:170] 📥 [HN #10] Proofs for Free
+INFO     2026-12-09 18:45:47 [scraper.py:171] 🔗 [HN #10] URL: https://elm-lang.org/news/proofs-for-free
+INFO     2026-12-09 18:45:47 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-09 18:45:47 [scraper.py:178] 🎉 [HN] All done.
+
