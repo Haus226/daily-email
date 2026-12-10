@@ -49201,3 +49201,36 @@ INFO     2026-12-10 14:10:51 [scraper.py:171] 🔗 [HN #10] URL: https://www.rol
 INFO     2026-12-10 14:10:51 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-10 14:10:51 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-10 20:42:25 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-10 20:42:25 [scraper.py:170] 📥 [HN #1] DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO
+INFO     2026-12-10 20:42:25 [scraper.py:171] 🔗 [HN #1] URL: https://maccus.fr/en/deepseek-ipo-250-billion/
+INFO     2026-12-10 20:42:25 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-10 20:42:25 [scraper.py:170] 📥 [HN #2] Gemini Transcribe 1
+INFO     2026-12-10 20:42:25 [scraper.py:171] 🔗 [HN #2] URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+INFO     2026-12-10 20:42:25 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-10 20:42:25 [scraper.py:170] 📥 [HN #3] GitLab Pushes a Prompt Injection to Every Instance
+INFO     2026-12-10 20:42:25 [scraper.py:171] 🔗 [HN #3] URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
+INFO     2026-12-10 20:42:25 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-10 20:42:25 [scraper.py:170] 📥 [HN #4] Attention (Really) Is All You Need
+INFO     2026-12-10 20:42:25 [scraper.py:171] 🔗 [HN #4] URL: https://nickalexander.org/attention-really-is-all-you-need.html
+INFO     2026-12-10 20:42:25 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-10 20:42:26 [scraper.py:170] 📥 [HN #5] The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]
+INFO     2026-12-10 20:42:26 [scraper.py:171] 🔗 [HN #5] URL: https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf
+INFO     2026-12-10 20:42:26 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-10 20:42:26 [scraper.py:170] 📥 [HN #6] Danish nonprofit Facebook alternative passed its two-year user goal in two days
+INFO     2026-12-10 20:42:26 [scraper.py:171] 🔗 [HN #6] URL: https://maccus.fr/en/theta-danish-social-network/
+INFO     2026-12-10 20:42:26 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-10 20:42:26 [scraper.py:170] 📥 [HN #7] Worst. Car Rental. Ever.
+INFO     2026-12-10 20:42:26 [scraper.py:171] 🔗 [HN #7] URL: http://blog.rongarret.info/2026/12/worst-car-rental-ever.html
+INFO     2026-12-10 20:42:26 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-10 20:42:26 [scraper.py:170] 📥 [HN #8] Qwen-SVG
+INFO     2026-12-10 20:42:26 [scraper.py:171] 🔗 [HN #8] URL: https://github.com/QwenLM/Qwen-SVG
+INFO     2026-12-10 20:42:26 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-10 20:42:26 [scraper.py:170] 📥 [HN #9] How to Build a Jet Engine from Scratch [video]
+INFO     2026-12-10 20:42:26 [scraper.py:171] 🔗 [HN #9] URL: https://www.youtube.com/watch?v=-ieJwYq4j-o
+INFO     2026-12-10 20:42:26 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-10 20:42:26 [scraper.py:170] 📥 [HN #10] MyTcl Is a Tcl/Tk IDE
+INFO     2026-12-10 20:42:26 [scraper.py:171] 🔗 [HN #10] URL: https://wiki.tcl-lang.org/page/MyTcl+2
+INFO     2026-12-10 20:42:26 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-10 20:42:26 [scraper.py:178] 🎉 [HN] All done.
+
