@@ -49135,3 +49135,36 @@ INFO     2026-12-09 18:45:47 [scraper.py:171] 🔗 [HN #10] URL: https://elm-lan
 INFO     2026-12-09 18:45:47 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-09 18:45:47 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-10 00:38:15 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-10 00:38:15 [scraper.py:170] 📥 [HN #1] The internet needs new locks. Don't let NSA pick them
+INFO     2026-12-10 00:38:15 [scraper.py:171] 🔗 [HN #1] URL: https://soghoian.net/blog/internet-needs-new-locks/
+INFO     2026-12-10 00:38:15 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-10 00:38:15 [scraper.py:170] 📥 [HN #2] Olo – A whole desktop for Linux, in the spirit of BeOS
+INFO     2026-12-10 00:38:15 [scraper.py:171] 🔗 [HN #2] URL: https://olo-desktop.com/
+INFO     2026-12-10 00:38:15 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-10 00:38:16 [scraper.py:170] 📥 [HN #3] After Oakland installed classroom air purifiers, kids missed less school
+INFO     2026-12-10 00:38:16 [scraper.py:171] 🔗 [HN #3] URL: https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/
+INFO     2026-12-10 00:38:16 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-10 00:38:16 [scraper.py:170] 📥 [HN #4] Theta – A foundation model trained on neural network weights directly
+INFO     2026-12-10 00:38:16 [scraper.py:171] 🔗 [HN #4] URL: https://weightspacelabs.ai/theta/
+INFO     2026-12-10 00:38:16 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-10 00:38:16 [scraper.py:170] 📥 [HN #5] .NET Framework flaw lets unauthenticated attackers run code
+INFO     2026-12-10 00:38:16 [scraper.py:171] 🔗 [HN #5] URL: https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce
+INFO     2026-12-10 00:38:16 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-10 00:38:16 [scraper.py:170] 📥 [HN #6] GPUI Has Its Own Repository
+INFO     2026-12-10 00:38:16 [scraper.py:171] 🔗 [HN #6] URL: https://zed.dev/blog/gpui-own-repository
+INFO     2026-12-10 00:38:16 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-10 00:38:16 [scraper.py:170] 📥 [HN #7] Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation
+INFO     2026-12-10 00:38:16 [scraper.py:171] 🔗 [HN #7] URL: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW
+INFO     2026-12-10 00:38:16 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-10 00:38:16 [scraper.py:170] 📥 [HN #8] LibreOffice downloads and donations surge as Europe grows wary of US tech
+INFO     2026-12-10 00:38:16 [scraper.py:171] 🔗 [HN #8] URL: https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394
+INFO     2026-12-10 00:38:16 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-10 00:38:17 [scraper.py:170] 📥 [HN #9] Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say
+INFO     2026-12-10 00:38:17 [scraper.py:171] 🔗 [HN #9] URL: https://twitter.com/i/trending/2130681329087906197
+INFO     2026-12-10 00:38:17 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-10 00:38:17 [scraper.py:170] 📥 [HN #10] Proofs for Free
+INFO     2026-12-10 00:38:17 [scraper.py:171] 🔗 [HN #10] URL: https://elm-lang.org/news/proofs-for-free
+INFO     2026-12-10 00:38:17 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-10 00:38:17 [scraper.py:178] 🎉 [HN] All done.
+
