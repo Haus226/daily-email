@@ -49168,3 +49168,36 @@ INFO     2026-12-10 00:38:17 [scraper.py:171] 🔗 [HN #10] URL: https://elm-lan
 INFO     2026-12-10 00:38:17 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-10 00:38:17 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-10 14:10:49 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-10 14:10:49 [scraper.py:170] 📥 [HN #1] GitHub Sponsors took a $1k fee on a $1k donation
+INFO     2026-12-10 14:10:49 [scraper.py:171] 🔗 [HN #1] URL: https://hyperknot.com/blog/github-sponsors-fee-bug/
+INFO     2026-12-10 14:10:49 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-10 14:10:49 [scraper.py:170] 📥 [HN #2] Danish nonprofit Facebook alternative passed its two-year user goal in two days
+INFO     2026-12-10 14:10:49 [scraper.py:171] 🔗 [HN #2] URL: https://maccus.fr/en/theta-danish-social-network/
+INFO     2026-12-10 14:10:49 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-10 14:10:49 [scraper.py:170] 📥 [HN #3] Qwen-SVG
+INFO     2026-12-10 14:10:49 [scraper.py:171] 🔗 [HN #3] URL: https://github.com/QwenLM/Qwen-SVG
+INFO     2026-12-10 14:10:49 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-10 14:10:50 [scraper.py:170] 📥 [HN #4] Raspberry Pi 5 sees suspend to RAM support
+INFO     2026-12-10 14:10:50 [scraper.py:171] 🔗 [HN #4] URL: https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/
+INFO     2026-12-10 14:10:50 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-10 14:10:50 [scraper.py:170] 📥 [HN #5] Cloudflare's forced withdrawal of 1.1.1.1 from Belgium
+INFO     2026-12-10 14:10:50 [scraper.py:171] 🔗 [HN #5] URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/
+INFO     2026-12-10 14:10:50 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-10 14:10:50 [scraper.py:170] 📥 [HN #6] Programming Vehicles in Games
+INFO     2026-12-10 14:10:50 [scraper.py:171] 🔗 [HN #6] URL: https://wassimulator.com/blog/programming-vehicles-in-games
+INFO     2026-12-10 14:10:50 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-10 14:10:51 [scraper.py:170] 📥 [HN #7] Apple tests locking iPhone apps over missed device payments
+INFO     2026-12-10 14:10:51 [scraper.py:171] 🔗 [HN #7] URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/
+INFO     2026-12-10 14:10:51 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-10 14:10:51 [scraper.py:170] 📥 [HN #8] Run iOS 27 as an App on Android
+INFO     2026-12-10 14:10:51 [scraper.py:171] 🔗 [HN #8] URL: https://github.com/tiann/iDroid
+INFO     2026-12-10 14:10:51 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-10 14:10:51 [scraper.py:170] 📥 [HN #9] The internet needs new locks. Don't let NSA pick them
+INFO     2026-12-10 14:10:51 [scraper.py:171] 🔗 [HN #9] URL: https://soghoian.net/blog/internet-needs-new-locks/
+INFO     2026-12-10 14:10:51 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-10 14:10:51 [scraper.py:170] 📥 [HN #10] Vevo Is Ending Operations, but the Music Videos Will Remain
+INFO     2026-12-10 14:10:51 [scraper.py:171] 🔗 [HN #10] URL: https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/
+INFO     2026-12-10 14:10:51 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-10 14:10:51 [scraper.py:178] 🎉 [HN] All done.
+
