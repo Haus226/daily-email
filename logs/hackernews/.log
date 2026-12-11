@@ -49234,3 +49234,36 @@ INFO     2026-12-10 20:42:26 [scraper.py:171] 🔗 [HN #10] URL: https://wiki.tc
 INFO     2026-12-10 20:42:26 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-10 20:42:26 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-11 03:04:14 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-11 03:04:14 [scraper.py:170] 📥 [HN #1] Pretraining Data Can Play a Large Role in Misalignment
+INFO     2026-12-11 03:04:14 [scraper.py:171] 🔗 [HN #1] URL: https://alignment.anthropic.com/2026/pretraining-misalignment/
+INFO     2026-12-11 03:04:14 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-11 03:04:15 [scraper.py:170] 📥 [HN #2] GitLab pushes a prompt injection to every instance
+INFO     2026-12-11 03:04:15 [scraper.py:171] 🔗 [HN #2] URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
+INFO     2026-12-11 03:04:15 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-11 03:04:15 [scraper.py:170] 📥 [HN #3] Bring back netbooks please
+INFO     2026-12-11 03:04:15 [scraper.py:171] 🔗 [HN #3] URL: https://jetgirl.art/bring-back-netbooks-please/
+INFO     2026-12-11 03:04:15 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-11 03:04:15 [scraper.py:170] 📥 [HN #4] Attention really is all you need
+INFO     2026-12-11 03:04:15 [scraper.py:171] 🔗 [HN #4] URL: https://nickalexander.org/attention-really-is-all-you-need.html
+INFO     2026-12-11 03:04:15 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-11 03:04:15 [scraper.py:170] 📥 [HN #5] Evangelion UI
+INFO     2026-12-11 03:04:15 [scraper.py:171] 🔗 [HN #5] URL: https://www.ff.bio/ui/evangelion
+INFO     2026-12-11 03:04:15 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-11 03:04:15 [scraper.py:170] 📥 [HN #6] Gemini Transcribe 1
+INFO     2026-12-11 03:04:15 [scraper.py:171] 🔗 [HN #6] URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+INFO     2026-12-11 03:04:15 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-11 03:04:16 [scraper.py:170] 📥 [HN #7] Breaking HDCP 2.x – Part 1: Keys in the Firmware
+INFO     2026-12-11 03:04:16 [scraper.py:171] 🔗 [HN #7] URL: https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html
+INFO     2026-12-11 03:04:16 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-11 03:04:16 [scraper.py:170] 📥 [HN #8] Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded
+INFO     2026-12-11 03:04:16 [scraper.py:171] 🔗 [HN #8] URL: https://thanosapollo.org/posts/romacs-intro/
+INFO     2026-12-11 03:04:16 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-11 03:04:16 [scraper.py:170] 📥 [HN #9] Artex: AI autonomous penetration testing system
+INFO     2026-12-11 03:04:16 [scraper.py:171] 🔗 [HN #9] URL: https://github.com/BaaRai/ARTEX
+INFO     2026-12-11 03:04:16 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-11 03:04:16 [scraper.py:170] 📥 [HN #10] Qwen-SVG
+INFO     2026-12-11 03:04:16 [scraper.py:171] 🔗 [HN #10] URL: https://github.com/QwenLM/Qwen-SVG
+INFO     2026-12-11 03:04:16 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-11 03:04:16 [scraper.py:178] 🎉 [HN] All done.
+
