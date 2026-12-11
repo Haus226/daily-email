@@ -49300,3 +49300,36 @@ INFO     2026-12-11 14:46:05 [scraper.py:171] 🔗 [HN #10] URL: https://github.
 INFO     2026-12-11 14:46:05 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-11 14:46:05 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-11 21:49:16 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-11 21:49:16 [scraper.py:170] 📥 [HN #1] GPT-6.3 Astra
+INFO     2026-12-11 21:49:16 [scraper.py:171] 🔗 [HN #1] URL: https://openai.com/index/introducing-gpt-6-3-astra/
+INFO     2026-12-11 21:49:16 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-11 21:49:16 [scraper.py:170] 📥 [HN #2] MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead
+INFO     2026-12-11 21:49:16 [scraper.py:171] 🔗 [HN #2] URL: https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/
+INFO     2026-12-11 21:49:16 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-11 21:49:16 [scraper.py:170] 📥 [HN #3] Jank is being renamed to ClojureNative
+INFO     2026-12-11 21:49:16 [scraper.py:171] 🔗 [HN #3] URL: https://jank-lang.org/blog/2026-12-11-clojurenative/
+INFO     2026-12-11 21:49:16 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-11 21:49:17 [scraper.py:170] 📥 [HN #4] Crush v1.0.0
+INFO     2026-12-11 21:49:17 [scraper.py:171] 🔗 [HN #4] URL: https://github.com/charmbracelet/crush/releases/tag/v1.0.0
+INFO     2026-12-11 21:49:17 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-11 21:49:17 [scraper.py:170] 📥 [HN #5] Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning
+INFO     2026-12-11 21:49:17 [scraper.py:171] 🔗 [HN #5] URL: https://arxiv.org/abs/2509.24372
+INFO     2026-12-11 21:49:17 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-11 21:49:17 [scraper.py:170] 📥 [HN #6] OpenFace – A permanent archive for open-source AI models
+INFO     2026-12-11 21:49:17 [scraper.py:171] 🔗 [HN #6] URL: https://openface.co/
+INFO     2026-12-11 21:49:17 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-11 21:49:17 [scraper.py:170] 📥 [HN #7] Lean is cool, but have you heard of Dafny?
+INFO     2026-12-11 21:49:17 [scraper.py:171] 🔗 [HN #7] URL: https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny
+INFO     2026-12-11 21:49:17 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-11 21:49:17 [scraper.py:170] 📥 [HN #8] RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards
+INFO     2026-12-11 21:49:17 [scraper.py:171] 🔗 [HN #8] URL: https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/
+INFO     2026-12-11 21:49:17 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-11 21:49:17 [scraper.py:170] 📥 [HN #9] Designing fault-tolerant industrial networks: Lessons learned the hard way
+INFO     2026-12-11 21:49:17 [scraper.py:171] 🔗 [HN #9] URL: https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn
+INFO     2026-12-11 21:49:17 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-11 21:49:18 [scraper.py:170] 📥 [HN #10] IBM banning communications about HashiCorp incident
+INFO     2026-12-11 21:49:18 [scraper.py:171] 🔗 [HN #10] URL: https://twitter.com/GergelyOrosz/status/2131474363119800642
+INFO     2026-12-11 21:49:18 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-11 21:49:18 [scraper.py:178] 🎉 [HN] All done.
+
