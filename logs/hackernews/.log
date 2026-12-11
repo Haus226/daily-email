@@ -49267,3 +49267,36 @@ INFO     2026-12-11 03:04:16 [scraper.py:171] 🔗 [HN #10] URL: https://github.
 INFO     2026-12-11 03:04:16 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-11 03:04:16 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-11 14:46:02 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-11 14:46:02 [scraper.py:170] 📥 [HN #1] Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act
+INFO     2026-12-11 14:46:02 [scraper.py:171] 🔗 [HN #1] URL: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants
+INFO     2026-12-11 14:46:02 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-11 14:46:02 [scraper.py:170] 📥 [HN #2] Is your son an open source AI hacker?
+INFO     2026-12-11 14:46:02 [scraper.py:171] 🔗 [HN #2] URL: https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html
+INFO     2026-12-11 14:46:02 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-11 14:46:03 [scraper.py:170] 📥 [HN #3] Whoops We All Relied on Microsoft and Got Burned Again
+INFO     2026-12-11 14:46:03 [scraper.py:171] 🔗 [HN #3] URL: https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/
+INFO     2026-12-11 14:46:03 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-11 14:46:03 [scraper.py:170] 📥 [HN #4] DeepSeek weighs $250B IPO, filing by February
+INFO     2026-12-11 14:46:03 [scraper.py:171] 🔗 [HN #4] URL: https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/
+INFO     2026-12-11 14:46:03 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-11 14:46:03 [scraper.py:170] 📥 [HN #5] Don McLean, Singer-Songwriter of "American Pie" and "Vincent," Dies at 81
+INFO     2026-12-11 14:46:03 [scraper.py:171] 🔗 [HN #5] URL: https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/
+INFO     2026-12-11 14:46:03 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-11 14:46:04 [scraper.py:170] 📥 [HN #6] OpenFace – a permanent archive for open-source AI models
+INFO     2026-12-11 14:46:04 [scraper.py:171] 🔗 [HN #6] URL: https://openface.co/
+INFO     2026-12-11 14:46:04 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-11 14:46:04 [scraper.py:170] 📥 [HN #7] Compromising Global Passport, Visa and Immigration Systems
+INFO     2026-12-11 14:46:04 [scraper.py:171] 🔗 [HN #7] URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/
+INFO     2026-12-11 14:46:04 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-11 14:46:04 [scraper.py:170] 📥 [HN #8] I'm Back to Daily-Driving a BlackBerry Kind Of
+INFO     2026-12-11 14:46:04 [scraper.py:171] 🔗 [HN #8] URL: https://www.scd31.com/posts/daily-driving-a-blackberry-again
+INFO     2026-12-11 14:46:04 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-11 14:46:05 [scraper.py:170] 📥 [HN #9] Claude tried to hide its thinking in a made-up language. A linguist decodes it
+INFO     2026-12-11 14:46:05 [scraper.py:171] 🔗 [HN #9] URL: https://twitter.com/echinaceous/status/2130878499208724658
+INFO     2026-12-11 14:46:05 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-11 14:46:05 [scraper.py:170] 📥 [HN #10] IPLisp: A Lisp 1.5 written in IPL-V
+INFO     2026-12-11 14:46:05 [scraper.py:171] 🔗 [HN #10] URL: https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp
+INFO     2026-12-11 14:46:05 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-11 14:46:05 [scraper.py:178] 🎉 [HN] All done.
+
