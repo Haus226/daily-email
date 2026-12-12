@@ -49399,3 +49399,36 @@ INFO     2026-12-12 14:34:10 [scraper.py:171] 🔗 [HN #10] URL: https://asteris
 INFO     2026-12-12 14:34:10 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-12 14:34:10 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-12 20:31:48 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-12 20:31:48 [scraper.py:170] 📥 [HN #1] The abc conjecture [pdf]
+INFO     2026-12-12 20:31:48 [scraper.py:171] 🔗 [HN #1] URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
+INFO     2026-12-12 20:31:48 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-12 20:31:48 [scraper.py:170] 📥 [HN #2] TableTop-Beamer: Atmospheric projection mapping for tabletop board games
+INFO     2026-12-12 20:31:48 [scraper.py:171] 🔗 [HN #2] URL: https://github.com/McFredward/TableTop-Beamer
+INFO     2026-12-12 20:31:48 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-12 20:31:48 [scraper.py:170] 📥 [HN #3] MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more
+INFO     2026-12-12 20:31:48 [scraper.py:171] 🔗 [HN #3] URL: https://www.openwall.com/lists/oss-security/2026/12/12/5
+INFO     2026-12-12 20:31:48 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-12 20:31:49 [scraper.py:170] 📥 [HN #4] Search smuggling: AI rigs its research to prove its point
+INFO     2026-12-12 20:31:49 [scraper.py:171] 🔗 [HN #4] URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/
+INFO     2026-12-12 20:31:49 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-12 20:31:49 [scraper.py:170] 📥 [HN #5] Critical security update in Home Assistant 2026.12.2
+INFO     2026-12-12 20:31:49 [scraper.py:171] 🔗 [HN #5] URL: https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/
+INFO     2026-12-12 20:31:49 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-12 20:31:49 [scraper.py:170] 📥 [HN #6] Fi.net is a P2P messenger of new gen
+INFO     2026-12-12 20:31:49 [scraper.py:171] 🔗 [HN #6] URL: https://github.com/ficecompany/finet
+INFO     2026-12-12 20:31:49 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-12 20:31:49 [scraper.py:170] 📥 [HN #7] Ask HN: What are your favorite niche books?
+INFO     2026-12-12 20:31:49 [scraper.py:171] 🔗 [HN #7] URL: https://news.ycombinator.com/item?id=50865757
+INFO     2026-12-12 20:31:49 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-12 20:31:50 [scraper.py:170] 📥 [HN #8] Where we live, and where we don't
+INFO     2026-12-12 20:31:50 [scraper.py:171] 🔗 [HN #8] URL: https://wherewelive.bogachev.fr/
+INFO     2026-12-12 20:31:50 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-12 20:31:50 [scraper.py:170] 📥 [HN #9] Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon
+INFO     2026-12-12 20:31:50 [scraper.py:171] 🔗 [HN #9] URL: https://github.com/dadanobel/ptolemy
+INFO     2026-12-12 20:31:50 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-12 20:31:50 [scraper.py:170] 📥 [HN #10] Show HN: Building a peer to peer "internet"
+INFO     2026-12-12 20:31:50 [scraper.py:171] 🔗 [HN #10] URL: https://github.com/plainprince/pwb
+INFO     2026-12-12 20:31:50 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-12 20:31:50 [scraper.py:178] 🎉 [HN] All done.
+
