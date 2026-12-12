@@ -49366,3 +49366,36 @@ INFO     2026-12-12 03:03:50 [scraper.py:171] 🔗 [HN #10] URL: https://asteris
 INFO     2026-12-12 03:03:50 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-12 03:03:50 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-12 14:34:08 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-12 14:34:08 [scraper.py:170] 📥 [HN #1] Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent
+INFO     2026-12-12 14:34:08 [scraper.py:171] 🔗 [HN #1] URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups
+INFO     2026-12-12 14:34:08 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-12 14:34:08 [scraper.py:170] 📥 [HN #2] Search smuggling: AI rigs its research to prove its point
+INFO     2026-12-12 14:34:08 [scraper.py:171] 🔗 [HN #2] URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/
+INFO     2026-12-12 14:34:08 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-12 14:34:09 [scraper.py:170] 📥 [HN #3] Phosphor3D (rendering 3D in HTML5 like it's 1996)
+INFO     2026-12-12 14:34:09 [scraper.py:171] 🔗 [HN #3] URL: https://engineersneedart.com/blog/phosphor/phosphor.html
+INFO     2026-12-12 14:34:09 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-12 14:34:09 [scraper.py:170] 📥 [HN #4] GPT-6.3 Astra
+INFO     2026-12-12 14:34:09 [scraper.py:171] 🔗 [HN #4] URL: https://openai.com/index/introducing-gpt-6-3-astra/
+INFO     2026-12-12 14:34:09 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-12 14:34:09 [scraper.py:170] 📥 [HN #5] Show HN: Building a Peer to Peer "Internet"
+INFO     2026-12-12 14:34:09 [scraper.py:171] 🔗 [HN #5] URL: https://github.com/plainprince/pwb
+INFO     2026-12-12 14:34:09 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-12 14:34:09 [scraper.py:170] 📥 [HN #6] What the Old Internet Was and Why It Was Better
+INFO     2026-12-12 14:34:09 [scraper.py:171] 🔗 [HN #6] URL: https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html
+INFO     2026-12-12 14:34:09 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-12 14:34:10 [scraper.py:170] 📥 [HN #7] Notes on the TRACE Act
+INFO     2026-12-12 14:34:10 [scraper.py:171] 🔗 [HN #7] URL: https://neilmacintyre.com/posts/trace-act/
+INFO     2026-12-12 14:34:10 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-12 14:34:10 [scraper.py:170] 📥 [HN #8] Which UK city leaves you with the most money after rent?
+INFO     2026-12-12 14:34:10 [scraper.py:171] 🔗 [HN #8] URL: https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026
+INFO     2026-12-12 14:34:10 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-12 14:34:10 [scraper.py:170] 📥 [HN #9] Theorems That Scale
+INFO     2026-12-12 14:34:10 [scraper.py:171] 🔗 [HN #9] URL: https://theorem.dev/blog/theorems-that-scale/
+INFO     2026-12-12 14:34:10 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-12 14:34:10 [scraper.py:170] 📥 [HN #10] How Diplomats See the World
+INFO     2026-12-12 14:34:10 [scraper.py:171] 🔗 [HN #10] URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world
+INFO     2026-12-12 14:34:10 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-12 14:34:10 [scraper.py:178] 🎉 [HN] All done.
+
