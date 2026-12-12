@@ -7453,3 +7453,8 @@ INFO     2026-12-11 21:49:16 [scraper.py:390] 📥 [TAROT] Card: Nine of Cups
 INFO     2026-12-11 21:49:16 [scraper.py:415] 🤖 [TAROT] Guidance generated successfully
 INFO     2026-12-11 21:49:16 [scraper.py:454] ✅ [TAROT] Successfully fetched.
 
+INFO     2026-12-12 03:03:47 [scraper.py:375] 🚀 [TAROT] Starting to fetch Tarot Card of the Day
+INFO     2026-12-12 03:03:47 [scraper.py:390] 📥 [TAROT] Card: Queen of Cups
+INFO     2026-12-12 03:03:48 [scraper.py:415] 🤖 [TAROT] Guidance generated successfully
+INFO     2026-12-12 03:03:48 [scraper.py:454] ✅ [TAROT] Successfully fetched.
+

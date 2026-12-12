@@ -49333,3 +49333,36 @@ INFO     2026-12-11 21:49:18 [scraper.py:171] 🔗 [HN #10] URL: https://twitter
 INFO     2026-12-11 21:49:18 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-11 21:49:18 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-12 03:03:47 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-12 03:03:48 [scraper.py:170] 📥 [HN #1] GPT-6.3 Astra
+INFO     2026-12-12 03:03:48 [scraper.py:171] 🔗 [HN #1] URL: https://openai.com/index/introducing-gpt-6-3-astra/
+INFO     2026-12-12 03:03:48 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-12 03:03:48 [scraper.py:170] 📥 [HN #2] Cosmopolitan v5.0
+INFO     2026-12-12 03:03:48 [scraper.py:171] 🔗 [HN #2] URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0
+INFO     2026-12-12 03:03:48 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-12 03:03:48 [scraper.py:170] 📥 [HN #3] Portable Markdown – A PDF Alternative
+INFO     2026-12-12 03:03:48 [scraper.py:171] 🔗 [HN #3] URL: https://portablemarkdown.com
+INFO     2026-12-12 03:03:48 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-12 03:03:49 [scraper.py:170] 📥 [HN #4] Show HN: I built a retro game console for my kids
+INFO     2026-12-12 03:03:49 [scraper.py:171] 🔗 [HN #4] URL: https://simedw.com/2026/12/10/skiva-retro-console/
+INFO     2026-12-12 03:03:49 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-12 03:03:49 [scraper.py:170] 📥 [HN #5] Detecting unreported random number generation in scientific papers
+INFO     2026-12-12 03:03:49 [scraper.py:171] 🔗 [HN #5] URL: https://moreisdifferent.blog/p/detecting-random-number-generator
+INFO     2026-12-12 03:03:49 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-12 03:03:49 [scraper.py:170] 📥 [HN #6] Jank is being renamed to ClojureNative
+INFO     2026-12-12 03:03:49 [scraper.py:171] 🔗 [HN #6] URL: https://jank-lang.org/blog/2026-12-11-clojurenative/
+INFO     2026-12-12 03:03:49 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-12 03:03:49 [scraper.py:170] 📥 [HN #7] I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet
+INFO     2026-12-12 03:03:49 [scraper.py:171] 🔗 [HN #7] URL: https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html
+INFO     2026-12-12 03:03:49 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-12 03:03:49 [scraper.py:170] 📥 [HN #8] OpenFace – A permanent archive for open-source AI models
+INFO     2026-12-12 03:03:49 [scraper.py:171] 🔗 [HN #8] URL: https://openface.co/
+INFO     2026-12-12 03:03:49 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-12 03:03:50 [scraper.py:170] 📥 [HN #9] A kind thing more people should do
+INFO     2026-12-12 03:03:50 [scraper.py:171] 🔗 [HN #9] URL: https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/
+INFO     2026-12-12 03:03:50 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-12 03:03:50 [scraper.py:170] 📥 [HN #10] How Diplomats See the World
+INFO     2026-12-12 03:03:50 [scraper.py:171] 🔗 [HN #10] URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world
+INFO     2026-12-12 03:03:50 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-12 03:03:50 [scraper.py:178] 🎉 [HN] All done.
+
