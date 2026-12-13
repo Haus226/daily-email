@@ -49465,3 +49465,36 @@ INFO     2026-12-13 01:50:40 [scraper.py:171] 🔗 [HN #10] URL: https://github.
 INFO     2026-12-13 01:50:40 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-13 01:50:40 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-13 13:02:11 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-13 13:02:11 [scraper.py:170] 📥 [HN #1] Ask HN: What are you optimistic about?
+INFO     2026-12-13 13:02:11 [scraper.py:171] 🔗 [HN #1] URL: https://news.ycombinator.com/item?id=50872798
+INFO     2026-12-13 13:02:11 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-13 13:02:11 [scraper.py:170] 📥 [HN #2] Disappearing White Christmas
+INFO     2026-12-13 13:02:11 [scraper.py:171] 🔗 [HN #2] URL: https://www.adriankrebs.ch/blog/white-christmas/
+INFO     2026-12-13 13:02:11 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-13 13:02:11 [scraper.py:170] 📥 [HN #3] Memory safe C and C++, checked at compile time
+INFO     2026-12-13 13:02:11 [scraper.py:171] 🔗 [HN #3] URL: https://safe-c-project.github.io/
+INFO     2026-12-13 13:02:11 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-13 13:02:12 [scraper.py:170] 📥 [HN #4] I found re-used images in Alzheimer's papers
+INFO     2026-12-13 13:02:12 [scraper.py:171] 🔗 [HN #4] URL: https://science.caseyhandmer.com/alzheimers/
+INFO     2026-12-13 13:02:12 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-13 13:02:12 [scraper.py:170] 📥 [HN #5] The extended Riemann hypothesis
+INFO     2026-12-13 13:02:12 [scraper.py:171] 🔗 [HN #5] URL: https://math.mit.edu/~drew/erh/
+INFO     2026-12-13 13:02:12 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-13 13:02:12 [scraper.py:170] 📥 [HN #6] Engineered fabric cools skin by up to 12°C in extreme heat
+INFO     2026-12-13 13:02:12 [scraper.py:171] 🔗 [HN #6] URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat
+INFO     2026-12-13 13:02:12 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-13 13:02:13 [scraper.py:170] 📥 [HN #7] The CertiRocq Verified Compiler
+INFO     2026-12-13 13:02:13 [scraper.py:171] 🔗 [HN #7] URL: https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/
+INFO     2026-12-13 13:02:13 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-13 13:02:13 [scraper.py:170] 📥 [HN #8] The abc conjecture [pdf]
+INFO     2026-12-13 13:02:13 [scraper.py:171] 🔗 [HN #8] URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
+INFO     2026-12-13 13:02:13 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-13 13:02:13 [scraper.py:170] 📥 [HN #9] Extracting Smart Home Device Firmware with Electromagnetic Fault Injection
+INFO     2026-12-13 13:02:13 [scraper.py:171] 🔗 [HN #9] URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md
+INFO     2026-12-13 13:02:13 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-13 13:02:13 [scraper.py:170] 📥 [HN #10] Periodic Table of Endangered Elements
+INFO     2026-12-13 13:02:13 [scraper.py:171] 🔗 [HN #10] URL: https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html
+INFO     2026-12-13 13:02:13 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-13 13:02:13 [scraper.py:178] 🎉 [HN] All done.
+
