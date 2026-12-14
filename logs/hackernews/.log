@@ -49564,3 +49564,36 @@ INFO     2026-12-14 01:36:31 [scraper.py:171] 🔗 [HN #10] URL: https://david.a
 INFO     2026-12-14 01:36:31 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-14 01:36:31 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-14 13:43:45 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-14 13:43:45 [scraper.py:170] 📥 [HN #1] DeepSeek-v4.1-Flash-1214
+INFO     2026-12-14 13:43:45 [scraper.py:171] 🔗 [HN #1] URL: https://api-docs.deepseek.com/zh-cn/updates/
+INFO     2026-12-14 13:43:45 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-14 13:43:46 [scraper.py:170] 📥 [HN #2] GitHub Sponsors is still not paying thousands of dollars to open source devs
+INFO     2026-12-14 13:43:46 [scraper.py:171] 🔗 [HN #2] URL: https://tadhglewis.dev/github-sponsors-not-paid/
+INFO     2026-12-14 13:43:46 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-14 13:43:46 [scraper.py:170] 📥 [HN #3] Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log
+INFO     2026-12-14 13:43:46 [scraper.py:171] 🔗 [HN #3] URL: https://github.com/google-antigravity/antigravity-cli/issues/1641
+INFO     2026-12-14 13:43:46 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-14 13:43:46 [scraper.py:170] 📥 [HN #4] Advent of NT4
+INFO     2026-12-14 13:43:46 [scraper.py:171] 🔗 [HN #4] URL: https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html
+INFO     2026-12-14 13:43:46 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-14 13:43:46 [scraper.py:170] 📥 [HN #5] I’m leaving Canonical and planning to support open source software in Namibia
+INFO     2026-12-14 13:43:46 [scraper.py:171] 🔗 [HN #5] URL: https://vurt.org/articles/leaving-canonical/
+INFO     2026-12-14 13:43:46 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-14 13:43:47 [scraper.py:170] 📥 [HN #6] Radio ga ga replaces screens with analog dials and e-ink display for AI audio
+INFO     2026-12-14 13:43:47 [scraper.py:171] 🔗 [HN #6] URL: https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/
+INFO     2026-12-14 13:43:47 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-14 13:43:47 [scraper.py:170] 📥 [HN #7] Show HN: Clackety – Mechanical keyboard sounds for the web
+INFO     2026-12-14 13:43:47 [scraper.py:171] 🔗 [HN #7] URL: https://clackety.hunvreus.workers.dev/
+INFO     2026-12-14 13:43:47 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-14 13:43:47 [scraper.py:170] 📥 [HN #8] Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release
+INFO     2026-12-14 13:43:47 [scraper.py:171] 🔗 [HN #8] URL: https://gravitylinux.org/blog/m4-release/
+INFO     2026-12-14 13:43:47 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-14 13:43:48 [scraper.py:170] 📥 [HN #9] Strudel Flow: a flow-based musical sequencer
+INFO     2026-12-14 13:43:48 [scraper.py:171] 🔗 [HN #9] URL: https://xyflow.com/strudel-flow
+INFO     2026-12-14 13:43:48 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-14 13:43:48 [scraper.py:170] 📥 [HN #10] Loading the Dice in SQLite
+INFO     2026-12-14 13:43:48 [scraper.py:171] 🔗 [HN #10] URL: https://philipotoole.com/loading-the-dice-in-sqlite/
+INFO     2026-12-14 13:43:48 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-14 13:43:48 [scraper.py:178] 🎉 [HN] All done.
+

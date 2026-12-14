@@ -25417,3 +25417,24 @@ INFO     2026-12-14 01:36:31 [scraper.py:154] ✅ [EO] Successfully fetched.
 
 INFO     2026-12-14 01:36:31 [scraper.py:154] ✅ [EO] Successfully fetched.
 
+INFO     2026-12-14 13:43:42 [scraper.py:111] 🚀 [EO] Starting to fetch Earth Observatory Image of the Day
+INFO     2026-12-14 13:43:45 [scraper.py:76] 🚀 [EO] Starting to fetch LLM Summary
+INFO     2026-12-14 13:43:45 [scraper.py:97] 🤖 [EO] LLM Summary fetched successfully: No summary available
+INFO     2026-12-14 13:43:45 [scraper.py:133] 📥 [EO] Title: Record Heat in California’s Coastal Waters
+INFO     2026-12-14 13:43:45 [scraper.py:134] 🖼️ [EO] Image URL: https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california’s-coastal-waters/marineheatwave_mur_20261209_th.jpg?fit=clip&w=300&h=200
+INFO     2026-12-14 13:43:45 [scraper.py:154] ✅ [EO] Successfully fetched.
+
+INFO     2026-12-14 13:43:45 [scraper.py:111] 🚀 [EO] Starting to fetch Earth Observatory Image of the Day
+INFO     2026-12-14 13:43:45 [scraper.py:111] 🚀 [EO] Starting to fetch Earth Observatory Image of the Day
+INFO     2026-12-14 13:43:46 [scraper.py:76] 🚀 [EO] Starting to fetch LLM Summary
+INFO     2026-12-14 13:43:46 [scraper.py:76] 🚀 [EO] Starting to fetch LLM Summary
+INFO     2026-12-14 13:43:46 [scraper.py:97] 🤖 [EO] LLM Summary fetched successfully: No summary available
+INFO     2026-12-14 13:43:46 [scraper.py:97] 🤖 [EO] LLM Summary fetched successfully: No summary available
+INFO     2026-12-14 13:43:46 [scraper.py:133] 📥 [EO] Title: Record Heat in California’s Coastal Waters
+INFO     2026-12-14 13:43:46 [scraper.py:133] 📥 [EO] Title: Record Heat in California’s Coastal Waters
+INFO     2026-12-14 13:43:46 [scraper.py:134] 🖼️ [EO] Image URL: https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california’s-coastal-waters/marineheatwave_mur_20261209_th.jpg?fit=clip&w=300&h=200
+INFO     2026-12-14 13:43:46 [scraper.py:134] 🖼️ [EO] Image URL: https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california’s-coastal-waters/marineheatwave_mur_20261209_th.jpg?fit=clip&w=300&h=200
+INFO     2026-12-14 13:43:46 [scraper.py:154] ✅ [EO] Successfully fetched.
+
+INFO     2026-12-14 13:43:46 [scraper.py:154] ✅ [EO] Successfully fetched.
+
