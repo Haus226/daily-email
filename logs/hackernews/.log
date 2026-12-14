@@ -49531,3 +49531,36 @@ INFO     2026-12-13 19:48:18 [scraper.py:171] 🔗 [HN #10] URL: https://www.col
 INFO     2026-12-13 19:48:18 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-13 19:48:18 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-14 01:36:29 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-14 01:36:30 [scraper.py:170] 📥 [HN #1] CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key
+INFO     2026-12-14 01:36:30 [scraper.py:171] 🔗 [HN #1] URL: https://nvd.nist.gov/vuln/detail/cve-2026-146431
+INFO     2026-12-14 01:36:30 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-14 01:36:30 [scraper.py:170] 📥 [HN #2] Why I Am Leaving Canonical
+INFO     2026-12-14 01:36:30 [scraper.py:171] 🔗 [HN #2] URL: https://vurt.org/articles/leaving-canonical/
+INFO     2026-12-14 01:36:30 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-14 01:36:30 [scraper.py:170] 📥 [HN #3] Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release
+INFO     2026-12-14 01:36:30 [scraper.py:171] 🔗 [HN #3] URL: https://gravitylinux.org/blog/m4-release/
+INFO     2026-12-14 01:36:30 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-14 01:36:30 [scraper.py:170] 📥 [HN #4] Ask HN: What are you working on? (December 2026)
+INFO     2026-12-14 01:36:30 [scraper.py:171] 🔗 [HN #4] URL: https://news.ycombinator.com/item?id=50880426
+INFO     2026-12-14 01:36:30 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-14 01:36:30 [scraper.py:170] 📥 [HN #5] Ancient DNA shows no sign of modern dog breeds until the Middle Ages
+INFO     2026-12-14 01:36:30 [scraper.py:171] 🔗 [HN #5] URL: https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/
+INFO     2026-12-14 01:36:30 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-14 01:36:31 [scraper.py:170] 📥 [HN #6] Native macOS on OnePlus Pad 2 Pro
+INFO     2026-12-14 01:36:31 [scraper.py:171] 🔗 [HN #6] URL: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md
+INFO     2026-12-14 01:36:31 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-14 01:36:31 [scraper.py:170] 📥 [HN #7] The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth
+INFO     2026-12-14 01:36:31 [scraper.py:171] 🔗 [HN #7] URL: https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth
+INFO     2026-12-14 01:36:31 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-14 01:36:31 [scraper.py:170] 📥 [HN #8] Google Fi adds Verizon as a second 5G network
+INFO     2026-12-14 01:36:31 [scraper.py:171] 🔗 [HN #8] URL: https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/
+INFO     2026-12-14 01:36:31 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-14 01:36:31 [scraper.py:170] 📥 [HN #9] Photographic VR at 30 FPS on a 90 MHz Pentium in 1994
+INFO     2026-12-14 01:36:31 [scraper.py:171] 🔗 [HN #9] URL: https://colo.to/vtv.html
+INFO     2026-12-14 01:36:31 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-14 01:36:31 [scraper.py:170] 📥 [HN #10] First steps on a new server
+INFO     2026-12-14 01:36:31 [scraper.py:171] 🔗 [HN #10] URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/
+INFO     2026-12-14 01:36:31 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-14 01:36:31 [scraper.py:178] 🎉 [HN] All done.
+
