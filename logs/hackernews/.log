@@ -49630,3 +49630,36 @@ INFO     2026-12-14 22:10:58 [scraper.py:171] 🔗 [HN #10] URL: https://status.
 INFO     2026-12-14 22:10:58 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-14 22:10:58 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-15 07:23:20 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-15 07:23:20 [scraper.py:170] 📥 [HN #1] GPT-6.3 Astra is a beast at video creation and 3D modeling
+INFO     2026-12-15 07:23:20 [scraper.py:171] 🔗 [HN #1] URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
+INFO     2026-12-15 07:23:20 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-15 07:23:20 [scraper.py:170] 📥 [HN #2] Skydive
+INFO     2026-12-15 07:23:20 [scraper.py:171] 🔗 [HN #2] URL: https://openai.com/index/meet-skydive/
+INFO     2026-12-15 07:23:20 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-15 07:23:21 [scraper.py:170] 📥 [HN #3] DeepSeek-v4.1-Flash-1214
+INFO     2026-12-15 07:23:21 [scraper.py:171] 🔗 [HN #3] URL: https://api-docs.deepseek.com/zh-cn/updates/
+INFO     2026-12-15 07:23:21 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-15 07:23:21 [scraper.py:170] 📥 [HN #4] Qualcomm builds its next flagship phone chip like a laptop processor
+INFO     2026-12-15 07:23:21 [scraper.py:171] 🔗 [HN #4] URL: https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html
+INFO     2026-12-15 07:23:21 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-15 07:23:21 [scraper.py:170] 📥 [HN #5] How to get P-384 certificates from Let's Encrypt
+INFO     2026-12-15 07:23:21 [scraper.py:171] 🔗 [HN #5] URL: https://sslboard.com/blog/p384-certificates-lets-encrypt.md/
+INFO     2026-12-15 07:23:21 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-15 07:23:21 [scraper.py:170] 📥 [HN #6] Technical Review at Oxide
+INFO     2026-12-15 07:23:21 [scraper.py:171] 🔗 [HN #6] URL: https://rfd.shared.oxide.computer/rfd/0801
+INFO     2026-12-15 07:23:21 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-15 07:23:21 [scraper.py:170] 📥 [HN #7] MacBooks can feel what you type: read keystrokes from the built-in motion sensor
+INFO     2026-12-15 07:23:21 [scraper.py:171] 🔗 [HN #7] URL: https://github.com/ds-kimi/keytremor
+INFO     2026-12-15 07:23:21 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-15 07:23:21 [scraper.py:170] 📥 [HN #8] Unauthorized access to the information system of France's Ministry of Finance
+INFO     2026-12-15 07:23:21 [scraper.py:171] 🔗 [HN #8] URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/
+INFO     2026-12-15 07:23:21 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-15 07:23:22 [scraper.py:170] 📥 [HN #9] Kill Your Darlings: Your Network Edge Needs to Go
+INFO     2026-12-15 07:23:22 [scraper.py:171] 🔗 [HN #9] URL: https://taggart-tech.com/edge/
+INFO     2026-12-15 07:23:22 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-15 07:23:22 [scraper.py:170] 📥 [HN #10] Gemini Agent
+INFO     2026-12-15 07:23:22 [scraper.py:171] 🔗 [HN #10] URL: https://gemini.google/overview/agent/
+INFO     2026-12-15 07:23:22 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-15 07:23:22 [scraper.py:178] 🎉 [HN] All done.
+
