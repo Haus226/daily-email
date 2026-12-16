@@ -49696,3 +49696,36 @@ INFO     2026-12-15 19:20:08 [scraper.py:171] 🔗 [HN #10] URL: https://ianbarb
 INFO     2026-12-15 19:20:08 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-15 19:20:08 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-16 00:58:47 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-16 00:58:47 [scraper.py:170] 📥 [HN #1] Researcher releases iOS zero-day after no response from Apple
+INFO     2026-12-16 00:58:47 [scraper.py:171] 🔗 [HN #1] URL: https://github.com/lostfnm/hotd0g
+INFO     2026-12-16 00:58:47 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-16 00:58:48 [scraper.py:170] 📥 [HN #2] Protect Open Models. Protect Free Speech. Protect American Innovation
+INFO     2026-12-16 00:58:48 [scraper.py:171] 🔗 [HN #2] URL: https://openintelligence.foundation/protect-open-models/
+INFO     2026-12-16 00:58:48 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-16 00:58:48 [scraper.py:170] 📥 [HN #3] CVS's Mandatory Prescription App Trains AI/sells ads based on your health info
+INFO     2026-12-16 00:58:48 [scraper.py:171] 🔗 [HN #3] URL: https://www.health100.com/phr_privacy_policy
+INFO     2026-12-16 00:58:48 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-16 00:58:48 [scraper.py:170] 📥 [HN #4] OpenPilot 1.0
+INFO     2026-12-16 00:58:48 [scraper.py:171] 🔗 [HN #4] URL: https://blog.comma.ai/openpilot1.0/
+INFO     2026-12-16 00:58:48 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-16 00:58:48 [scraper.py:170] 📥 [HN #5] Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]
+INFO     2026-12-16 00:58:48 [scraper.py:171] 🔗 [HN #5] URL: https://www.youtube.com/watch?v=1Lka-hNXP74
+INFO     2026-12-16 00:58:48 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-16 00:58:48 [scraper.py:170] 📥 [HN #6] Gemini Decision 2
+INFO     2026-12-16 00:58:48 [scraper.py:171] 🔗 [HN #6] URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+INFO     2026-12-16 00:58:48 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-16 00:58:49 [scraper.py:170] 📥 [HN #7] Hospital closures cut patient mortality by shifting patients to better hospitals
+INFO     2026-12-16 00:58:49 [scraper.py:171] 🔗 [HN #7] URL: https://www.aeaweb.org/articles?id=10.1257/aer.20231366
+INFO     2026-12-16 00:58:49 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-16 00:58:49 [scraper.py:170] 📥 [HN #8] Show HN: Dedalus Machines – Putting the E back in EC2
+INFO     2026-12-16 00:58:49 [scraper.py:171] 🔗 [HN #8] URL: https://news.ycombinator.com/item?id=50905886
+INFO     2026-12-16 00:58:49 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-16 00:58:49 [scraper.py:170] 📥 [HN #9] Go Contributions in the LLM Era
+INFO     2026-12-16 00:58:49 [scraper.py:171] 🔗 [HN #9] URL: https://go.dev/blog/llm-era
+INFO     2026-12-16 00:58:49 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-16 00:58:49 [scraper.py:170] 📥 [HN #10] Statement on Blacklight Findings
+INFO     2026-12-16 00:58:49 [scraper.py:171] 🔗 [HN #10] URL: https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/
+INFO     2026-12-16 00:58:49 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-16 00:58:49 [scraper.py:178] 🎉 [HN] All done.
+
