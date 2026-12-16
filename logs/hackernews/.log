@@ -49828,3 +49828,36 @@ INFO     2026-12-16 15:53:05 [scraper.py:171] 🔗 [HN #10] URL: https://plus.ma
 INFO     2026-12-16 15:53:05 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-16 15:53:05 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-16 19:48:26 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-16 19:48:26 [scraper.py:170] 📥 [HN #1] The End of Anna's Archive
+INFO     2026-12-16 19:48:26 [scraper.py:171] 🔗 [HN #1] URL: https://annas-archive.gl/
+INFO     2026-12-16 19:48:26 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-16 19:48:26 [scraper.py:170] 📥 [HN #2] Gemini Titanium
+INFO     2026-12-16 19:48:26 [scraper.py:171] 🔗 [HN #2] URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+INFO     2026-12-16 19:48:26 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-16 19:48:26 [scraper.py:170] 📥 [HN #3] Micron and Apple expand partnership with American-made memory
+INFO     2026-12-16 19:48:26 [scraper.py:171] 🔗 [HN #3] URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/
+INFO     2026-12-16 19:48:26 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-16 19:48:27 [scraper.py:170] 📥 [HN #4] Toronto approves one-year data centre moratorium
+INFO     2026-12-16 19:48:27 [scraper.py:171] 🔗 [HN #4] URL: https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/
+INFO     2026-12-16 19:48:27 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-16 19:48:27 [scraper.py:170] 📥 [HN #5] AI undermines decades of research on effective problem solving
+INFO     2026-12-16 19:48:27 [scraper.py:171] 🔗 [HN #5] URL: https://www.fast.ai/posts/2026-12-09-problem-finding/
+INFO     2026-12-16 19:48:27 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-16 19:48:27 [scraper.py:170] 📥 [HN #6] Opensky – Open-source alternative to OpenAI Skydive
+INFO     2026-12-16 19:48:27 [scraper.py:171] 🔗 [HN #6] URL: https://github.com/saadkamal/opensky
+INFO     2026-12-16 19:48:27 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-16 19:48:27 [scraper.py:170] 📥 [HN #7] Allstate has been attacked almost continuously by AI tools
+INFO     2026-12-16 19:48:27 [scraper.py:171] 🔗 [HN #7] URL: https://www.allstate.com/serviceupdate
+INFO     2026-12-16 19:48:27 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-16 19:48:27 [scraper.py:170] 📥 [HN #8] Redis confirms breach: 8.4 MB of backups from 26 customer databases taken
+INFO     2026-12-16 19:48:27 [scraper.py:171] 🔗 [HN #8] URL: https://redis.io/blog/security-incident-redis-development-systems-122026/
+INFO     2026-12-16 19:48:27 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-16 19:48:28 [scraper.py:170] 📥 [HN #9] Missouri governor declares state of emergency over escalating cyber threats
+INFO     2026-12-16 19:48:28 [scraper.py:171] 🔗 [HN #9] URL: https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further
+INFO     2026-12-16 19:48:28 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-16 19:48:28 [scraper.py:170] 📥 [HN #10] Further theorems beyond the 41 dropped by Alpöge–Anon–Claude
+INFO     2026-12-16 19:48:28 [scraper.py:171] 🔗 [HN #10] URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html
+INFO     2026-12-16 19:48:28 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-16 19:48:28 [scraper.py:178] 🎉 [HN] All done.
+
