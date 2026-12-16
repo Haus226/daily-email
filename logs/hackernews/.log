@@ -49795,3 +49795,36 @@ INFO     2026-12-16 11:38:18 [scraper.py:171] 🔗 [HN #10] URL: https://blog.go
 INFO     2026-12-16 11:38:18 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-16 11:38:18 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-16 15:53:03 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-16 15:53:03 [scraper.py:170] 📥 [HN #1] Micron and Apple expand partnership with American-made memory
+INFO     2026-12-16 15:53:03 [scraper.py:171] 🔗 [HN #1] URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/
+INFO     2026-12-16 15:53:03 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-16 15:53:03 [scraper.py:170] 📥 [HN #2] Decoupling the Unix Dynamic Linker from the C Library
+INFO     2026-12-16 15:53:03 [scraper.py:171] 🔗 [HN #2] URL: https://arxiv.org/abs/2612.23815
+INFO     2026-12-16 15:53:03 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-16 15:53:03 [scraper.py:170] 📥 [HN #3] Opensky – The best open-source alternative to OpenAI Skydive
+INFO     2026-12-16 15:53:03 [scraper.py:171] 🔗 [HN #3] URL: https://github.com/saadkamal/opensky
+INFO     2026-12-16 15:53:03 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-16 15:53:04 [scraper.py:170] 📥 [HN #4] Ubiquiti Introduces UniFi Remote and Hardware KVM
+INFO     2026-12-16 15:53:04 [scraper.py:171] 🔗 [HN #4] URL: https://blog.ui.com/article/introducing-unifi-remote
+INFO     2026-12-16 15:53:04 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-16 15:53:04 [scraper.py:170] 📥 [HN #5] Volumetric clouds in WebGL 2, rendered in real time in the browser
+INFO     2026-12-16 15:53:04 [scraper.py:171] 🔗 [HN #5] URL: https://cloud-lab-lovis.vercel.app
+INFO     2026-12-16 15:53:04 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-16 15:53:04 [scraper.py:170] 📥 [HN #6] Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]
+INFO     2026-12-16 15:53:04 [scraper.py:171] 🔗 [HN #6] URL: https://www.youtube.com/watch?v=1Lka-hNXP74
+INFO     2026-12-16 15:53:04 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-16 15:53:04 [scraper.py:170] 📥 [HN #7] Researcher releases iOS zero-day after no response from Apple
+INFO     2026-12-16 15:53:04 [scraper.py:171] 🔗 [HN #7] URL: https://github.com/lostfnm/hotd0g
+INFO     2026-12-16 15:53:04 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-16 15:53:04 [scraper.py:170] 📥 [HN #8] AI attack tools are making margin calls on tech debt
+INFO     2026-12-16 15:53:04 [scraper.py:171] 🔗 [HN #8] URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/
+INFO     2026-12-16 15:53:04 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-16 15:53:05 [scraper.py:170] 📥 [HN #9] WD TrackFlex switches between conventional and shingled capacity levels
+INFO     2026-12-16 15:53:05 [scraper.py:171] 🔗 [HN #9] URL: https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256
+INFO     2026-12-16 15:53:05 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-16 15:53:05 [scraper.py:170] 📥 [HN #10] Myths of Maths: The Golden Ratio
+INFO     2026-12-16 15:53:05 [scraper.py:171] 🔗 [HN #10] URL: https://plus.maths.org/myths-maths-golden-ratio
+INFO     2026-12-16 15:53:05 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-16 15:53:05 [scraper.py:178] 🎉 [HN] All done.
+
