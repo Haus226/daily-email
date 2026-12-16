@@ -25543,3 +25543,24 @@ INFO     2026-12-16 04:40:29 [scraper.py:154] ✅ [EO] Successfully fetched.
 
 INFO     2026-12-16 04:40:29 [scraper.py:154] ✅ [EO] Successfully fetched.
 
+INFO     2026-12-16 11:38:14 [scraper.py:111] 🚀 [EO] Starting to fetch Earth Observatory Image of the Day
+INFO     2026-12-16 11:38:15 [scraper.py:76] 🚀 [EO] Starting to fetch LLM Summary
+INFO     2026-12-16 11:38:15 [scraper.py:97] 🤖 [EO] LLM Summary fetched successfully: No summary available
+INFO     2026-12-16 11:38:15 [scraper.py:133] 📥 [EO] Title: Aqua Satellite Eyes Punjab Fires
+INFO     2026-12-16 11:38:15 [scraper.py:134] 🖼️ [EO] Image URL: https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?fit=clip&w=300&h=200
+INFO     2026-12-16 11:38:15 [scraper.py:154] ✅ [EO] Successfully fetched.
+
+INFO     2026-12-16 11:38:15 [scraper.py:111] 🚀 [EO] Starting to fetch Earth Observatory Image of the Day
+INFO     2026-12-16 11:38:15 [scraper.py:111] 🚀 [EO] Starting to fetch Earth Observatory Image of the Day
+INFO     2026-12-16 11:38:16 [scraper.py:76] 🚀 [EO] Starting to fetch LLM Summary
+INFO     2026-12-16 11:38:16 [scraper.py:76] 🚀 [EO] Starting to fetch LLM Summary
+INFO     2026-12-16 11:38:17 [scraper.py:97] 🤖 [EO] LLM Summary fetched successfully: No summary available
+INFO     2026-12-16 11:38:17 [scraper.py:97] 🤖 [EO] LLM Summary fetched successfully: No summary available
+INFO     2026-12-16 11:38:17 [scraper.py:133] 📥 [EO] Title: Aqua Satellite Eyes Punjab Fires
+INFO     2026-12-16 11:38:17 [scraper.py:133] 📥 [EO] Title: Aqua Satellite Eyes Punjab Fires
+INFO     2026-12-16 11:38:17 [scraper.py:134] 🖼️ [EO] Image URL: https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?fit=clip&w=300&h=200
+INFO     2026-12-16 11:38:17 [scraper.py:134] 🖼️ [EO] Image URL: https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?fit=clip&w=300&h=200
+INFO     2026-12-16 11:38:17 [scraper.py:154] ✅ [EO] Successfully fetched.
+
+INFO     2026-12-16 11:38:17 [scraper.py:154] ✅ [EO] Successfully fetched.
+
