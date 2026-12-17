@@ -49927,3 +49927,36 @@ INFO     2026-12-17 11:31:14 [scraper.py:171] 🔗 [HN #10] URL: https://www.fre
 INFO     2026-12-17 11:31:14 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-17 11:31:14 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-17 16:19:05 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-17 16:19:05 [scraper.py:170] 📥 [HN #1] Bill C-22's passage is a generational mistake
+INFO     2026-12-17 16:19:05 [scraper.py:171] 🔗 [HN #1] URL: https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake
+INFO     2026-12-17 16:19:05 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-17 16:19:05 [scraper.py:170] 📥 [HN #2] OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM
+INFO     2026-12-17 16:19:05 [scraper.py:171] 🔗 [HN #2] URL: https://opencode.ai/changelog/v2.6.0
+INFO     2026-12-17 16:19:05 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-17 16:19:06 [scraper.py:170] 📥 [HN #3] CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection
+INFO     2026-12-17 16:19:06 [scraper.py:171] 🔗 [HN #3] URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp
+INFO     2026-12-17 16:19:06 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-17 16:19:06 [scraper.py:170] 📥 [HN #4] Ask HN: Google disabled my company's billing mail out of the blue
+INFO     2026-12-17 16:19:06 [scraper.py:171] 🔗 [HN #4] URL: https://news.ycombinator.com/item?id=50936177
+INFO     2026-12-17 16:19:06 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-17 16:19:06 [scraper.py:170] 📥 [HN #5] Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving
+INFO     2026-12-17 16:19:06 [scraper.py:171] 🔗 [HN #5] URL: https://news.ycombinator.com/item?id=50927980
+INFO     2026-12-17 16:19:06 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-17 16:19:07 [scraper.py:170] 📥 [HN #6] Mistral 5 Flash and Nano
+INFO     2026-12-17 16:19:07 [scraper.py:171] 🔗 [HN #6] URL: https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7
+INFO     2026-12-17 16:19:07 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-17 16:19:07 [scraper.py:170] 📥 [HN #7] The end of Anna's Archive
+INFO     2026-12-17 16:19:07 [scraper.py:171] 🔗 [HN #7] URL: https://annas-archive.gl/
+INFO     2026-12-17 16:19:07 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-17 16:19:07 [scraper.py:170] 📥 [HN #8] Opus5.5 safeguards trigger when asking about Huawei GPU and local models
+INFO     2026-12-17 16:19:07 [scraper.py:171] 🔗 [HN #8] URL: https://news.ycombinator.com/item?id=50933107
+INFO     2026-12-17 16:19:07 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-17 16:19:07 [scraper.py:170] 📥 [HN #9] Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About
+INFO     2026-12-17 16:19:07 [scraper.py:171] 🔗 [HN #9] URL: https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/
+INFO     2026-12-17 16:19:07 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-17 16:19:08 [scraper.py:170] 📥 [HN #10] USB Lidar
+INFO     2026-12-17 16:19:08 [scraper.py:171] 🔗 [HN #10] URL: https://github.com/RemiFM/USB-LiDAR-VL53L9
+INFO     2026-12-17 16:19:08 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-17 16:19:08 [scraper.py:178] 🎉 [HN] All done.
+
