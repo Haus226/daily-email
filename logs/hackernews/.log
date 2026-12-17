@@ -49861,3 +49861,36 @@ INFO     2026-12-16 19:48:28 [scraper.py:171] 🔗 [HN #10] URL: https://math.mi
 INFO     2026-12-16 19:48:28 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-16 19:48:28 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-17 05:34:01 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-17 05:34:01 [scraper.py:170] 📥 [HN #1] Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving
+INFO     2026-12-17 05:34:01 [scraper.py:171] 🔗 [HN #1] URL: https://news.ycombinator.com/item?id=50927980
+INFO     2026-12-17 05:34:01 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-17 05:34:02 [scraper.py:170] 📥 [HN #2] The end of Anna's Archive
+INFO     2026-12-17 05:34:02 [scraper.py:171] 🔗 [HN #2] URL: https://annas-archive.gl/
+INFO     2026-12-17 05:34:02 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-17 05:34:02 [scraper.py:170] 📥 [HN #3] Own Your Phone
+INFO     2026-12-17 05:34:02 [scraper.py:171] 🔗 [HN #3] URL: https://www.ownyourphone.org/
+INFO     2026-12-17 05:34:02 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-17 05:34:02 [scraper.py:170] 📥 [HN #4] Linux privilege escalation on every kernel from v4.20
+INFO     2026-12-17 05:34:02 [scraper.py:171] 🔗 [HN #4] URL: https://seclists.org/oss-sec/2026/q4/1214
+INFO     2026-12-17 05:34:02 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-17 05:34:02 [scraper.py:170] 📥 [HN #5] PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'
+INFO     2026-12-17 05:34:02 [scraper.py:171] 🔗 [HN #5] URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x
+INFO     2026-12-17 05:34:02 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-17 05:34:03 [scraper.py:170] 📥 [HN #6] Windscribe Is Leaving Canada
+INFO     2026-12-17 05:34:03 [scraper.py:171] 🔗 [HN #6] URL: https://windscribe.com/blog/windscribe-is-leaving-canada/
+INFO     2026-12-17 05:34:03 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-17 05:34:03 [scraper.py:170] 📥 [HN #7] Tapping Don't Allow did not stop an app from accessing camera in iOS
+INFO     2026-12-17 05:34:03 [scraper.py:171] 🔗 [HN #7] URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/
+INFO     2026-12-17 05:34:03 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-17 05:34:03 [scraper.py:170] 📥 [HN #8] Condemn Alpöge and Anthropic's anti-scientific behavior
+INFO     2026-12-17 05:34:03 [scraper.py:171] 🔗 [HN #8] URL: https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/
+INFO     2026-12-17 05:34:03 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-17 05:34:03 [scraper.py:170] 📥 [HN #9] Pixel Art for an Incompetent Artist
+INFO     2026-12-17 05:34:03 [scraper.py:171] 🔗 [HN #9] URL: https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/
+INFO     2026-12-17 05:34:03 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-17 05:34:04 [scraper.py:170] 📥 [HN #10] Show HN: I'm 80 and built a wisdom playground with AI
+INFO     2026-12-17 05:34:04 [scraper.py:171] 🔗 [HN #10] URL: https://wisdomtable.ai/
+INFO     2026-12-17 05:34:04 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-17 05:34:04 [scraper.py:178] 🎉 [HN] All done.
+
