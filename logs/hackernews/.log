@@ -49894,3 +49894,36 @@ INFO     2026-12-17 05:34:04 [scraper.py:171] 🔗 [HN #10] URL: https://wisdomt
 INFO     2026-12-17 05:34:04 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-17 05:34:04 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-17 11:31:12 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-17 11:31:12 [scraper.py:170] 📥 [HN #1] Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving
+INFO     2026-12-17 11:31:12 [scraper.py:171] 🔗 [HN #1] URL: https://news.ycombinator.com/item?id=50927980
+INFO     2026-12-17 11:31:12 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-17 11:31:12 [scraper.py:170] 📥 [HN #2] The end of Anna's Archive
+INFO     2026-12-17 11:31:12 [scraper.py:171] 🔗 [HN #2] URL: https://annas-archive.gl/
+INFO     2026-12-17 11:31:12 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-17 11:31:13 [scraper.py:170] 📥 [HN #3] Opus5.5 safeguards trigger when asking about Huawei GPU and local models
+INFO     2026-12-17 11:31:13 [scraper.py:171] 🔗 [HN #3] URL: https://news.ycombinator.com/item?id=50933107
+INFO     2026-12-17 11:31:13 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-17 11:31:13 [scraper.py:170] 📥 [HN #4] Own Your Phone
+INFO     2026-12-17 11:31:13 [scraper.py:171] 🔗 [HN #4] URL: https://www.ownyourphone.org/
+INFO     2026-12-17 11:31:13 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-17 11:31:13 [scraper.py:170] 📥 [HN #5] 2027 is prime year
+INFO     2026-12-17 11:31:13 [scraper.py:171] 🔗 [HN #5] URL: https://community.wolfram.com/t/2027-is-prime-year/28811
+INFO     2026-12-17 11:31:13 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-17 11:31:13 [scraper.py:170] 📥 [HN #6] Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?
+INFO     2026-12-17 11:31:13 [scraper.py:171] 🔗 [HN #6] URL: https://news.ycombinator.com/item?id=50933620
+INFO     2026-12-17 11:31:13 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-17 11:31:14 [scraper.py:170] 📥 [HN #7] Linux privilege escalation on every kernel from v4.20
+INFO     2026-12-17 11:31:14 [scraper.py:171] 🔗 [HN #7] URL: https://seclists.org/oss-sec/2026/q4/1214
+INFO     2026-12-17 11:31:14 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-17 11:31:14 [scraper.py:170] 📥 [HN #8] Windscribe Is Leaving Canada
+INFO     2026-12-17 11:31:14 [scraper.py:171] 🔗 [HN #8] URL: https://windscribe.com/blog/windscribe-is-leaving-canada/
+INFO     2026-12-17 11:31:14 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-17 11:31:14 [scraper.py:170] 📥 [HN #9] Typography of Neon Genesis Evangelion (2019)
+INFO     2026-12-17 11:31:14 [scraper.py:171] 🔗 [HN #9] URL: https://fontsinuse.com/uses/28760/neon-genesis-evangelion
+INFO     2026-12-17 11:31:14 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-17 11:31:14 [scraper.py:170] 📥 [HN #10] FreeBSD 15.2
+INFO     2026-12-17 11:31:14 [scraper.py:171] 🔗 [HN #10] URL: https://www.freebsd.org/releases/15.2R/relnotes/
+INFO     2026-12-17 11:31:14 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-17 11:31:14 [scraper.py:178] 🎉 [HN] All done.
+
