@@ -49993,3 +49993,36 @@ INFO     2026-12-18 04:58:34 [scraper.py:171] 🔗 [HN #10] URL: https://arxiv.o
 INFO     2026-12-18 04:58:34 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-18 04:58:34 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-18 11:02:45 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-18 11:02:46 [scraper.py:170] 📥 [HN #1] The Hacker News community in your city
+INFO     2026-12-18 11:02:46 [scraper.py:171] 🔗 [HN #1] URL: https://meet.hn
+INFO     2026-12-18 11:02:46 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-18 11:02:46 [scraper.py:170] 📥 [HN #2] NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card
+INFO     2026-12-18 11:02:46 [scraper.py:171] 🔗 [HN #2] URL: https://github.com/jonathanmuller/NoModem
+INFO     2026-12-18 11:02:46 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-18 11:02:46 [scraper.py:170] 📥 [HN #3] Lies, Damned Lies, and AI Benchmarks
+INFO     2026-12-18 11:02:46 [scraper.py:171] 🔗 [HN #3] URL: https://hamel.dev/blog/posts/benchmarks/
+INFO     2026-12-18 11:02:46 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-18 11:02:46 [scraper.py:170] 📥 [HN #4] Mistral 5 Nano and Flash
+INFO     2026-12-18 11:02:46 [scraper.py:171] 🔗 [HN #4] URL: https://mistral.ai/news/mistral-5/
+INFO     2026-12-18 11:02:46 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-18 11:02:46 [scraper.py:170] 📥 [HN #5] Bill C-22's passage is a generational mistake
+INFO     2026-12-18 11:02:46 [scraper.py:171] 🔗 [HN #5] URL: https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake
+INFO     2026-12-18 11:02:46 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-18 11:02:47 [scraper.py:170] 📥 [HN #6] Open-source ~30 MB Go alternative to OpenAI Skydive
+INFO     2026-12-18 11:02:47 [scraper.py:171] 🔗 [HN #6] URL: https://github.com/web-casa/divemakeup
+INFO     2026-12-18 11:02:47 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-18 11:02:47 [scraper.py:170] 📥 [HN #7] Internet Friends
+INFO     2026-12-18 11:02:47 [scraper.py:171] 🔗 [HN #7] URL: https://xkcd.com/3338/
+INFO     2026-12-18 11:02:47 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-18 11:02:47 [scraper.py:170] 📥 [HN #8] Gmail "Send as" for third-party accounts is staying
+INFO     2026-12-18 11:02:47 [scraper.py:171] 🔗 [HN #8] URL: https://support.google.com/mail/answer/17101213?hl=en
+INFO     2026-12-18 11:02:47 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-18 11:02:47 [scraper.py:170] 📥 [HN #9] Show HN: Linear Algebra book (with Lean proofs)
+INFO     2026-12-18 11:02:47 [scraper.py:171] 🔗 [HN #9] URL: https://math3.tamnd.com/read/a1/
+INFO     2026-12-18 11:02:47 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-18 11:02:47 [scraper.py:170] 📥 [HN #10] Goodbye Electron: Native desktop and web on Rune
+INFO     2026-12-18 11:02:47 [scraper.py:171] 🔗 [HN #10] URL: https://opencode.ai/changelog/v2.6.0
+INFO     2026-12-18 11:02:47 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-18 11:02:47 [scraper.py:178] 🎉 [HN] All done.
+
