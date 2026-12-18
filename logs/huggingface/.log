@@ -310834,3 +310834,223 @@ INFO     2026-12-18 11:02:49 [scraper.py:292] 📄 [HF_TRENDING #15] Done🧾
 INFO     2026-12-18 11:02:49 [scraper.py:293] 🎉 [HF_TRENDING] All done - 13 papers found.
 INFO     2026-12-18 11:02:49 [scraper.py:366] ✅ [HF] Successfully fetched (49) Hugging Face papers.
 
+INFO     2026-12-18 16:04:39 [scraper.py:191] 🚀 [HF_DAILY] Starting to fetch Hugging Face Daily Papers
+INFO     2026-12-18 16:04:39 [scraper.py:194] 🚀 [HF_WEEKLY] Starting to fetch Hugging Face Weekly Papers
+INFO     2026-12-18 16:04:39 [scraper.py:197] 🚀 [HF_MONTHLY] Starting to fetch Hugging Face Monthly Papers
+INFO     2026-12-18 16:04:39 [scraper.py:200] 🚀 [HF_TRENDING] Starting to fetch Hugging Face Trending Papers
+INFO     2026-12-18 16:04:40 [scraper.py:234] 📥 [HF_DAILY #1] AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks
+INFO     2026-12-18 16:04:40 [scraper.py:235] 🔗 [HF_DAILY #1] Page URL: https://huggingface.co/papers/2612.23279
+INFO     2026-12-18 16:04:40 [scraper.py:234] 📥 [HF_TRENDING #1] Freehand: The Bitter Lesson Comes to Agent Harnesses
+INFO     2026-12-18 16:04:40 [scraper.py:235] 🔗 [HF_TRENDING #1] Page URL: https://huggingface.co/papers/2612.02442
+INFO     2026-12-18 16:04:40 [scraper.py:238] 🔗 [HF_DAILY #1] Fetching paper details...
+INFO     2026-12-18 16:04:40 [scraper.py:261] 🔗 [HF_DAILY #1] GitHub: https://github.com/lab260ai/AASIST4
+INFO     2026-12-18 16:04:40 [scraper.py:234] 📥 [HF_DAILY #2] WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence
+INFO     2026-12-18 16:04:40 [scraper.py:235] 🔗 [HF_DAILY #2] Page URL: https://huggingface.co/papers/2612.29238
+INFO     2026-12-18 16:04:40 [scraper.py:219] 🔁 [HF_WEEKLY #1] Skipping already visited paper: AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks
+INFO     2026-12-18 16:04:40 [scraper.py:234] 📥 [HF_WEEKLY #2] 360°-JEPA: Latent Prediction Is All You Need
+INFO     2026-12-18 16:04:40 [scraper.py:235] 🔗 [HF_WEEKLY #2] Page URL: https://huggingface.co/papers/2612.22573
+INFO     2026-12-18 16:04:40 [scraper.py:219] 🔁 [HF_MONTHLY #1] Skipping already visited paper: AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks
+INFO     2026-12-18 16:04:40 [scraper.py:238] 🔗 [HF_TRENDING #1] Fetching paper details...
+INFO     2026-12-18 16:04:40 [scraper.py:219] 🔁 [HF_MONTHLY #2] Skipping already visited paper: 360°-JEPA: Latent Prediction Is All You Need
+INFO     2026-12-18 16:04:40 [scraper.py:261] 🔗 [HF_TRENDING #1] GitHub: https://github.com/microsoft/FreeHand
+INFO     2026-12-18 16:04:40 [scraper.py:234] 📥 [HF_MONTHLY #3] Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming
+INFO     2026-12-18 16:04:40 [scraper.py:234] 📥 [HF_TRENDING #2] Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation
+INFO     2026-12-18 16:04:40 [scraper.py:235] 🔗 [HF_MONTHLY #3] Page URL: https://huggingface.co/papers/2612.05429
+INFO     2026-12-18 16:04:40 [scraper.py:235] 🔗 [HF_TRENDING #2] Page URL: https://huggingface.co/papers/2612.15631
+INFO     2026-12-18 16:04:40 [scraper.py:238] 🔗 [HF_DAILY #2] Fetching paper details...
+INFO     2026-12-18 16:04:40 [scraper.py:261] 🔗 [HF_DAILY #2] GitHub: https://github.com/OpenEnvision/WorldAtlas
+INFO     2026-12-18 16:04:40 [scraper.py:234] 📥 [HF_DAILY #3] ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices
+INFO     2026-12-18 16:04:40 [scraper.py:235] 🔗 [HF_DAILY #3] Page URL: https://huggingface.co/papers/2612.29160
+INFO     2026-12-18 16:04:40 [scraper.py:238] 🔗 [HF_WEEKLY #2] Fetching paper details...
+INFO     2026-12-18 16:04:40 [scraper.py:261] 🔗 [HF_WEEKLY #2] GitHub: https://github.com/DeepCybo-PhysAI/360-JEPA
+INFO     2026-12-18 16:04:40 [scraper.py:234] 📥 [HF_WEEKLY #3] OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics
+INFO     2026-12-18 16:04:40 [scraper.py:235] 🔗 [HF_WEEKLY #3] Page URL: https://huggingface.co/papers/2612.18501
+INFO     2026-12-18 16:04:41 [scraper.py:238] 🔗 [HF_TRENDING #2] Fetching paper details...
+INFO     2026-12-18 16:04:41 [scraper.py:261] 🔗 [HF_TRENDING #2] GitHub: https://github.com/QwenLM/Qwen-SVG
+INFO     2026-12-18 16:04:41 [scraper.py:234] 📥 [HF_TRENDING #3] DeFormer: Latent-Based Music Source Separation Beyond Four Stems
+INFO     2026-12-18 16:04:41 [scraper.py:235] 🔗 [HF_TRENDING #3] Page URL: https://huggingface.co/papers/2612.27220
+INFO     2026-12-18 16:04:41 [scraper.py:238] 🔗 [HF_MONTHLY #3] Fetching paper details...
+INFO     2026-12-18 16:04:41 [scraper.py:261] 🔗 [HF_MONTHLY #3] GitHub: https://github.com/shengshu-ai/Vidu-S3
+INFO     2026-12-18 16:04:41 [scraper.py:219] 🔁 [HF_MONTHLY #4] Skipping already visited paper: OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics
+INFO     2026-12-18 16:04:41 [scraper.py:234] 📥 [HF_MONTHLY #5] Recurloop Transformer: Superposition Across Depth and Tokens
+INFO     2026-12-18 16:04:41 [scraper.py:235] 🔗 [HF_MONTHLY #5] Page URL: https://huggingface.co/papers/2612.03907
+INFO     2026-12-18 16:04:41 [scraper.py:238] 🔗 [HF_DAILY #3] Fetching paper details...
+INFO     2026-12-18 16:04:41 [scraper.py:261] 🔗 [HF_DAILY #3] GitHub: https://github.com/DAGroup-PKU/ESPA
+INFO     2026-12-18 16:04:41 [scraper.py:234] 📥 [HF_DAILY #4] COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks
+INFO     2026-12-18 16:04:41 [scraper.py:235] 🔗 [HF_DAILY #4] Page URL: https://huggingface.co/papers/2612.27404
+INFO     2026-12-18 16:04:41 [scraper.py:238] 🔗 [HF_WEEKLY #3] Fetching paper details...
+INFO     2026-12-18 16:04:41 [scraper.py:261] 🔗 [HF_WEEKLY #3] GitHub: https://github.com/OpenRSI-Foundation/openphysics-bench
+INFO     2026-12-18 16:04:41 [scraper.py:234] 📥 [HF_WEEKLY #4] LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence
+INFO     2026-12-18 16:04:41 [scraper.py:235] 🔗 [HF_WEEKLY #4] Page URL: https://huggingface.co/papers/2612.16318
+INFO     2026-12-18 16:04:41 [scraper.py:238] 🔗 [HF_TRENDING #3] Fetching paper details...
+INFO     2026-12-18 16:04:41 [scraper.py:261] 🔗 [HF_TRENDING #3] GitHub: https://github.com/facebookresearch/DeFormer
+INFO     2026-12-18 16:04:41 [scraper.py:234] 📥 [HF_TRENDING #4] Harness^2: Recursive Agent Harnessing for an Open World
+INFO     2026-12-18 16:04:41 [scraper.py:235] 🔗 [HF_TRENDING #4] Page URL: https://huggingface.co/papers/2610.14224
+INFO     2026-12-18 16:04:41 [scraper.py:238] 🔗 [HF_MONTHLY #5] Fetching paper details...
+INFO     2026-12-18 16:04:41 [scraper.py:261] 🔗 [HF_MONTHLY #5] GitHub: https://github.com/zgcagi/Recurloop
+INFO     2026-12-18 16:04:41 [scraper.py:234] 📥 [HF_MONTHLY #6] Coding2Anything
+INFO     2026-12-18 16:04:41 [scraper.py:235] 🔗 [HF_MONTHLY #6] Page URL: https://huggingface.co/papers/2612.11844
+INFO     2026-12-18 16:04:41 [scraper.py:238] 🔗 [HF_WEEKLY #4] Fetching paper details...
+INFO     2026-12-18 16:04:41 [scraper.py:234] 📥 [HF_WEEKLY #5] NexTron: Next-Generation Training Engine for Frontier Models
+INFO     2026-12-18 16:04:41 [scraper.py:235] 🔗 [HF_WEEKLY #5] Page URL: https://huggingface.co/papers/2612.20313
+INFO     2026-12-18 16:04:41 [scraper.py:238] 🔗 [HF_DAILY #4] Fetching paper details...
+INFO     2026-12-18 16:04:41 [scraper.py:261] 🔗 [HF_DAILY #4] GitHub: https://github.com/worv-ai/COOK-E
+INFO     2026-12-18 16:04:41 [scraper.py:234] 📥 [HF_DAILY #5] Recurva: Explicit Recursive Self-Improvement via Nested Loops
+INFO     2026-12-18 16:04:41 [scraper.py:235] 🔗 [HF_DAILY #5] Page URL: https://huggingface.co/papers/2612.29132
+INFO     2026-12-18 16:04:41 [scraper.py:238] 🔗 [HF_TRENDING #4] Fetching paper details...
+INFO     2026-12-18 16:04:41 [scraper.py:238] 🔗 [HF_MONTHLY #6] Fetching paper details...
+INFO     2026-12-18 16:04:41 [scraper.py:261] 🔗 [HF_TRENDING #4] GitHub: https://github.com/google-research/harness2
+INFO     2026-12-18 16:04:41 [scraper.py:261] 🔗 [HF_MONTHLY #6] GitHub: https://github.com/OpenDCAI/Coding2Anything
+INFO     2026-12-18 16:04:41 [scraper.py:234] 📥 [HF_TRENDING #5] Kronos: A Foundation Model for the Language of Financial Markets
+INFO     2026-12-18 16:04:41 [scraper.py:234] 📥 [HF_MONTHLY #7] Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond
+INFO     2026-12-18 16:04:41 [scraper.py:235] 🔗 [HF_TRENDING #5] Page URL: https://huggingface.co/papers/2508.02739
+INFO     2026-12-18 16:04:41 [scraper.py:235] 🔗 [HF_MONTHLY #7] Page URL: https://huggingface.co/papers/2612.02428
+INFO     2026-12-18 16:04:41 [scraper.py:238] 🔗 [HF_WEEKLY #5] Fetching paper details...
+INFO     2026-12-18 16:04:41 [scraper.py:234] 📥 [HF_WEEKLY #6] HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds
+INFO     2026-12-18 16:04:41 [scraper.py:235] 🔗 [HF_WEEKLY #6] Page URL: https://huggingface.co/papers/2612.22396
+INFO     2026-12-18 16:04:41 [scraper.py:238] 🔗 [HF_DAILY #5] Fetching paper details...
+INFO     2026-12-18 16:04:41 [scraper.py:261] 🔗 [HF_DAILY #5] GitHub: https://github.com/LARK-AI-Lab/Recurva
+INFO     2026-12-18 16:04:41 [scraper.py:234] 📥 [HF_DAILY #6] PEAR-Go: Learning to Use Robots Efficiently
+INFO     2026-12-18 16:04:41 [scraper.py:235] 🔗 [HF_DAILY #6] Page URL: https://huggingface.co/papers/2612.29072
+INFO     2026-12-18 16:04:41 [scraper.py:238] 🔗 [HF_TRENDING #5] Fetching paper details...
+INFO     2026-12-18 16:04:41 [scraper.py:261] 🔗 [HF_TRENDING #5] GitHub: https://github.com/shiyu-coder/Kronos
+INFO     2026-12-18 16:04:41 [scraper.py:234] 📥 [HF_TRENDING #6] INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models
+INFO     2026-12-18 16:04:41 [scraper.py:235] 🔗 [HF_TRENDING #6] Page URL: https://huggingface.co/papers/2607.26056
+INFO     2026-12-18 16:04:42 [scraper.py:238] 🔗 [HF_WEEKLY #6] Fetching paper details...
+INFO     2026-12-18 16:04:42 [scraper.py:261] 🔗 [HF_WEEKLY #6] GitHub: https://github.com/HiDream-ai/API-World
+INFO     2026-12-18 16:04:42 [scraper.py:238] 🔗 [HF_MONTHLY #7] Fetching paper details...
+INFO     2026-12-18 16:04:42 [scraper.py:261] 🔗 [HF_MONTHLY #7] GitHub: https://github.com/GenRender-Hub/Awesome-Generative-Renderers
+INFO     2026-12-18 16:04:42 [scraper.py:234] 📥 [HF_WEEKLY #7] What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction
+INFO     2026-12-18 16:04:42 [scraper.py:235] 🔗 [HF_WEEKLY #7] Page URL: https://huggingface.co/papers/2612.11568
+INFO     2026-12-18 16:04:42 [scraper.py:234] 📥 [HF_MONTHLY #8] Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky
+INFO     2026-12-18 16:04:42 [scraper.py:235] 🔗 [HF_MONTHLY #8] Page URL: https://huggingface.co/papers/2612.05086
+INFO     2026-12-18 16:04:42 [scraper.py:238] 🔗 [HF_DAILY #6] Fetching paper details...
+INFO     2026-12-18 16:04:42 [scraper.py:261] 🔗 [HF_DAILY #6] GitHub: https://github.com/czg1225/PEAR-Go
+INFO     2026-12-18 16:04:42 [scraper.py:234] 📥 [HF_DAILY #7] Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction
+INFO     2026-12-18 16:04:42 [scraper.py:235] 🔗 [HF_DAILY #7] Page URL: https://huggingface.co/papers/2612.29005
+INFO     2026-12-18 16:04:42 [scraper.py:238] 🔗 [HF_TRENDING #6] Fetching paper details...
+INFO     2026-12-18 16:04:42 [scraper.py:261] 🔗 [HF_TRENDING #6] GitHub: https://github.com/zju3dv/INTACT-JEPA
+INFO     2026-12-18 16:04:42 [scraper.py:234] 📥 [HF_TRENDING #7] OTel: Building Domain-Specialized Telecom LLM Foundations for Intelligent Networks
+INFO     2026-12-18 16:04:42 [scraper.py:235] 🔗 [HF_TRENDING #7] Page URL: https://huggingface.co/papers/2608.15436
+INFO     2026-12-18 16:04:42 [scraper.py:238] 🔗 [HF_WEEKLY #7] Fetching paper details...
+INFO     2026-12-18 16:04:42 [scraper.py:261] 🔗 [HF_WEEKLY #7] GitHub: https://github.com/Linxi000/attention-misalignment
+INFO     2026-12-18 16:04:42 [scraper.py:234] 📥 [HF_WEEKLY #8] From My Robot to Yours: Turning Local Experience into Transferable Robot Skills
+INFO     2026-12-18 16:04:42 [scraper.py:235] 🔗 [HF_WEEKLY #8] Page URL: https://huggingface.co/papers/2612.17072
+INFO     2026-12-18 16:04:42 [scraper.py:238] 🔗 [HF_TRENDING #7] Fetching paper details...
+INFO     2026-12-18 16:04:42 [scraper.py:261] 🔗 [HF_TRENDING #7] GitHub: https://github.com/farbodtavakkoli/OTel
+INFO     2026-12-18 16:04:42 [scraper.py:234] 📥 [HF_TRENDING #8] Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything
+INFO     2026-12-18 16:04:42 [scraper.py:235] 🔗 [HF_TRENDING #8] Page URL: https://huggingface.co/papers/2612.24780
+INFO     2026-12-18 16:04:42 [scraper.py:238] 🔗 [HF_MONTHLY #8] Fetching paper details...
+INFO     2026-12-18 16:04:42 [scraper.py:261] 🔗 [HF_MONTHLY #8] GitHub: https://github.com/naver-ai/seoul-world-model-2
+INFO     2026-12-18 16:04:42 [scraper.py:238] 🔗 [HF_DAILY #7] Fetching paper details...
+INFO     2026-12-18 16:04:42 [scraper.py:261] 🔗 [HF_DAILY #7] GitHub: https://github.com/CoderChen01/agentic-behavioral-perception
+INFO     2026-12-18 16:04:42 [scraper.py:234] 📥 [HF_DAILY #8] ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments
+INFO     2026-12-18 16:04:42 [scraper.py:235] 🔗 [HF_DAILY #8] Page URL: https://huggingface.co/papers/2612.28817
+INFO     2026-12-18 16:04:42 [scraper.py:234] 📥 [HF_MONTHLY #9] Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds
+INFO     2026-12-18 16:04:42 [scraper.py:235] 🔗 [HF_MONTHLY #9] Page URL: https://huggingface.co/papers/2612.11222
+INFO     2026-12-18 16:04:42 [scraper.py:238] 🔗 [HF_WEEKLY #8] Fetching paper details...
+INFO     2026-12-18 16:04:42 [scraper.py:234] 📥 [HF_WEEKLY #9] Just-in-Time Worlds: An Agentic World Model That Grows Where You Go
+INFO     2026-12-18 16:04:42 [scraper.py:235] 🔗 [HF_WEEKLY #9] Page URL: https://huggingface.co/papers/2612.22951
+INFO     2026-12-18 16:04:42 [scraper.py:238] 🔗 [HF_TRENDING #8] Fetching paper details...
+INFO     2026-12-18 16:04:42 [scraper.py:261] 🔗 [HF_TRENDING #8] GitHub: https://github.com/baidu/Unlimited-SVG
+INFO     2026-12-18 16:04:42 [scraper.py:219] 🔁 [HF_TRENDING #9] Skipping already visited paper: Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming
+INFO     2026-12-18 16:04:42 [scraper.py:234] 📥 [HF_TRENDING #10] TradingAgents: Multi-Agents LLM Financial Trading Framework
+INFO     2026-12-18 16:04:42 [scraper.py:235] 🔗 [HF_TRENDING #10] Page URL: https://huggingface.co/papers/2412.20138
+INFO     2026-12-18 16:04:42 [scraper.py:238] 🔗 [HF_DAILY #8] Fetching paper details...
+INFO     2026-12-18 16:04:42 [scraper.py:261] 🔗 [HF_DAILY #8] GitHub: https://github.com/Tulirous/ARC-AGI-3D
+INFO     2026-12-18 16:04:42 [scraper.py:234] 📥 [HF_DAILY #9] AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?
+INFO     2026-12-18 16:04:42 [scraper.py:235] 🔗 [HF_DAILY #9] Page URL: https://huggingface.co/papers/2612.29408
+INFO     2026-12-18 16:04:42 [scraper.py:238] 🔗 [HF_MONTHLY #9] Fetching paper details...
+INFO     2026-12-18 16:04:42 [scraper.py:261] 🔗 [HF_MONTHLY #9] GitHub: https://github.com/naver-ai/seoul-drive-model
+INFO     2026-12-18 16:04:42 [scraper.py:234] 📥 [HF_MONTHLY #10] AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks
+INFO     2026-12-18 16:04:42 [scraper.py:235] 🔗 [HF_MONTHLY #10] Page URL: https://huggingface.co/papers/2611.41434
+INFO     2026-12-18 16:04:42 [scraper.py:238] 🔗 [HF_WEEKLY #9] Fetching paper details...
+INFO     2026-12-18 16:04:42 [scraper.py:261] 🔗 [HF_WEEKLY #9] GitHub: https://github.com/TencentARC/JiT-World
+INFO     2026-12-18 16:04:42 [scraper.py:234] 📥 [HF_WEEKLY #10] ArcheOne-3D: Grounding Any 3D Object in the Wild
+INFO     2026-12-18 16:04:42 [scraper.py:235] 🔗 [HF_WEEKLY #10] Page URL: https://huggingface.co/papers/2612.19038
+INFO     2026-12-18 16:04:42 [scraper.py:238] 🔗 [HF_TRENDING #10] Fetching paper details...
+INFO     2026-12-18 16:04:42 [scraper.py:261] 🔗 [HF_TRENDING #10] GitHub: https://github.com/tauricresearch/tradingagents
+INFO     2026-12-18 16:04:42 [scraper.py:219] 🔁 [HF_TRENDING #11] Skipping already visited paper: What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction
+INFO     2026-12-18 16:04:42 [scraper.py:234] 📥 [HF_TRENDING #12] Efficient Memory Management for Large Language Model Serving with
+  PagedAttention
+INFO     2026-12-18 16:04:42 [scraper.py:235] 🔗 [HF_TRENDING #12] Page URL: https://huggingface.co/papers/2309.06180
+INFO     2026-12-18 16:04:42 [scraper.py:238] 🔗 [HF_DAILY #9] Fetching paper details...
+INFO     2026-12-18 16:04:42 [scraper.py:261] 🔗 [HF_DAILY #9] GitHub: https://github.com/mbzuai-oryx/autocv-bench
+INFO     2026-12-18 16:04:42 [scraper.py:234] 📥 [HF_DAILY #10] RoboForcing: Streaming Action-Conditioned World Models across Embodiments
+INFO     2026-12-18 16:04:42 [scraper.py:235] 🔗 [HF_DAILY #10] Page URL: https://huggingface.co/papers/2612.28590
+INFO     2026-12-18 16:04:42 [scraper.py:238] 🔗 [HF_MONTHLY #10] Fetching paper details...
+INFO     2026-12-18 16:04:42 [scraper.py:219] 🔁 [HF_MONTHLY #11] Skipping already visited paper: LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence
+INFO     2026-12-18 16:04:42 [scraper.py:234] 📥 [HF_MONTHLY #12] Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model
+INFO     2026-12-18 16:04:42 [scraper.py:235] 🔗 [HF_MONTHLY #12] Page URL: https://huggingface.co/papers/2612.03216
+INFO     2026-12-18 16:04:43 [scraper.py:238] 🔗 [HF_WEEKLY #10] Fetching paper details...
+INFO     2026-12-18 16:04:43 [scraper.py:261] 🔗 [HF_WEEKLY #10] GitHub: https://github.com/ArcheOne-AI/ArcheOne-3D
+INFO     2026-12-18 16:04:43 [scraper.py:234] 📥 [HF_WEEKLY #11] Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces
+INFO     2026-12-18 16:04:43 [scraper.py:235] 🔗 [HF_WEEKLY #11] Page URL: https://huggingface.co/papers/2612.18627
+INFO     2026-12-18 16:04:43 [scraper.py:238] 🔗 [HF_TRENDING #12] Fetching paper details...
+INFO     2026-12-18 16:04:43 [scraper.py:238] 🔗 [HF_DAILY #10] Fetching paper details...
+INFO     2026-12-18 16:04:43 [scraper.py:261] 🔗 [HF_TRENDING #12] GitHub: https://github.com/vllm-project/vllm
+INFO     2026-12-18 16:04:43 [scraper.py:261] 🔗 [HF_DAILY #10] GitHub: https://github.com/UNIA0735/roboforcing-code
+INFO     2026-12-18 16:04:43 [scraper.py:234] 📥 [HF_TRENDING #13] Nanolize Code with Agents
+INFO     2026-12-18 16:04:43 [scraper.py:235] 🔗 [HF_TRENDING #13] Page URL: https://huggingface.co/papers/2612.10354
+INFO     2026-12-18 16:04:43 [scraper.py:234] 📥 [HF_DAILY #11] ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models
+INFO     2026-12-18 16:04:43 [scraper.py:235] 🔗 [HF_DAILY #11] Page URL: https://huggingface.co/papers/2612.21677
+INFO     2026-12-18 16:04:43 [scraper.py:238] 🔗 [HF_MONTHLY #12] Fetching paper details...
+INFO     2026-12-18 16:04:43 [scraper.py:261] 🔗 [HF_MONTHLY #12] GitHub: https://github.com/ernie-research/Beers
+INFO     2026-12-18 16:04:43 [scraper.py:219] 🔁 [HF_MONTHLY #13] Skipping already visited paper: Freehand: The Bitter Lesson Comes to Agent Harnesses
+INFO     2026-12-18 16:04:43 [scraper.py:234] 📥 [HF_MONTHLY #14] LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?
+INFO     2026-12-18 16:04:43 [scraper.py:235] 🔗 [HF_MONTHLY #14] Page URL: https://huggingface.co/papers/2611.34821
+INFO     2026-12-18 16:04:43 [scraper.py:238] 🔗 [HF_DAILY #11] Fetching paper details...
+INFO     2026-12-18 16:04:43 [scraper.py:261] 🔗 [HF_DAILY #11] GitHub: https://github.com/Lydia-yang/ActAlign
+INFO     2026-12-18 16:04:43 [scraper.py:234] 📥 [HF_DAILY #12] SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos
+INFO     2026-12-18 16:04:43 [scraper.py:235] 🔗 [HF_DAILY #12] Page URL: https://huggingface.co/papers/2612.26210
+INFO     2026-12-18 16:04:43 [scraper.py:238] 🔗 [HF_WEEKLY #11] Fetching paper details...
+INFO     2026-12-18 16:04:43 [scraper.py:234] 📥 [HF_WEEKLY #12] Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation
+INFO     2026-12-18 16:04:43 [scraper.py:235] 🔗 [HF_WEEKLY #12] Page URL: https://huggingface.co/papers/2612.25958
+INFO     2026-12-18 16:04:43 [scraper.py:238] 🔗 [HF_TRENDING #13] Fetching paper details...
+INFO     2026-12-18 16:04:43 [scraper.py:261] 🔗 [HF_TRENDING #13] GitHub: https://github.com/NVlabs/nanolize
+INFO     2026-12-18 16:04:43 [scraper.py:234] 📥 [HF_TRENDING #14] REMORY: Learning Residual Memory for Context Compaction
+INFO     2026-12-18 16:04:43 [scraper.py:235] 🔗 [HF_TRENDING #14] Page URL: https://huggingface.co/papers/2610.11287
+INFO     2026-12-18 16:04:43 [scraper.py:238] 🔗 [HF_MONTHLY #14] Fetching paper details...
+INFO     2026-12-18 16:04:43 [scraper.py:261] 🔗 [HF_MONTHLY #14] GitHub: https://github.com/datamllab/LoopTitan
+INFO     2026-12-18 16:04:43 [scraper.py:234] 📥 [HF_MONTHLY #15] Time to Ground: Can GUI Grounding Match Human Efficiency?
+INFO     2026-12-18 16:04:43 [scraper.py:235] 🔗 [HF_MONTHLY #15] Page URL: https://huggingface.co/papers/2611.41659
+INFO     2026-12-18 16:04:43 [scraper.py:238] 🔗 [HF_DAILY #12] Fetching paper details...
+INFO     2026-12-18 16:04:43 [scraper.py:261] 🔗 [HF_DAILY #12] GitHub: https://github.com/Visionary-Laboratory/SceneCompiler
+INFO     2026-12-18 16:04:43 [scraper.py:234] 📥 [HF_DAILY #13] Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models
+INFO     2026-12-18 16:04:43 [scraper.py:235] 🔗 [HF_DAILY #13] Page URL: https://huggingface.co/papers/2612.22854
+INFO     2026-12-18 16:04:43 [scraper.py:238] 🔗 [HF_WEEKLY #12] Fetching paper details...
+INFO     2026-12-18 16:04:43 [scraper.py:261] 🔗 [HF_WEEKLY #12] GitHub: https://github.com/DAGroup-PKU/PixVerse-Omni
+INFO     2026-12-18 16:04:43 [scraper.py:234] 📥 [HF_WEEKLY #13] Thanks for Failing: Better Test-Time Search from Wrong Attempts
+INFO     2026-12-18 16:04:43 [scraper.py:235] 🔗 [HF_WEEKLY #13] Page URL: https://huggingface.co/papers/2612.21487
+INFO     2026-12-18 16:04:43 [scraper.py:238] 🔗 [HF_TRENDING #14] Fetching paper details...
+INFO     2026-12-18 16:04:43 [scraper.py:261] 🔗 [HF_TRENDING #14] GitHub: https://github.com/1ring2rta/Remory
+INFO     2026-12-18 16:04:43 [scraper.py:234] 📥 [HF_TRENDING #15] TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents
+INFO     2026-12-18 16:04:43 [scraper.py:235] 🔗 [HF_TRENDING #15] Page URL: https://huggingface.co/papers/2610.22732
+INFO     2026-12-18 16:04:43 [scraper.py:238] 🔗 [HF_MONTHLY #15] Fetching paper details...
+INFO     2026-12-18 16:04:43 [scraper.py:261] 🔗 [HF_MONTHLY #15] GitHub: https://github.com/DANG-ai/ScreenSpot-Efficiency-Code
+INFO     2026-12-18 16:04:43 [scraper.py:292] 📄 [HF_MONTHLY #15] Done🧾
+INFO     2026-12-18 16:04:43 [scraper.py:293] 🎉 [HF_MONTHLY] All done - 10 papers found.
+INFO     2026-12-18 16:04:43 [scraper.py:238] 🔗 [HF_DAILY #13] Fetching paper details...
+INFO     2026-12-18 16:04:43 [scraper.py:261] 🔗 [HF_DAILY #13] GitHub: https://github.com/MM-Speech/AudioGram
+INFO     2026-12-18 16:04:43 [scraper.py:234] 📥 [HF_DAILY #14] DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising
+INFO     2026-12-18 16:04:43 [scraper.py:235] 🔗 [HF_DAILY #14] Page URL: https://huggingface.co/papers/2612.29037
+INFO     2026-12-18 16:04:43 [scraper.py:238] 🔗 [HF_TRENDING #15] Fetching paper details...
+INFO     2026-12-18 16:04:43 [scraper.py:261] 🔗 [HF_TRENDING #15] GitHub: https://github.com/microsoft/TokenEconomizer
+INFO     2026-12-18 16:04:43 [scraper.py:292] 📄 [HF_TRENDING #15] Done🧾
+INFO     2026-12-18 16:04:43 [scraper.py:293] 🎉 [HF_TRENDING] All done - 13 papers found.
+INFO     2026-12-18 16:04:44 [scraper.py:238] 🔗 [HF_WEEKLY #13] Fetching paper details...
+INFO     2026-12-18 16:04:44 [scraper.py:261] 🔗 [HF_WEEKLY #13] GitHub: https://github.com/facebookresearch/flex
+INFO     2026-12-18 16:04:44 [scraper.py:219] 🔁 [HF_WEEKLY #14] Skipping already visited paper: WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence
+INFO     2026-12-18 16:04:44 [scraper.py:219] 🔁 [HF_WEEKLY #15] Skipping already visited paper: ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices
+INFO     2026-12-18 16:04:44 [scraper.py:292] 📄 [HF_WEEKLY #15] Done🧾
+INFO     2026-12-18 16:04:44 [scraper.py:293] 🎉 [HF_WEEKLY] All done - 12 papers found.
+INFO     2026-12-18 16:04:44 [scraper.py:238] 🔗 [HF_DAILY #14] Fetching paper details...
+INFO     2026-12-18 16:04:44 [scraper.py:261] 🔗 [HF_DAILY #14] GitHub: https://github.com/iPPLab/DirectAct
+INFO     2026-12-18 16:04:44 [scraper.py:234] 📥 [HF_DAILY #15] Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring
+INFO     2026-12-18 16:04:44 [scraper.py:235] 🔗 [HF_DAILY #15] Page URL: https://huggingface.co/papers/2612.25928
+INFO     2026-12-18 16:04:44 [scraper.py:238] 🔗 [HF_DAILY #15] Fetching paper details...
+INFO     2026-12-18 16:04:44 [scraper.py:261] 🔗 [HF_DAILY #15] GitHub: https://github.com/SpeedAI-Lab/Codar-Bio-Bench
+INFO     2026-12-18 16:04:44 [scraper.py:292] 📄 [HF_DAILY #15] Done🧾
+INFO     2026-12-18 16:04:44 [scraper.py:293] 🎉 [HF_DAILY] All done - 15 papers found.
+INFO     2026-12-18 16:04:44 [scraper.py:366] ✅ [HF] Successfully fetched (50) Hugging Face papers.
+
