@@ -50158,3 +50158,36 @@ INFO     2026-12-19 15:23:28 [scraper.py:171] 🔗 [HN #10] URL: https://www.npr
 INFO     2026-12-19 15:23:28 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-19 15:23:28 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-20 04:40:49 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-20 04:40:49 [scraper.py:170] 📥 [HN #1] Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s
+INFO     2026-12-20 04:40:49 [scraper.py:171] 🔗 [HN #1] URL: https://compute.cheap/models/deepseek-v4-1-flash
+INFO     2026-12-20 04:40:49 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-20 04:40:49 [scraper.py:170] 📥 [HN #2] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code
+INFO     2026-12-20 04:40:49 [scraper.py:171] 🔗 [HN #2] URL: https://news.ycombinator.com/item?id=50968353
+INFO     2026-12-20 04:40:49 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-20 04:40:50 [scraper.py:170] 📥 [HN #3] The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q
+INFO     2026-12-20 04:40:50 [scraper.py:171] 🔗 [HN #3] URL: https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture
+INFO     2026-12-20 04:40:50 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-20 04:40:50 [scraper.py:170] 📥 [HN #4] Don't pay Claude API rates
+INFO     2026-12-20 04:40:50 [scraper.py:171] 🔗 [HN #4] URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
+INFO     2026-12-20 04:40:50 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-20 04:40:50 [scraper.py:170] 📥 [HN #5] What code looks like when you're blind
+INFO     2026-12-20 04:40:50 [scraper.py:171] 🔗 [HN #5] URL: https://quin.fyi/posts/what-code-looks-like.html
+INFO     2026-12-20 04:40:50 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-20 04:40:51 [scraper.py:170] 📥 [HN #6] City Wikis could make the internet kinda fun again
+INFO     2026-12-20 04:40:51 [scraper.py:171] 🔗 [HN #6] URL: https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again
+INFO     2026-12-20 04:40:51 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-20 04:40:51 [scraper.py:170] 📥 [HN #7] Woman experienced 'hibernation-like' state in winter for more than 30 years
+INFO     2026-12-20 04:40:51 [scraper.py:171] 🔗 [HN #7] URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter
+INFO     2026-12-20 04:40:51 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-20 04:40:51 [scraper.py:170] 📥 [HN #8] Claudnt: A chatbot that refuses every request
+INFO     2026-12-20 04:40:51 [scraper.py:171] 🔗 [HN #8] URL: https://www.daniellitt.com/research-preview/
+INFO     2026-12-20 04:40:51 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-20 04:40:51 [scraper.py:170] 📥 [HN #9] Notes from atop the A.I. summit
+INFO     2026-12-20 04:40:51 [scraper.py:171] 🔗 [HN #9] URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm
+INFO     2026-12-20 04:40:51 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-20 04:40:51 [scraper.py:170] 📥 [HN #10] The idea was so cool I just had to try it
+INFO     2026-12-20 04:40:51 [scraper.py:171] 🔗 [HN #10] URL: https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/
+INFO     2026-12-20 04:40:51 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-20 04:40:51 [scraper.py:178] 🎉 [HN] All done.
+
