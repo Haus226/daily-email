@@ -50224,3 +50224,36 @@ INFO     2026-12-20 10:41:08 [scraper.py:171] 🔗 [HN #10] URL: https://github.
 INFO     2026-12-20 10:41:08 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-20 10:41:08 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-20 15:34:36 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-20 15:34:37 [scraper.py:170] 📥 [HN #1] Block Anthropic traffic from your websites
+INFO     2026-12-20 15:34:37 [scraper.py:171] 🔗 [HN #1] URL: https://github.com/LEXUGE/robotic
+INFO     2026-12-20 15:34:37 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-20 15:34:37 [scraper.py:170] 📥 [HN #2] Show HN: A web browser for going down rabbit holes
+INFO     2026-12-20 15:34:37 [scraper.py:171] 🔗 [HN #2] URL: https://news.ycombinator.com/item?id=50975131
+INFO     2026-12-20 15:34:37 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-20 15:34:37 [scraper.py:170] 📥 [HN #3] TypeScript's new Content Mapper API is a big deal
+INFO     2026-12-20 15:34:37 [scraper.py:171] 🔗 [HN #3] URL: https://colinhacks.com/essays/typescript-content-mappers
+INFO     2026-12-20 15:34:37 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-20 15:34:37 [scraper.py:170] 📥 [HN #4] Rome: Rise and Fall – A new C64 strategy game
+INFO     2026-12-20 15:34:37 [scraper.py:171] 🔗 [HN #4] URL: https://windigoproductions.itch.io/rome-rise-and-fall
+INFO     2026-12-20 15:34:37 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-20 15:34:37 [scraper.py:170] 📥 [HN #5] Flipping 450 pixels with 9 solenoids and precision timing [video]
+INFO     2026-12-20 15:34:37 [scraper.py:171] 🔗 [HN #5] URL: https://www.youtube.com/watch?v=t78lDbjub_c
+INFO     2026-12-20 15:34:37 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-20 15:34:37 [scraper.py:170] 📥 [HN #6] We Still Need to Memorise
+INFO     2026-12-20 15:34:37 [scraper.py:171] 🔗 [HN #6] URL: https://www.dcaulfield.com/memorisation-chatgpt
+INFO     2026-12-20 15:34:37 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-20 15:34:38 [scraper.py:170] 📥 [HN #7] 40C3 – Schedule Calendar
+INFO     2026-12-20 15:34:38 [scraper.py:171] 🔗 [HN #7] URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/
+INFO     2026-12-20 15:34:38 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-20 15:34:38 [scraper.py:170] 📥 [HN #8] Show HN: Tiny Camera with Lidar and SLAM for drones and robots
+INFO     2026-12-20 15:34:38 [scraper.py:171] 🔗 [HN #8] URL: https://mightycamera.com/pro
+INFO     2026-12-20 15:34:38 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-20 15:34:38 [scraper.py:170] 📥 [HN #9] Future of AI
+INFO     2026-12-20 15:34:38 [scraper.py:171] 🔗 [HN #9] URL: https://news.ycombinator.com/item?id=50977135
+INFO     2026-12-20 15:34:38 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-20 15:34:38 [scraper.py:170] 📥 [HN #10] Great Stalacpipe Organ
+INFO     2026-12-20 15:34:38 [scraper.py:171] 🔗 [HN #10] URL: https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ
+INFO     2026-12-20 15:34:38 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-20 15:34:38 [scraper.py:178] 🎉 [HN] All done.
+
