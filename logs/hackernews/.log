@@ -50257,3 +50257,36 @@ INFO     2026-12-20 15:34:38 [scraper.py:171] 🔗 [HN #10] URL: https://en.wiki
 INFO     2026-12-20 15:34:38 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-20 15:34:38 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-21 05:09:12 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-21 05:09:12 [scraper.py:170] 📥 [HN #1] Goodbye, Anthropic
+INFO     2026-12-21 05:09:12 [scraper.py:171] 🔗 [HN #1] URL: https://verne.sh/goodbye-anthropic/
+INFO     2026-12-21 05:09:12 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-21 05:09:13 [scraper.py:170] 📥 [HN #2] Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography
+INFO     2026-12-21 05:09:13 [scraper.py:171] 🔗 [HN #2] URL: https://danclark.org/blog/anthropic-verified-ai-guardrails
+INFO     2026-12-21 05:09:13 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-21 05:09:13 [scraper.py:170] 📥 [HN #3] EY study: 58% employees say checking the output of AI agents takes more effort
+INFO     2026-12-21 05:09:13 [scraper.py:171] 🔗 [HN #3] URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned
+INFO     2026-12-21 05:09:13 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-21 05:09:13 [scraper.py:170] 📥 [HN #4] Multiple Bangladeshi banks suspend digital services to address cyberattack risks
+INFO     2026-12-21 05:09:13 [scraper.py:171] 🔗 [HN #4] URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661
+INFO     2026-12-21 05:09:13 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-21 05:09:13 [scraper.py:170] 📥 [HN #5] I got a live feed of everyone's Gemini chat titles
+INFO     2026-12-21 05:09:13 [scraper.py:171] 🔗 [HN #5] URL: https://paul.koeck.dev/writeups/gemini-chat-titles
+INFO     2026-12-21 05:09:13 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-21 05:09:13 [scraper.py:170] 📥 [HN #6] Japan's smartphone act at one year: app fees fall, 4% switched browser or search
+INFO     2026-12-21 05:09:13 [scraper.py:171] 🔗 [HN #6] URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens
+INFO     2026-12-21 05:09:13 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-21 05:09:14 [scraper.py:170] 📥 [HN #7] Anthropic to block Claude from being used to pretrain new AI models
+INFO     2026-12-21 05:09:14 [scraper.py:171] 🔗 [HN #7] URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
+INFO     2026-12-21 05:09:14 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-21 05:09:14 [scraper.py:170] 📥 [HN #8] Ask HN: What are your predictions for 2027?
+INFO     2026-12-21 05:09:14 [scraper.py:171] 🔗 [HN #8] URL: https://news.ycombinator.com/item?id=50977627
+INFO     2026-12-21 05:09:14 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-21 05:09:14 [scraper.py:170] 📥 [HN #9] Mistral 5 Architecture Notes
+INFO     2026-12-21 05:09:14 [scraper.py:171] 🔗 [HN #9] URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html
+INFO     2026-12-21 05:09:14 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-21 05:09:14 [scraper.py:170] 📥 [HN #10] Anthropic's developer backlash has officially broken a GitHub record
+INFO     2026-12-21 05:09:14 [scraper.py:171] 🔗 [HN #10] URL: https://twitter.com/hanoverr56/status/2134663585133412667
+INFO     2026-12-21 05:09:14 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-21 05:09:14 [scraper.py:178] 🎉 [HN] All done.
+
