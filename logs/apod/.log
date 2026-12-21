@@ -7011,3 +7011,6 @@ ERROR    2026-12-21 05:09:12 [scraper.py:71] ❌ [APOD] Failed to fetch: list in
 INFO     2026-12-21 12:47:59 [scraper.py:20] 🚀 [APOD] Starting to fetch Astronomy Picture of the Day
 ERROR    2026-12-21 12:47:59 [scraper.py:71] ❌ [APOD] Failed to fetch: list index out of range
 
+INFO     2026-12-21 19:41:44 [scraper.py:20] 🚀 [APOD] Starting to fetch Astronomy Picture of the Day
+ERROR    2026-12-21 19:41:45 [scraper.py:71] ❌ [APOD] Failed to fetch: list index out of range
+

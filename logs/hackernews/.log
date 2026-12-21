@@ -50323,3 +50323,36 @@ INFO     2026-12-21 12:48:01 [scraper.py:171] 🔗 [HN #10] URL: https://www.xlw
 INFO     2026-12-21 12:48:01 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-21 12:48:01 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-21 19:41:44 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-21 19:41:45 [scraper.py:170] 📥 [HN #1] There's currently no reason to use Fable 5.2 or Opus 5.5
+INFO     2026-12-21 19:41:45 [scraper.py:171] 🔗 [HN #1] URL: https://micjm.com/blog/fable-5-2-and-opus-5-5/
+INFO     2026-12-21 19:41:45 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-21 19:41:45 [scraper.py:170] 📥 [HN #2] Pi Roam
+INFO     2026-12-21 19:41:45 [scraper.py:171] 🔗 [HN #2] URL: https://pi.dev/roam
+INFO     2026-12-21 19:41:45 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-21 19:41:45 [scraper.py:170] 📥 [HN #3] Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]
+INFO     2026-12-21 19:41:45 [scraper.py:171] 🔗 [HN #3] URL: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf
+INFO     2026-12-21 19:41:45 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-21 19:41:45 [scraper.py:170] 📥 [HN #4] Claude sabotaged latest Strata 0.2.35 release
+INFO     2026-12-21 19:41:45 [scraper.py:171] 🔗 [HN #4] URL: https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235
+INFO     2026-12-21 19:41:45 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-21 19:41:46 [scraper.py:170] 📥 [HN #5] Opus 5.6 and Sonnet 5.6
+INFO     2026-12-21 19:41:46 [scraper.py:171] 🔗 [HN #5] URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+INFO     2026-12-21 19:41:46 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-21 19:41:46 [scraper.py:170] 📥 [HN #6] Google Antigravity on Android and iOS
+INFO     2026-12-21 19:41:46 [scraper.py:171] 🔗 [HN #6] URL: https://antigravity.google/blog/antigravity-mobile/
+INFO     2026-12-21 19:41:46 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-21 19:41:46 [scraper.py:170] 📥 [HN #7] 4k malicious agent skills on skills.sh deliver a Windows infostealer
+INFO     2026-12-21 19:41:46 [scraper.py:171] 🔗 [HN #7] URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
+INFO     2026-12-21 19:41:46 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-21 19:41:46 [scraper.py:170] 📥 [HN #8] Ask HN: So, where is all the improvement?
+INFO     2026-12-21 19:41:46 [scraper.py:171] 🔗 [HN #8] URL: https://news.ycombinator.com/item?id=50993690
+INFO     2026-12-21 19:41:46 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-21 19:41:46 [scraper.py:170] 📥 [HN #9] The Anti-Singularity
+INFO     2026-12-21 19:41:46 [scraper.py:171] 🔗 [HN #9] URL: https://www.math.columbia.edu/~woit/wordpress/?p=16057
+INFO     2026-12-21 19:41:46 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-21 19:41:46 [scraper.py:170] 📥 [HN #10] GPT‑Ada helps physicists make progress on decades-old problems
+INFO     2026-12-21 19:41:46 [scraper.py:171] 🔗 [HN #10] URL: https://openai.com/index/gpt-ada-physics/
+INFO     2026-12-21 19:41:46 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-21 19:41:46 [scraper.py:178] 🎉 [HN] All done.
+
