@@ -50389,3 +50389,36 @@ INFO     2026-12-22 06:26:49 [scraper.py:171] 🔗 [HN #10] URL: https://sparcer
 INFO     2026-12-22 06:26:49 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-22 06:26:49 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-22 12:30:12 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-22 12:30:12 [scraper.py:170] 📥 [HN #1] Claude won't finish an XSS audit on my own website without “Defense Access”
+INFO     2026-12-22 12:30:12 [scraper.py:171] 🔗 [HN #1] URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27
+INFO     2026-12-22 12:30:12 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-22 12:30:13 [scraper.py:170] 📥 [HN #2] "I can't give you that tokenizer"
+INFO     2026-12-22 12:30:13 [scraper.py:171] 🔗 [HN #2] URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1
+INFO     2026-12-22 12:30:13 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-22 12:30:13 [scraper.py:170] 📥 [HN #3] Ask HN: Any way we could have an additional, non-AI frontpage?
+INFO     2026-12-22 12:30:13 [scraper.py:171] 🔗 [HN #3] URL: https://news.ycombinator.com/item?id=51004044
+INFO     2026-12-22 12:30:13 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-22 12:30:13 [scraper.py:170] 📥 [HN #4] DeepSeek prices may be causing Anthropic to influence government regulations
+INFO     2026-12-22 12:30:13 [scraper.py:171] 🔗 [HN #4] URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/
+INFO     2026-12-22 12:30:13 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-22 12:30:13 [scraper.py:170] 📥 [HN #5] Ask HN: Where did you move to from Claude Code
+INFO     2026-12-22 12:30:13 [scraper.py:171] 🔗 [HN #5] URL: https://news.ycombinator.com/item?id=51002896
+INFO     2026-12-22 12:30:13 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-22 12:30:13 [scraper.py:170] 📥 [HN #6] Kimi K3.2 Flash
+INFO     2026-12-22 12:30:13 [scraper.py:171] 🔗 [HN #6] URL: https://www.kimi.ai/blog/kimi-k3-2-flash
+INFO     2026-12-22 12:30:13 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-22 12:30:14 [scraper.py:170] 📥 [HN #7] I'm canceling my Anthropic Max subscription
+INFO     2026-12-22 12:30:14 [scraper.py:171] 🔗 [HN #7] URL: https://news.ycombinator.com/item?id=51002983
+INFO     2026-12-22 12:30:14 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-22 12:30:14 [scraper.py:170] 📥 [HN #8] Opus 5.6 and Sonnet 5.6
+INFO     2026-12-22 12:30:14 [scraper.py:171] 🔗 [HN #8] URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+INFO     2026-12-22 12:30:14 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-22 12:30:14 [scraper.py:170] 📥 [HN #9] Simulated Violin
+INFO     2026-12-22 12:30:14 [scraper.py:171] 🔗 [HN #9] URL: https://www.virtu.is/p/simulated-violin
+INFO     2026-12-22 12:30:14 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-22 12:30:14 [scraper.py:170] 📥 [HN #10] Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+INFO     2026-12-22 12:30:14 [scraper.py:171] 🔗 [HN #10] URL: https://simonwillison.net/2026/Dec/21/claude-5-6/
+INFO     2026-12-22 12:30:14 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-22 12:30:14 [scraper.py:178] 🎉 [HN] All done.
+
