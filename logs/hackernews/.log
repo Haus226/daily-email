@@ -50521,3 +50521,36 @@ INFO     2026-12-23 12:05:07 [scraper.py:171] 🔗 [HN #10] URL: https://bitblue
 INFO     2026-12-23 12:05:07 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-23 12:05:07 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-23 17:03:37 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-23 17:03:38 [scraper.py:170] 📥 [HN #1] Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB
+INFO     2026-12-23 17:03:38 [scraper.py:171] 🔗 [HN #1] URL: https://github.com/erfanzar/inferrex
+INFO     2026-12-23 17:03:38 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-23 17:03:38 [scraper.py:170] 📥 [HN #2] Tell HN: Claude Is Stopping My Everything
+INFO     2026-12-23 17:03:38 [scraper.py:171] 🔗 [HN #2] URL: https://news.ycombinator.com/item?id=51019938
+INFO     2026-12-23 17:03:38 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-23 17:03:38 [scraper.py:170] 📥 [HN #3] Undocumented Hacker News Features
+INFO     2026-12-23 17:03:38 [scraper.py:171] 🔗 [HN #3] URL: https://github.com/minimaxir/hacker-news-undocumented
+INFO     2026-12-23 17:03:38 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-23 17:03:38 [scraper.py:170] 📥 [HN #4] Beating optimized CUDA with ordinary Rust
+INFO     2026-12-23 17:03:38 [scraper.py:171] 🔗 [HN #4] URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/
+INFO     2026-12-23 17:03:38 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-23 17:03:38 [scraper.py:170] 📥 [HN #5] Companies Race to Make Their Cochlear Implants Invisible
+INFO     2026-12-23 17:03:38 [scraper.py:171] 🔗 [HN #5] URL: https://spectrum.ieee.org/fully-implantable-cochlear-implant-device
+INFO     2026-12-23 17:03:38 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-23 17:03:39 [scraper.py:170] 📥 [HN #6] Claude 5.6 kills guaranteed JSON outputs and bills you when it fails
+INFO     2026-12-23 17:03:39 [scraper.py:171] 🔗 [HN #6] URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html
+INFO     2026-12-23 17:03:39 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-23 17:03:39 [scraper.py:170] 📥 [HN #7] The UK Web Archive: continuing our work behind the scenes
+INFO     2026-12-23 17:03:39 [scraper.py:171] 🔗 [HN #7] URL: https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes
+INFO     2026-12-23 17:03:39 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-23 17:03:39 [scraper.py:170] 📥 [HN #8] Moonshot Kimi 3.2 Flash
+INFO     2026-12-23 17:03:39 [scraper.py:171] 🔗 [HN #8] URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart
+INFO     2026-12-23 17:03:39 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-23 17:03:39 [scraper.py:170] 📥 [HN #9] Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?
+INFO     2026-12-23 17:03:39 [scraper.py:171] 🔗 [HN #9] URL: https://news.ycombinator.com/item?id=51020354
+INFO     2026-12-23 17:03:39 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-23 17:03:39 [scraper.py:170] 📥 [HN #10] C Appreciation: Curl
+INFO     2026-12-23 17:03:39 [scraper.py:171] 🔗 [HN #10] URL: https://aartaka.me/curl.html
+INFO     2026-12-23 17:03:39 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-23 17:03:39 [scraper.py:178] 🎉 [HN] All done.
+
