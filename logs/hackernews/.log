@@ -50488,3 +50488,36 @@ INFO     2026-12-23 05:45:10 [scraper.py:171] 🔗 [HN #10] URL: https://plicara
 INFO     2026-12-23 05:45:10 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-23 05:45:10 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-23 12:05:05 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-23 12:05:05 [scraper.py:170] 📥 [HN #1] Tell HN: Claude Is Stopping My Everything
+INFO     2026-12-23 12:05:05 [scraper.py:171] 🔗 [HN #1] URL: https://news.ycombinator.com/item?id=51019938
+INFO     2026-12-23 12:05:05 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-23 12:05:05 [scraper.py:170] 📥 [HN #2] Moonshot Kimi 3.2 Flash
+INFO     2026-12-23 12:05:05 [scraper.py:171] 🔗 [HN #2] URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart
+INFO     2026-12-23 12:05:05 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-23 12:05:05 [scraper.py:170] 📥 [HN #3] UTM 5 brings snapshots and disposable VMs to Apple Virtualization
+INFO     2026-12-23 12:05:05 [scraper.py:171] 🔗 [HN #3] URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8
+INFO     2026-12-23 12:05:05 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-23 12:05:05 [scraper.py:170] 📥 [HN #4] Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?
+INFO     2026-12-23 12:05:05 [scraper.py:171] 🔗 [HN #4] URL: https://news.ycombinator.com/item?id=51020354
+INFO     2026-12-23 12:05:05 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-23 12:05:06 [scraper.py:170] 📥 [HN #5] The PhD System in Mathematics
+INFO     2026-12-23 12:05:06 [scraper.py:171] 🔗 [HN #5] URL: https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/
+INFO     2026-12-23 12:05:06 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-23 12:05:06 [scraper.py:170] 📥 [HN #6] Are We Starting to Talk Like Chatbots?
+INFO     2026-12-23 12:05:06 [scraper.py:171] 🔗 [HN #6] URL: https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html
+INFO     2026-12-23 12:05:06 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-23 12:05:06 [scraper.py:170] 📥 [HN #7] Baldur's Gate II
+INFO     2026-12-23 12:05:06 [scraper.py:171] 🔗 [HN #7] URL: https://www.filfre.net/2026/12/baldurs-gate-ii/
+INFO     2026-12-23 12:05:06 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-23 12:05:06 [scraper.py:170] 📥 [HN #8] Microsoft's 1.4B Buildings
+INFO     2026-12-23 12:05:06 [scraper.py:171] 🔗 [HN #8] URL: https://tech.marksblogg.com/ms-buildings-2026-11.html
+INFO     2026-12-23 12:05:06 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-23 12:05:06 [scraper.py:170] 📥 [HN #9] Ask HN: What is your experience with DeepSeek harness?
+INFO     2026-12-23 12:05:06 [scraper.py:171] 🔗 [HN #9] URL: https://news.ycombinator.com/item?id=51021542
+INFO     2026-12-23 12:05:06 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-23 12:05:07 [scraper.py:170] 📥 [HN #10] Using GitHub from IPv6-only hosts
+INFO     2026-12-23 12:05:07 [scraper.py:171] 🔗 [HN #10] URL: https://bitblueten.de/posts/2026-01-24-github-ipv6/
+INFO     2026-12-23 12:05:07 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-23 12:05:07 [scraper.py:178] 🎉 [HN] All done.
+
