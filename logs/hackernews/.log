@@ -50587,3 +50587,36 @@ INFO     2026-12-24 05:48:21 [scraper.py:171] 🔗 [HN #10] URL: https://pagedou
 INFO     2026-12-24 05:48:21 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-24 05:48:21 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-24 12:14:20 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-24 12:14:20 [scraper.py:170] 📥 [HN #1] Jensen Huang says Nvidia will now be a frontier AI model company
+INFO     2026-12-24 12:14:20 [scraper.py:171] 🔗 [HN #1] URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
+INFO     2026-12-24 12:14:20 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-24 12:14:21 [scraper.py:170] 📥 [HN #2] Judge Bans Meta Glasses Effective Immediately
+INFO     2026-12-24 12:14:21 [scraper.py:171] 🔗 [HN #2] URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct
+INFO     2026-12-24 12:14:21 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-24 12:14:21 [scraper.py:170] 📥 [HN #3] Neutrino-2: Frontier 26B Reasoning in 4.8 GB
+INFO     2026-12-24 12:14:21 [scraper.py:171] 🔗 [HN #3] URL: https://www.fermionresearch.com/research/neutrino-2/
+INFO     2026-12-24 12:14:21 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-24 12:14:21 [scraper.py:170] 📥 [HN #4] Meta Glasses Banned in the Netherlands
+INFO     2026-12-24 12:14:21 [scraper.py:171] 🔗 [HN #4] URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602
+INFO     2026-12-24 12:14:21 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-24 12:14:21 [scraper.py:170] 📥 [HN #5] Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti
+INFO     2026-12-24 12:14:21 [scraper.py:171] 🔗 [HN #5] URL: https://mackgrenfell.com/berlin-wall
+INFO     2026-12-24 12:14:21 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-24 12:14:21 [scraper.py:170] 📥 [HN #6] Samsung moves SmartThings API access behind paywall
+INFO     2026-12-24 12:14:21 [scraper.py:171] 🔗 [HN #6] URL: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942
+INFO     2026-12-24 12:14:21 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-24 12:14:21 [scraper.py:170] 📥 [HN #7] Shellvetica
+INFO     2026-12-24 12:14:21 [scraper.py:171] 🔗 [HN #7] URL: https://eieio.games/shellvetica/
+INFO     2026-12-24 12:14:21 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-24 12:14:22 [scraper.py:170] 📥 [HN #8] New technology can diagnose four deadly diseases in an hour with little blood
+INFO     2026-12-24 12:14:22 [scraper.py:171] 🔗 [HN #8] URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/
+INFO     2026-12-24 12:14:22 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-24 12:14:22 [scraper.py:170] 📥 [HN #9] We are entering the software singularity
+INFO     2026-12-24 12:14:22 [scraper.py:171] 🔗 [HN #9] URL: https://borischerny.com/ai/2026/12/21/software-singularity.html
+INFO     2026-12-24 12:14:22 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-24 12:14:22 [scraper.py:170] 📥 [HN #10] Dutch court orders Meta to halt sales of smart glasses in the Netherlands
+INFO     2026-12-24 12:14:22 [scraper.py:171] 🔗 [HN #10] URL: https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/
+INFO     2026-12-24 12:14:22 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-24 12:14:22 [scraper.py:178] 🎉 [HN] All done.
+
