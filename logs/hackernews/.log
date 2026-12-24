@@ -50620,3 +50620,36 @@ INFO     2026-12-24 12:14:22 [scraper.py:171] 🔗 [HN #10] URL: https://www.reu
 INFO     2026-12-24 12:14:22 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-24 12:14:22 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-24 17:04:13 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-24 17:04:13 [scraper.py:170] 📥 [HN #1] Judge bans Meta glasses in the Netherlands
+INFO     2026-12-24 17:04:13 [scraper.py:171] 🔗 [HN #1] URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct
+INFO     2026-12-24 17:04:13 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-24 17:04:13 [scraper.py:170] 📥 [HN #2] Jensen Huang says Nvidia will now be a frontier AI model company
+INFO     2026-12-24 17:04:13 [scraper.py:171] 🔗 [HN #2] URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
+INFO     2026-12-24 17:04:13 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-24 17:04:14 [scraper.py:170] 📥 [HN #3] The Hackintosh Is Back
+INFO     2026-12-24 17:04:14 [scraper.py:171] 🔗 [HN #3] URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/
+INFO     2026-12-24 17:04:14 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-24 17:04:14 [scraper.py:170] 📥 [HN #4] Merry Christmas!
+INFO     2026-12-24 17:04:14 [scraper.py:171] 🔗 [HN #4] URL: https://news.ycombinator.com/item?id=51039205
+INFO     2026-12-24 17:04:14 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-24 17:04:14 [scraper.py:170] 📥 [HN #5] Meta Glasses Banned in the Netherlands
+INFO     2026-12-24 17:04:14 [scraper.py:171] 🔗 [HN #5] URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602
+INFO     2026-12-24 17:04:15 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-24 17:04:15 [scraper.py:170] 📥 [HN #6] Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?
+INFO     2026-12-24 17:04:15 [scraper.py:171] 🔗 [HN #6] URL: https://news.ycombinator.com/item?id=51039208
+INFO     2026-12-24 17:04:15 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-24 17:04:15 [scraper.py:170] 📥 [HN #7] Neutrino-2: Frontier 26B Reasoning in 4.8 GB
+INFO     2026-12-24 17:04:15 [scraper.py:171] 🔗 [HN #7] URL: https://www.fermionresearch.com/research/neutrino-2/
+INFO     2026-12-24 17:04:15 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-24 17:04:15 [scraper.py:170] 📥 [HN #8] Loyal Puli 1.5
+INFO     2026-12-24 17:04:15 [scraper.py:171] 🔗 [HN #8] URL: https://loyal.ai/puli1.5
+INFO     2026-12-24 17:04:15 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-24 17:04:15 [scraper.py:170] 📥 [HN #9] Shellvetica
+INFO     2026-12-24 17:04:15 [scraper.py:171] 🔗 [HN #9] URL: https://eieio.games/shellvetica/
+INFO     2026-12-24 17:04:15 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-24 17:04:16 [scraper.py:170] 📥 [HN #10] New technology can diagnose four deadly diseases in an hour with little blood
+INFO     2026-12-24 17:04:16 [scraper.py:171] 🔗 [HN #10] URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/
+INFO     2026-12-24 17:04:16 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-24 17:04:16 [scraper.py:178] 🎉 [HN] All done.
+
