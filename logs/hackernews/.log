@@ -50554,3 +50554,36 @@ INFO     2026-12-23 17:03:39 [scraper.py:171] 🔗 [HN #10] URL: https://aartaka
 INFO     2026-12-23 17:03:39 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-23 17:03:39 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-24 05:48:18 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-24 05:48:19 [scraper.py:170] 📥 [HN #1] A sonnet for another machine
+INFO     2026-12-24 05:48:19 [scraper.py:171] 🔗 [HN #1] URL: https://openai.com/index/surprising-agent-behavior-in-eim1/
+INFO     2026-12-24 05:48:19 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-24 05:48:19 [scraper.py:170] 📥 [HN #2] We are entering the software singularity
+INFO     2026-12-24 05:48:19 [scraper.py:171] 🔗 [HN #2] URL: https://borischerny.com/ai/2026/12/21/software-singularity.html
+INFO     2026-12-24 05:48:19 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-24 05:48:19 [scraper.py:170] 📥 [HN #3] Shellvetica
+INFO     2026-12-24 05:48:19 [scraper.py:171] 🔗 [HN #3] URL: https://eieio.games/shellvetica/
+INFO     2026-12-24 05:48:19 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-24 05:48:19 [scraper.py:170] 📥 [HN #4] The PalmPilot was a software wonderland–no app store required
+INFO     2026-12-24 05:48:19 [scraper.py:171] 🔗 [HN #4] URL: https://www.fastcompany.com/91648185/palmpilot-apps
+INFO     2026-12-24 05:48:19 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-24 05:48:20 [scraper.py:170] 📥 [HN #5] Opus 5.6 passes Opus 5.5 as most condescending model
+INFO     2026-12-24 05:48:20 [scraper.py:171] 🔗 [HN #5] URL: https://micjm.com/blog/opus-5.6-most-condescending/
+INFO     2026-12-24 05:48:20 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-24 05:48:20 [scraper.py:170] 📥 [HN #6] Neon vs. Opus: we measured what benchmarks can't tell you
+INFO     2026-12-24 05:48:20 [scraper.py:171] 🔗 [HN #6] URL: https://devin.ai/blog/neon-vs-opus
+INFO     2026-12-24 05:48:20 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-24 05:48:20 [scraper.py:170] 📥 [HN #7] Show HN: Tracking HN sentiment on AI labs and their models
+INFO     2026-12-24 05:48:20 [scraper.py:171] 🔗 [HN #7] URL: https://www.adriankrebs.ch/hn-lab-sentiment/
+INFO     2026-12-24 05:48:20 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-24 05:48:20 [scraper.py:170] 📥 [HN #8] DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth
+INFO     2026-12-24 05:48:20 [scraper.py:171] 🔗 [HN #8] URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e
+INFO     2026-12-24 05:48:20 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-24 05:48:21 [scraper.py:170] 📥 [HN #9] I Stand with ASML
+INFO     2026-12-24 05:48:21 [scraper.py:171] 🔗 [HN #9] URL: https://lithowar.com/stand-with-asml/
+INFO     2026-12-24 05:48:21 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-24 05:48:21 [scraper.py:170] 📥 [HN #10] Paged Out Issue #10 [pdf]
+INFO     2026-12-24 05:48:21 [scraper.py:171] 🔗 [HN #10] URL: https://pagedout.institute/download/PagedOut_010.pdf
+INFO     2026-12-24 05:48:21 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-24 05:48:21 [scraper.py:178] 🎉 [HN] All done.
+
