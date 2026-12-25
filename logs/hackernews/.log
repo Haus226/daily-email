@@ -50719,3 +50719,36 @@ INFO     2026-12-25 12:00:40 [scraper.py:171] 🔗 [HN #10] URL: https://www.jef
 INFO     2026-12-25 12:00:40 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-25 12:00:40 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-25 17:05:45 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-25 17:05:45 [scraper.py:170] 📥 [HN #1] Found a backdoor on my NixOS laptop
+INFO     2026-12-25 17:05:45 [scraper.py:171] 🔗 [HN #1] URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793
+INFO     2026-12-25 17:05:45 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-25 17:05:46 [scraper.py:170] 📥 [HN #2] The Grug Brained Developer (2022)
+INFO     2026-12-25 17:05:46 [scraper.py:171] 🔗 [HN #2] URL: https://grugbrain.dev/
+INFO     2026-12-25 17:05:46 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-25 17:05:46 [scraper.py:170] 📥 [HN #3] Inference Cooperative is AI under users' control
+INFO     2026-12-25 17:05:46 [scraper.py:171] 🔗 [HN #3] URL: https://docs.inference.coop/
+INFO     2026-12-25 17:05:46 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-25 17:05:46 [scraper.py:170] 📥 [HN #4] Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?
+INFO     2026-12-25 17:05:46 [scraper.py:171] 🔗 [HN #4] URL: https://news.ycombinator.com/item?id=51050528
+INFO     2026-12-25 17:05:46 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-25 17:05:46 [scraper.py:170] 📥 [HN #5] KFC Japan breach exposes up to 17.45M app accounts
+INFO     2026-12-25 17:05:46 [scraper.py:171] 🔗 [HN #5] URL: https://japan.kfc.co.jp/news_release/8208
+INFO     2026-12-25 17:05:46 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-25 17:05:46 [scraper.py:170] 📥 [HN #6] Opus disagreed with my decisions changed my project and lied about it
+INFO     2026-12-25 17:05:46 [scraper.py:171] 🔗 [HN #6] URL: https://twitter.com/ky__zo/status/2136193907243286847
+INFO     2026-12-25 17:05:46 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-25 17:05:46 [scraper.py:170] 📥 [HN #7] France suspends online fine payments after ANSSI confirms compromise
+INFO     2026-12-25 17:05:46 [scraper.py:171] 🔗 [HN #7] URL: https://hol.org/blog/france-antai-amendes-fine-payment-suspended
+INFO     2026-12-25 17:05:46 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-25 17:05:47 [scraper.py:170] 📥 [HN #8] Open-source AI backers are organizing for a Washington fight
+INFO     2026-12-25 17:05:47 [scraper.py:171] 🔗 [HN #8] URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight
+INFO     2026-12-25 17:05:47 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-25 17:05:47 [scraper.py:170] 📥 [HN #9] Christmas HN Edition?
+INFO     2026-12-25 17:05:47 [scraper.py:171] 🔗 [HN #9] URL: https://news.ycombinator.com/item?id=51050983
+INFO     2026-12-25 17:05:47 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-25 17:05:47 [scraper.py:170] 📥 [HN #10] What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4
+INFO     2026-12-25 17:05:47 [scraper.py:171] 🔗 [HN #10] URL: https://codewithrails.com/blog/ruby-4-1-whats-new/
+INFO     2026-12-25 17:05:47 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-25 17:05:47 [scraper.py:178] 🎉 [HN] All done.
+
