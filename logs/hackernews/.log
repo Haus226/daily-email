@@ -50686,3 +50686,36 @@ INFO     2026-12-25 05:39:16 [scraper.py:171] 🔗 [HN #10] URL: https://www.ast
 INFO     2026-12-25 05:39:16 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-25 05:39:16 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-25 12:00:38 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-25 12:00:38 [scraper.py:170] 📥 [HN #1] Open-source AI backers are organizing for a Washington fight
+INFO     2026-12-25 12:00:38 [scraper.py:171] 🔗 [HN #1] URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight
+INFO     2026-12-25 12:00:38 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-25 12:00:38 [scraper.py:170] 📥 [HN #2] Opus had silently removed full protein sequences from our mutation SFT data
+INFO     2026-12-25 12:00:38 [scraper.py:171] 🔗 [HN #2] URL: https://twitter.com/wufang40615703/status/2136311263143874671
+INFO     2026-12-25 12:00:38 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-25 12:00:38 [scraper.py:170] 📥 [HN #3] Getting Started with Open Models
+INFO     2026-12-25 12:00:38 [scraper.py:171] 🔗 [HN #3] URL: https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0
+INFO     2026-12-25 12:00:38 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-25 12:00:38 [scraper.py:170] 📥 [HN #4] What's New in Ruby 4.1
+INFO     2026-12-25 12:00:38 [scraper.py:171] 🔗 [HN #4] URL: https://nithinbekal.com/posts/ruby-4-1/
+INFO     2026-12-25 12:00:38 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-25 12:00:38 [scraper.py:170] 📥 [HN #5] Object shot down by Finland "highly likely" a Russian cruise missile
+INFO     2026-12-25 12:00:38 [scraper.py:171] 🔗 [HN #5] URL: https://yle.fi/a/74-20264001
+INFO     2026-12-25 12:00:38 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-25 12:00:39 [scraper.py:170] 📥 [HN #6] Backdoor in upstream anacron since Dec 2025
+INFO     2026-12-25 12:00:39 [scraper.py:171] 🔗 [HN #6] URL: https://www.openwall.com/lists/oss-security/2026/12/24/12
+INFO     2026-12-25 12:00:39 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-25 12:00:39 [scraper.py:170] 📥 [HN #7] A full 0-click AirDrop chain from a TLS bug
+INFO     2026-12-25 12:00:39 [scraper.py:171] 🔗 [HN #7] URL: https://calif.io/research/airdrop
+INFO     2026-12-25 12:00:39 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-25 12:00:39 [scraper.py:170] 📥 [HN #8] Tell HN: Merry Christmas
+INFO     2026-12-25 12:00:39 [scraper.py:171] 🔗 [HN #8] URL: https://news.ycombinator.com/item?id=51039205
+INFO     2026-12-25 12:00:39 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-25 12:00:39 [scraper.py:170] 📥 [HN #9] Dutch court orders Meta to halt sales of smart glasses in the Netherlands
+INFO     2026-12-25 12:00:39 [scraper.py:171] 🔗 [HN #9] URL: https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/
+INFO     2026-12-25 12:00:39 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-25 12:00:40 [scraper.py:170] 📥 [HN #10] An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs
+INFO     2026-12-25 12:00:40 [scraper.py:171] 🔗 [HN #10] URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/
+INFO     2026-12-25 12:00:40 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-25 12:00:40 [scraper.py:178] 🎉 [HN] All done.
+
