@@ -7673,3 +7673,8 @@ INFO     2026-12-26 05:33:48 [scraper.py:390] 📥 [TAROT] Card: King of Cups
 INFO     2026-12-26 05:33:48 [scraper.py:415] 🤖 [TAROT] Guidance generated successfully
 INFO     2026-12-26 05:33:48 [scraper.py:454] ✅ [TAROT] Successfully fetched.
 
+INFO     2026-12-26 11:31:48 [scraper.py:375] 🚀 [TAROT] Starting to fetch Tarot Card of the Day
+INFO     2026-12-26 11:31:48 [scraper.py:390] 📥 [TAROT] Card: King of Cups
+INFO     2026-12-26 11:31:48 [scraper.py:415] 🤖 [TAROT] Guidance generated successfully
+INFO     2026-12-26 11:31:48 [scraper.py:454] ✅ [TAROT] Successfully fetched.
+
