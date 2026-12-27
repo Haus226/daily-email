@@ -50884,3 +50884,36 @@ INFO     2026-12-27 05:24:34 [scraper.py:171] 🔗 [HN #10] URL: https://www.les
 INFO     2026-12-27 05:24:34 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-27 05:24:34 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-27 11:39:59 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-27 11:39:59 [scraper.py:170] 📥 [HN #1] New Collision Attacks on SHA-512 (37- and 38-step practical collisions)
+INFO     2026-12-27 11:39:59 [scraper.py:171] 🔗 [HN #1] URL: https://eprint.iacr.org/2026/3595
+INFO     2026-12-27 11:40:00 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-27 11:40:00 [scraper.py:170] 📥 [HN #2] Asahi Linux Progress Linux 7.4
+INFO     2026-12-27 11:40:00 [scraper.py:171] 🔗 [HN #2] URL: https://asahilinux.org/2026/12/progress-report-7-4/
+INFO     2026-12-27 11:40:00 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-27 11:40:00 [scraper.py:170] 📥 [HN #3] Dav1d 1.6.0 Concorde
+INFO     2026-12-27 11:40:00 [scraper.py:171] 🔗 [HN #3] URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/
+INFO     2026-12-27 11:40:00 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-27 11:40:01 [scraper.py:170] 📥 [HN #4] Frontier AI arrives in laptop-sized open models approximately 11 months later
+INFO     2026-12-27 11:40:01 [scraper.py:171] 🔗 [HN #4] URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap
+INFO     2026-12-27 11:40:01 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-27 11:40:01 [scraper.py:170] 📥 [HN #5] Filling arbitrary shapes with non-overlapping procedural floral patterns
+INFO     2026-12-27 11:40:01 [scraper.py:171] 🔗 [HN #5] URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/
+INFO     2026-12-27 11:40:01 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-27 11:40:01 [scraper.py:170] 📥 [HN #6] Japan's word of the year is 'gyurareru', a term for losing your job to AI
+INFO     2026-12-27 11:40:01 [scraper.py:171] 🔗 [HN #6] URL: https://www.nippon.com/en/articles/-/58275
+INFO     2026-12-27 11:40:01 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-27 11:40:01 [scraper.py:170] 📥 [HN #7] Meta-review identifies what works and what doesn't, to reduce crime and violence
+INFO     2026-12-27 11:40:01 [scraper.py:171] 🔗 [HN #7] URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and
+INFO     2026-12-27 11:40:01 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-27 11:40:02 [scraper.py:170] 📥 [HN #8] You Can't Force People to Fix Things: An Interview with Colin Percival
+INFO     2026-12-27 11:40:02 [scraper.py:171] 🔗 [HN #8] URL: https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/
+INFO     2026-12-27 11:40:02 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-27 11:40:02 [scraper.py:170] 📥 [HN #9] I spent 4 days trying to fake a human mouse
+INFO     2026-12-27 11:40:02 [scraper.py:171] 🔗 [HN #9] URL: https://sylvestre.dev/blog/human-mouse-movement
+INFO     2026-12-27 11:40:02 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-27 11:40:02 [scraper.py:170] 📥 [HN #10] Dither is a programming language for creative coding
+INFO     2026-12-27 11:40:02 [scraper.py:171] 🔗 [HN #10] URL: https://dither-lang.netlify.app/
+INFO     2026-12-27 11:40:02 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-27 11:40:02 [scraper.py:178] 🎉 [HN] All done.
+
