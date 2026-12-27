@@ -50851,3 +50851,36 @@ INFO     2026-12-26 16:03:02 [scraper.py:171] 🔗 [HN #10] URL: https://www.hig
 INFO     2026-12-26 16:03:02 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-26 16:03:02 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-27 05:24:31 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-27 05:24:32 [scraper.py:170] 📥 [HN #1] Frontier AI arrives in laptop-sized open models approximately 11 months later
+INFO     2026-12-27 05:24:32 [scraper.py:171] 🔗 [HN #1] URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap
+INFO     2026-12-27 05:24:32 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-27 05:24:32 [scraper.py:170] 📥 [HN #2] Filling arbitrary shapes with non-overlapping procedural floral patterns
+INFO     2026-12-27 05:24:32 [scraper.py:171] 🔗 [HN #2] URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/
+INFO     2026-12-27 05:24:32 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-27 05:24:32 [scraper.py:170] 📥 [HN #3] Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence
+INFO     2026-12-27 05:24:32 [scraper.py:171] 🔗 [HN #3] URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and
+INFO     2026-12-27 05:24:32 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-27 05:24:32 [scraper.py:170] 📥 [HN #4] New Model Decay
+INFO     2026-12-27 05:24:32 [scraper.py:171] 🔗 [HN #4] URL: https://jeremycai.com/writing/new-model-decay
+INFO     2026-12-27 05:24:32 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-27 05:24:33 [scraper.py:170] 📥 [HN #5] Tell HN: Everyone is building something and no one is using anything
+INFO     2026-12-27 05:24:33 [scraper.py:171] 🔗 [HN #5] URL: https://news.ycombinator.com/item?id=51061881
+INFO     2026-12-27 05:24:33 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-27 05:24:33 [scraper.py:170] 📥 [HN #6] Offline 2026 IRS Schedule C bank CSV categorizer
+INFO     2026-12-27 05:24:33 [scraper.py:171] 🔗 [HN #6] URL: https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer
+INFO     2026-12-27 05:24:33 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-27 05:24:33 [scraper.py:170] 📥 [HN #7] Dither is a programming language for creative coding
+INFO     2026-12-27 05:24:33 [scraper.py:171] 🔗 [HN #7] URL: https://dither-lang.netlify.app/
+INFO     2026-12-27 05:24:33 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-27 05:24:33 [scraper.py:170] 📥 [HN #8] Show HN: An ESP32 Car Gauge
+INFO     2026-12-27 05:24:33 [scraper.py:171] 🔗 [HN #8] URL: https://github.com/zhengnanli/round-gauge
+INFO     2026-12-27 05:24:33 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-27 05:24:33 [scraper.py:170] 📥 [HN #9] UK Pirate Radio – Archive of British pirate radio stations
+INFO     2026-12-27 05:24:33 [scraper.py:171] 🔗 [HN #9] URL: https://ukpirateradio.co.uk/
+INFO     2026-12-27 05:24:33 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-27 05:24:34 [scraper.py:170] 📥 [HN #10] Is buffer overflow detection already clean in Qwen3-32B?
+INFO     2026-12-27 05:24:34 [scraper.py:171] 🔗 [HN #10] URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b
+INFO     2026-12-27 05:24:34 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-27 05:24:34 [scraper.py:178] 🎉 [HN] All done.
+
