@@ -50917,3 +50917,36 @@ INFO     2026-12-27 11:40:02 [scraper.py:171] 🔗 [HN #10] URL: https://dither-
 INFO     2026-12-27 11:40:02 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-27 11:40:02 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-27 16:49:56 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-27 16:49:57 [scraper.py:170] 📥 [HN #1] New Collision Attacks on SHA-512 (37- and 38-step practical collisions)
+INFO     2026-12-27 16:49:57 [scraper.py:171] 🔗 [HN #1] URL: https://eprint.iacr.org/2026/3595
+INFO     2026-12-27 16:49:57 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-27 16:49:57 [scraper.py:170] 📥 [HN #2] Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023
+INFO     2026-12-27 16:49:57 [scraper.py:171] 🔗 [HN #2] URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share
+INFO     2026-12-27 16:49:57 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-27 16:49:58 [scraper.py:170] 📥 [HN #3] Tinyapps.org: catalog of <1.44MB software for Windows and Mac
+INFO     2026-12-27 16:49:58 [scraper.py:171] 🔗 [HN #3] URL: https://tinyapps.org/
+INFO     2026-12-27 16:49:58 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-27 16:49:58 [scraper.py:170] 📥 [HN #4] Model_Citizens: 40th Chaos Communication Congress
+INFO     2026-12-27 16:49:58 [scraper.py:171] 🔗 [HN #4] URL: https://events.ccc.de/congress/2026/infos/startpage.html
+INFO     2026-12-27 16:49:58 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-27 16:49:58 [scraper.py:170] 📥 [HN #5] Asahi Linux Progress Linux 7.4
+INFO     2026-12-27 16:49:58 [scraper.py:171] 🔗 [HN #5] URL: https://asahilinux.org/2026/12/progress-report-7-4/
+INFO     2026-12-27 16:49:58 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-27 16:49:58 [scraper.py:170] 📥 [HN #6] He was one of the World's most wanted men. So he bought a west African country
+INFO     2026-12-27 16:49:58 [scraper.py:171] 🔗 [HN #6] URL: https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone
+INFO     2026-12-27 16:49:58 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-27 16:49:58 [scraper.py:170] 📥 [HN #7] I spent 4 days trying to fake a human mouse
+INFO     2026-12-27 16:49:58 [scraper.py:171] 🔗 [HN #7] URL: https://sylvestre.dev/blog/human-mouse-movement
+INFO     2026-12-27 16:49:58 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-27 16:49:59 [scraper.py:170] 📥 [HN #8] Tailremote, a WebRTC desktop streaming that fits on a floppy
+INFO     2026-12-27 16:49:59 [scraper.py:171] 🔗 [HN #8] URL: https://github.com/LewisOrton/tailremote
+INFO     2026-12-27 16:49:59 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-27 16:49:59 [scraper.py:170] 📥 [HN #9] Ask HN: What is your favorite deep, elegant, or beautiful explanation?
+INFO     2026-12-27 16:49:59 [scraper.py:171] 🔗 [HN #9] URL: https://news.ycombinator.com/item?id=51073273
+INFO     2026-12-27 16:49:59 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-27 16:49:59 [scraper.py:170] 📥 [HN #10] Dav1d 1.6.0 Concorde
+INFO     2026-12-27 16:49:59 [scraper.py:171] 🔗 [HN #10] URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/
+INFO     2026-12-27 16:49:59 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-27 16:49:59 [scraper.py:178] 🎉 [HN] All done.
+
