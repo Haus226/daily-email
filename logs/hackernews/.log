@@ -50983,3 +50983,36 @@ INFO     2026-12-28 05:54:13 [scraper.py:171] 🔗 [HN #10] URL: https://arxiv.o
 INFO     2026-12-28 05:54:13 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-28 05:54:13 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-28 14:00:18 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-28 14:00:19 [scraper.py:170] 📥 [HN #1] OpenSSH 10.7 Released
+INFO     2026-12-28 14:00:19 [scraper.py:171] 🔗 [HN #1] URL: https://www.openssh.org/releasenotes.html
+INFO     2026-12-28 14:00:19 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-28 14:00:19 [scraper.py:170] 📥 [HN #2] I'm Exhausted
+INFO     2026-12-28 14:00:19 [scraper.py:171] 🔗 [HN #2] URL: https://news.ycombinator.com/item?id=51083345
+INFO     2026-12-28 14:00:19 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-28 14:00:19 [scraper.py:170] 📥 [HN #3] SomebodyGPT – Humans Replace AI
+INFO     2026-12-28 14:00:19 [scraper.py:171] 🔗 [HN #3] URL: https://somebodygpt.com/
+INFO     2026-12-28 14:00:19 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-28 14:00:19 [scraper.py:170] 📥 [HN #4] Writing Leads to Thinking
+INFO     2026-12-28 14:00:19 [scraper.py:171] 🔗 [HN #4] URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/
+INFO     2026-12-28 14:00:19 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-28 14:00:19 [scraper.py:170] 📥 [HN #5] I Give Up on Games
+INFO     2026-12-28 14:00:19 [scraper.py:171] 🔗 [HN #5] URL: https://ivysly.com/blog/i-give-up-on-games
+INFO     2026-12-28 14:00:19 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-28 14:00:19 [scraper.py:170] 📥 [HN #6] M4 Max on Linux: up to 2.8× the battery life
+INFO     2026-12-28 14:00:19 [scraper.py:171] 🔗 [HN #6] URL: https://axxzywastaken.github.io/aurora-feed/
+INFO     2026-12-28 14:00:19 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-28 14:00:20 [scraper.py:170] 📥 [HN #7] NetHack 5.0.1
+INFO     2026-12-28 14:00:20 [scraper.py:171] 🔗 [HN #7] URL: https://www.nethack.org/common/index.html
+INFO     2026-12-28 14:00:20 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-28 14:00:20 [scraper.py:170] 📥 [HN #8] A SpaceX Odyssey: Hacking the Starlink User Terminal
+INFO     2026-12-28 14:00:20 [scraper.py:171] 🔗 [HN #8] URL: https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/
+INFO     2026-12-28 14:00:20 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-28 14:00:20 [scraper.py:170] 📥 [HN #9] Joining Thinking Machines
+INFO     2026-12-28 14:00:20 [scraper.py:171] 🔗 [HN #9] URL: https://www.andyrdt.com/posts/joining-thinking-machines
+INFO     2026-12-28 14:00:20 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-28 14:00:20 [scraper.py:170] 📥 [HN #10] FastAPI now supports MCP (powered by FastMCP)
+INFO     2026-12-28 14:00:20 [scraper.py:171] 🔗 [HN #10] URL: https://fastapi.tiangolo.com/tutorial/mcp/
+INFO     2026-12-28 14:00:20 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-28 14:00:20 [scraper.py:178] 🎉 [HN] All done.
+
