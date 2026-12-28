@@ -50950,3 +50950,36 @@ INFO     2026-12-27 16:49:59 [scraper.py:171] 🔗 [HN #10] URL: https://jbkempf
 INFO     2026-12-27 16:49:59 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-27 16:49:59 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-28 05:54:09 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-28 05:54:10 [scraper.py:170] 📥 [HN #1] M4 Max on Linux: up to 2.8× the battery life
+INFO     2026-12-28 05:54:10 [scraper.py:171] 🔗 [HN #1] URL: https://axxzywastaken.github.io/aurora-feed/
+INFO     2026-12-28 05:54:10 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-28 05:54:10 [scraper.py:170] 📥 [HN #2] Writing Leads to Thinking
+INFO     2026-12-28 05:54:10 [scraper.py:171] 🔗 [HN #2] URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/
+INFO     2026-12-28 05:54:10 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-28 05:54:11 [scraper.py:170] 📥 [HN #3] Pulling up the ladder, locking down the future
+INFO     2026-12-28 05:54:11 [scraper.py:171] 🔗 [HN #3] URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/
+INFO     2026-12-28 05:54:11 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-28 05:54:11 [scraper.py:170] 📥 [HN #4] Anthropic engineer confirms putting a trojan in Claude Desktop
+INFO     2026-12-28 05:54:12 [scraper.py:171] 🔗 [HN #4] URL: https://twitter.com/addyosmani/status/2137276318526148657
+INFO     2026-12-28 05:54:12 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-28 05:54:12 [scraper.py:170] 📥 [HN #5] University of Arizona Systems Down After Cybersecurity Incident
+INFO     2026-12-28 05:54:12 [scraper.py:171] 🔗 [HN #5] URL: https://it.arizona.edu/incident
+INFO     2026-12-28 05:54:12 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-28 05:54:12 [scraper.py:170] 📥 [HN #6] Ask HN: What are you building in your Christmas holidays?
+INFO     2026-12-28 05:54:12 [scraper.py:171] 🔗 [HN #6] URL: https://news.ycombinator.com/item?id=51080177
+INFO     2026-12-28 05:54:12 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-28 05:54:12 [scraper.py:170] 📥 [HN #7] Ansible Galaxy down over 24 hours, no ETA for recovery
+INFO     2026-12-28 05:54:12 [scraper.py:171] 🔗 [HN #7] URL: https://status.ansible.community
+INFO     2026-12-28 05:54:12 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-28 05:54:12 [scraper.py:170] 📥 [HN #8] AI in 2050: Three obsessions and a utopia
+INFO     2026-12-28 05:54:12 [scraper.py:171] 🔗 [HN #8] URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/
+INFO     2026-12-28 05:54:12 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-28 05:54:13 [scraper.py:170] 📥 [HN #9] JSON Huang: an algorithm for parsing JSON on GPUs
+INFO     2026-12-28 05:54:13 [scraper.py:171] 🔗 [HN #9] URL: http://chunkofcoal.com/posts/gpu-json/
+INFO     2026-12-28 05:54:13 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-28 05:54:13 [scraper.py:170] 📥 [HN #10] Researchers use RH lean formalization to leap frog Qwens's math abilities
+INFO     2026-12-28 05:54:13 [scraper.py:171] 🔗 [HN #10] URL: https://arxiv.org/abs/2612.32252
+INFO     2026-12-28 05:54:13 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-28 05:54:13 [scraper.py:178] 🎉 [HN] All done.
+
