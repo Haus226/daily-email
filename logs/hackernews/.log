@@ -51049,3 +51049,36 @@ INFO     2026-12-28 20:38:43 [scraper.py:171] 🔗 [HN #10] URL: https://events.
 INFO     2026-12-28 20:38:43 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-28 20:38:43 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-29 06:53:02 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-29 06:53:03 [scraper.py:170] 📥 [HN #1] Removing a fraud prevention test from Claude
+INFO     2026-12-29 06:53:03 [scraper.py:171] 🔗 [HN #1] URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+INFO     2026-12-29 06:53:03 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-29 06:53:03 [scraper.py:170] 📥 [HN #2] AI Is Making Everything Sound the Same
+INFO     2026-12-29 06:53:03 [scraper.py:171] 🔗 [HN #2] URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/
+INFO     2026-12-29 06:53:03 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-29 06:53:03 [scraper.py:170] 📥 [HN #3] rm -rf /usr (2011)
+INFO     2026-12-29 06:53:03 [scraper.py:171] 🔗 [HN #3] URL: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123
+INFO     2026-12-29 06:53:03 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-29 06:53:03 [scraper.py:170] 📥 [HN #4] Humane
+INFO     2026-12-29 06:53:03 [scraper.py:171] 🔗 [HN #4] URL: https://www.yanirnulman.com/humane
+INFO     2026-12-29 06:53:03 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-29 06:53:03 [scraper.py:170] 📥 [HN #5] Claymation with Three.js
+INFO     2026-12-29 06:53:03 [scraper.py:171] 🔗 [HN #5] URL: https://github.com/fournarin/claymation
+INFO     2026-12-29 06:53:03 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-29 06:53:03 [scraper.py:170] 📥 [HN #6] OpenRouter for Uncensored Models
+INFO     2026-12-29 06:53:03 [scraper.py:171] 🔗 [HN #6] URL: https://openuncensored.com
+INFO     2026-12-29 06:53:03 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-29 06:53:04 [scraper.py:170] 📥 [HN #7] NetBSD: The operating system that refuses to retire
+INFO     2026-12-29 06:53:04 [scraper.py:171] 🔗 [HN #7] URL: https://yespress.io/netbsd
+INFO     2026-12-29 06:53:04 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-29 06:53:04 [scraper.py:170] 📥 [HN #8] The Mind of a DeepSeek Engineer
+INFO     2026-12-29 06:53:04 [scraper.py:171] 🔗 [HN #8] URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
+INFO     2026-12-29 06:53:04 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-29 06:53:04 [scraper.py:170] 📥 [HN #9] What will enter the public domain in 2027?
+INFO     2026-12-29 06:53:04 [scraper.py:171] 🔗 [HN #9] URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/
+INFO     2026-12-29 06:53:04 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-29 06:53:04 [scraper.py:170] 📥 [HN #10] Major breach of Ansible's official registry
+INFO     2026-12-29 06:53:04 [scraper.py:171] 🔗 [HN #10] URL: https://lava.security/blog/ansible-galaxy-compromise
+INFO     2026-12-29 06:53:04 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-29 06:53:04 [scraper.py:178] 🎉 [HN] All done.
+
