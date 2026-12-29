@@ -26383,3 +26383,24 @@ INFO     2026-12-29 06:53:03 [scraper.py:154] ✅ [EO] Successfully fetched.
 
 INFO     2026-12-29 06:53:03 [scraper.py:154] ✅ [EO] Successfully fetched.
 
+INFO     2026-12-29 13:24:19 [scraper.py:111] 🚀 [EO] Starting to fetch Earth Observatory Image of the Day
+INFO     2026-12-29 13:24:22 [scraper.py:76] 🚀 [EO] Starting to fetch LLM Summary
+INFO     2026-12-29 13:24:22 [scraper.py:97] 🤖 [EO] LLM Summary fetched successfully: No summary available
+INFO     2026-12-29 13:24:22 [scraper.py:133] 📥 [EO] Title: Counting Down to 2027: Three
+INFO     2026-12-29 13:24:22 [scraper.py:134] 🖼️ [EO] Image URL: https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdownthree_oli_20140906_th.jpg?fit=clip&w=300&h=200
+INFO     2026-12-29 13:24:22 [scraper.py:154] ✅ [EO] Successfully fetched.
+
+INFO     2026-12-29 13:24:22 [scraper.py:111] 🚀 [EO] Starting to fetch Earth Observatory Image of the Day
+INFO     2026-12-29 13:24:22 [scraper.py:111] 🚀 [EO] Starting to fetch Earth Observatory Image of the Day
+INFO     2026-12-29 13:24:22 [scraper.py:76] 🚀 [EO] Starting to fetch LLM Summary
+INFO     2026-12-29 13:24:22 [scraper.py:76] 🚀 [EO] Starting to fetch LLM Summary
+INFO     2026-12-29 13:24:22 [scraper.py:97] 🤖 [EO] LLM Summary fetched successfully: No summary available
+INFO     2026-12-29 13:24:22 [scraper.py:97] 🤖 [EO] LLM Summary fetched successfully: No summary available
+INFO     2026-12-29 13:24:22 [scraper.py:133] 📥 [EO] Title: Counting Down to 2027: Three
+INFO     2026-12-29 13:24:22 [scraper.py:133] 📥 [EO] Title: Counting Down to 2027: Three
+INFO     2026-12-29 13:24:22 [scraper.py:134] 🖼️ [EO] Image URL: https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdownthree_oli_20140906_th.jpg?fit=clip&w=300&h=200
+INFO     2026-12-29 13:24:22 [scraper.py:134] 🖼️ [EO] Image URL: https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdownthree_oli_20140906_th.jpg?fit=clip&w=300&h=200
+INFO     2026-12-29 13:24:22 [scraper.py:154] ✅ [EO] Successfully fetched.
+
+INFO     2026-12-29 13:24:22 [scraper.py:154] ✅ [EO] Successfully fetched.
+

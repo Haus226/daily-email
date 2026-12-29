@@ -51082,3 +51082,36 @@ INFO     2026-12-29 06:53:04 [scraper.py:171] 🔗 [HN #10] URL: https://lava.se
 INFO     2026-12-29 06:53:04 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-29 06:53:04 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-29 13:24:22 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-29 13:24:22 [scraper.py:170] 📥 [HN #1] Sony updates PlayStation privacy policy with AI rules users can't opt out of
+INFO     2026-12-29 13:24:22 [scraper.py:171] 🔗 [HN #1] URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html
+INFO     2026-12-29 13:24:22 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-29 13:24:22 [scraper.py:170] 📥 [HN #2] Those times the US military tried to shoot down the planet Venus
+INFO     2026-12-29 13:24:22 [scraper.py:171] 🔗 [HN #2] URL: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html
+INFO     2026-12-29 13:24:22 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-29 13:24:22 [scraper.py:170] 📥 [HN #3] Removing a fraud prevention test from Claude
+INFO     2026-12-29 13:24:22 [scraper.py:171] 🔗 [HN #3] URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+INFO     2026-12-29 13:24:22 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-29 13:24:22 [scraper.py:170] 📥 [HN #4] Anthropic removes Claude feature that silently scanned your devices
+INFO     2026-12-29 13:24:22 [scraper.py:171] 🔗 [HN #4] URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
+INFO     2026-12-29 13:24:22 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-29 13:24:23 [scraper.py:170] 📥 [HN #5] OpenRouter for Uncensored Models
+INFO     2026-12-29 13:24:23 [scraper.py:171] 🔗 [HN #5] URL: https://openuncensored.com
+INFO     2026-12-29 13:24:23 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-29 13:24:23 [scraper.py:170] 📥 [HN #6] Taming Reward Seeking in Inkling 2 Small and Mini
+INFO     2026-12-29 13:24:23 [scraper.py:171] 🔗 [HN #6] URL: https://thinkingmachines.ai/blog/taming-reward-seeking/
+INFO     2026-12-29 13:24:23 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-29 13:24:23 [scraper.py:170] 📥 [HN #7] The Mind of a DeepSeek Engineer
+INFO     2026-12-29 13:24:23 [scraper.py:171] 🔗 [HN #7] URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
+INFO     2026-12-29 13:24:23 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-29 13:24:23 [scraper.py:170] 📥 [HN #8] ReBIOS: Get legacy BIOS back on UEFI-only systems
+INFO     2026-12-29 13:24:23 [scraper.py:171] 🔗 [HN #8] URL: https://github.com/ReBIOS-Project/ReBIOS
+INFO     2026-12-29 13:24:23 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-29 13:24:23 [scraper.py:170] 📥 [HN #9] Claymation with Three.js
+INFO     2026-12-29 13:24:23 [scraper.py:171] 🔗 [HN #9] URL: https://github.com/fournarin/claymation
+INFO     2026-12-29 13:24:23 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-29 13:24:23 [scraper.py:170] 📥 [HN #10] Ask HN: Why Build a Software Factory?
+INFO     2026-12-29 13:24:23 [scraper.py:171] 🔗 [HN #10] URL: https://news.ycombinator.com/item?id=51103021
+INFO     2026-12-29 13:24:23 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-29 13:24:23 [scraper.py:178] 🎉 [HN] All done.
+
