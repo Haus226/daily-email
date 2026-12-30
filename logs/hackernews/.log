@@ -51214,3 +51214,36 @@ INFO     2026-12-30 12:39:51 [scraper.py:171] 🔗 [HN #10] URL: https://krebson
 INFO     2026-12-30 12:39:51 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-30 12:39:51 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-30 22:12:36 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-30 22:12:36 [scraper.py:170] 📥 [HN #1] Ladybird is now available for Windows
+INFO     2026-12-30 22:12:36 [scraper.py:171] 🔗 [HN #1] URL: https://ladybird.org/posts/windows-alpha/
+INFO     2026-12-30 22:12:36 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-30 22:12:37 [scraper.py:170] 📥 [HN #2] How LLMs work, an intuitive and visual guide
+INFO     2026-12-30 22:12:37 [scraper.py:171] 🔗 [HN #2] URL: https://www.jonathanlhuang.com/llms/
+INFO     2026-12-30 22:12:37 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-30 22:12:37 [scraper.py:170] 📥 [HN #3] RSS is the best social media network/platform/protocol, here's why
+INFO     2026-12-30 22:12:37 [scraper.py:171] 🔗 [HN #3] URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html
+INFO     2026-12-30 22:12:37 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-30 22:12:37 [scraper.py:170] 📥 [HN #4] Ask HN: Is requiring Full Disk Access for a coding test normal now?
+INFO     2026-12-30 22:12:37 [scraper.py:171] 🔗 [HN #4] URL: https://news.ycombinator.com/item?id=51090202
+INFO     2026-12-30 22:12:37 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-30 22:12:37 [scraper.py:170] 📥 [HN #5] Shrooms.md – recreational drugs for your agent
+INFO     2026-12-30 22:12:37 [scraper.py:171] 🔗 [HN #5] URL: https://github.com/xraymemory/shrooms.md
+INFO     2026-12-30 22:12:37 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-30 22:12:37 [scraper.py:170] 📥 [HN #6] Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean
+INFO     2026-12-30 22:12:37 [scraper.py:171] 🔗 [HN #6] URL: https://massr.net/maths/two-synthetic-rh/
+INFO     2026-12-30 22:12:37 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-30 22:12:37 [scraper.py:170] 📥 [HN #7] Cryptography's Main-Character-Syndrome Problem
+INFO     2026-12-30 22:12:37 [scraper.py:171] 🔗 [HN #7] URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html
+INFO     2026-12-30 22:12:37 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-30 22:12:38 [scraper.py:170] 📥 [HN #8] Down the USB-C rabbit hole
+INFO     2026-12-30 22:12:38 [scraper.py:171] 🔗 [HN #8] URL: https://chuck.is/usb-c/
+INFO     2026-12-30 22:12:38 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-30 22:12:38 [scraper.py:170] 📥 [HN #9] Terminal Graphics Kit
+INFO     2026-12-30 22:12:38 [scraper.py:171] 🔗 [HN #9] URL: https://www.tgk.dev/
+INFO     2026-12-30 22:12:38 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-30 22:12:38 [scraper.py:170] 📥 [HN #10] My Dinner with Rasputin (1924)
+INFO     2026-12-30 22:12:38 [scraper.py:171] 🔗 [HN #10] URL: https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/
+INFO     2026-12-30 22:12:38 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-30 22:12:38 [scraper.py:178] 🎉 [HN] All done.
+
