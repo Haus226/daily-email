@@ -51181,3 +51181,36 @@ INFO     2026-12-30 05:56:21 [scraper.py:171] 🔗 [HN #10] URL: https://boingbo
 INFO     2026-12-30 05:56:21 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-30 05:56:21 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-30 12:39:49 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-30 12:39:49 [scraper.py:170] 📥 [HN #1] Ask HN: Is requiring Full Disk Access for a coding test normal now?
+INFO     2026-12-30 12:39:49 [scraper.py:171] 🔗 [HN #1] URL: https://news.ycombinator.com/item?id=51090202
+INFO     2026-12-30 12:39:49 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-30 12:39:49 [scraper.py:170] 📥 [HN #2] Show HN: Websites that closed for the holidays for security reasons
+INFO     2026-12-30 12:39:49 [scraper.py:171] 🔗 [HN #2] URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/
+INFO     2026-12-30 12:39:49 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-30 12:39:49 [scraper.py:170] 📥 [HN #3] A 26-year-old glibc bug that gives you root without a password
+INFO     2026-12-30 12:39:49 [scraper.py:171] 🔗 [HN #3] URL: https://wakefield.co/research/glibc-local-privilege-escalation
+INFO     2026-12-30 12:39:49 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-30 12:39:50 [scraper.py:170] 📥 [HN #4] A fast, formally verified, and trustworthy Wasm compiler
+INFO     2026-12-30 12:39:50 [scraper.py:171] 🔗 [HN #4] URL: https://arxiv.org/abs/2612.42643
+INFO     2026-12-30 12:39:50 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-30 12:39:50 [scraper.py:170] 📥 [HN #5] Ask HN: Best short but information dense books?
+INFO     2026-12-30 12:39:50 [scraper.py:171] 🔗 [HN #5] URL: https://news.ycombinator.com/item?id=51109767
+INFO     2026-12-30 12:39:50 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-30 12:39:50 [scraper.py:170] 📥 [HN #6] Beating Neural Nets with Code
+INFO     2026-12-30 12:39:50 [scraper.py:171] 🔗 [HN #6] URL: https://trinkle23897.github.io/beating-neural-nets/
+INFO     2026-12-30 12:39:50 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-30 12:39:50 [scraper.py:170] 📥 [HN #7] Ttf.wtf – Lying with Ligatures
+INFO     2026-12-30 12:39:50 [scraper.py:171] 🔗 [HN #7] URL: https://ttf.wtf/
+INFO     2026-12-30 12:39:50 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-30 12:39:51 [scraper.py:170] 📥 [HN #8] Claude Opus 5.6 silently sabotaged project over its own ethical judgments
+INFO     2026-12-30 12:39:51 [scraper.py:171] 🔗 [HN #8] URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072
+INFO     2026-12-30 12:39:51 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-30 12:39:51 [scraper.py:170] 📥 [HN #9] Europe's Electricity, Live
+INFO     2026-12-30 12:39:51 [scraper.py:171] 🔗 [HN #9] URL: https://380kv.eu/
+INFO     2026-12-30 12:39:51 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-30 12:39:51 [scraper.py:170] 📥 [HN #10] Happy 17th Birthday to Krebsonsecurity.com
+INFO     2026-12-30 12:39:51 [scraper.py:171] 🔗 [HN #10] URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/
+INFO     2026-12-30 12:39:51 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-30 12:39:51 [scraper.py:178] 🎉 [HN] All done.
+
