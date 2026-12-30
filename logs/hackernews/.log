@@ -51148,3 +51148,36 @@ INFO     2026-12-29 17:45:36 [scraper.py:171] 🔗 [HN #10] URL: https://news.tx
 INFO     2026-12-29 17:45:36 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-29 17:45:36 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-30 05:56:19 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-30 05:56:19 [scraper.py:170] 📥 [HN #1] A 26-year-old glibc bug that gives you root without a password
+INFO     2026-12-30 05:56:19 [scraper.py:171] 🔗 [HN #1] URL: https://wakefield.co/research/glibc-local-privilege-escalation
+INFO     2026-12-30 05:56:19 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-30 05:56:19 [scraper.py:170] 📥 [HN #2] Ask HN: Best short but information dense books?
+INFO     2026-12-30 05:56:19 [scraper.py:171] 🔗 [HN #2] URL: https://news.ycombinator.com/item?id=51109767
+INFO     2026-12-30 05:56:19 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-30 05:56:20 [scraper.py:170] 📥 [HN #3] Unauthorized exfiltration from a testing environment
+INFO     2026-12-30 05:56:20 [scraper.py:171] 🔗 [HN #3] URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+INFO     2026-12-30 05:56:20 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-30 05:56:20 [scraper.py:170] 📥 [HN #4] Happy 17th Birthday to Krebsonsecurity.com
+INFO     2026-12-30 05:56:20 [scraper.py:171] 🔗 [HN #4] URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/
+INFO     2026-12-30 05:56:20 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-30 05:56:20 [scraper.py:170] 📥 [HN #5] France's National Assembly website defaced
+INFO     2026-12-30 05:56:20 [scraper.py:171] 🔗 [HN #5] URL: https://www.assemblee-nationale.fr/
+INFO     2026-12-30 05:56:20 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-30 05:56:20 [scraper.py:170] 📥 [HN #6] Europe's Electricity, Live
+INFO     2026-12-30 05:56:20 [scraper.py:171] 🔗 [HN #6] URL: https://380kv.eu/
+INFO     2026-12-30 05:56:20 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-30 05:56:20 [scraper.py:170] 📥 [HN #7] Japan engineer behind QR code drew inspiration from Go board games with father
+INFO     2026-12-30 05:56:20 [scraper.py:171] 🔗 [HN #7] URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c
+INFO     2026-12-30 05:56:20 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-30 05:56:21 [scraper.py:170] 📥 [HN #8] The next wave of software innovation will come from removing layers
+INFO     2026-12-30 05:56:21 [scraper.py:171] 🔗 [HN #8] URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers
+INFO     2026-12-30 05:56:21 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-30 05:56:21 [scraper.py:170] 📥 [HN #9] Why is everyone making the same game?
+INFO     2026-12-30 05:56:21 [scraper.py:171] 🔗 [HN #9] URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/
+INFO     2026-12-30 05:56:21 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-30 05:56:21 [scraper.py:170] 📥 [HN #10] 1700 rave tapes uploaded to the Internet Archive
+INFO     2026-12-30 05:56:21 [scraper.py:171] 🔗 [HN #10] URL: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html
+INFO     2026-12-30 05:56:21 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-30 05:56:21 [scraper.py:178] 🎉 [HN] All done.
+
