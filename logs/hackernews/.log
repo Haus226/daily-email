@@ -51280,3 +51280,36 @@ INFO     2026-12-31 05:57:43 [scraper.py:171] 🔗 [HN #10] URL: https://github.
 INFO     2026-12-31 05:57:43 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2026-12-31 05:57:43 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2026-12-31 12:56:40 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2026-12-31 12:56:40 [scraper.py:170] 📥 [HN #1] Claude Sift Beacon Evidence
+INFO     2026-12-31 12:56:40 [scraper.py:171] 🔗 [HN #1] URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence
+INFO     2026-12-31 12:56:40 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2026-12-31 12:56:40 [scraper.py:170] 📥 [HN #2] Tell HN: Happy New Year
+INFO     2026-12-31 12:56:40 [scraper.py:171] 🔗 [HN #2] URL: https://news.ycombinator.com/item?id=51130763
+INFO     2026-12-31 12:56:40 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2026-12-31 12:56:41 [scraper.py:170] 📥 [HN #3] Chromium, The open-source web browser Google Chrome is built from, is in F-Droid
+INFO     2026-12-31 12:56:41 [scraper.py:171] 🔗 [HN #3] URL: https://f-droid.org/packages/org.chromium.chrome.fdroid/
+INFO     2026-12-31 12:56:41 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2026-12-31 12:56:41 [scraper.py:170] 📥 [HN #4] Cryptographic Algorithm Transitions
+INFO     2026-12-31 12:56:41 [scraper.py:171] 🔗 [HN #4] URL: https://csrc.nist.gov/projects/crypto-transitions
+INFO     2026-12-31 12:56:41 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2026-12-31 12:56:41 [scraper.py:170] 📥 [HN #5] Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate
+INFO     2026-12-31 12:56:41 [scraper.py:171] 🔗 [HN #5] URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite
+INFO     2026-12-31 12:56:41 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2026-12-31 12:56:41 [scraper.py:170] 📥 [HN #6] Performance Prompts
+INFO     2026-12-31 12:56:41 [scraper.py:171] 🔗 [HN #6] URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html
+INFO     2026-12-31 12:56:41 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2026-12-31 12:56:41 [scraper.py:170] 📥 [HN #7] ARTEX attacks and how to stop them
+INFO     2026-12-31 12:56:41 [scraper.py:171] 🔗 [HN #7] URL: https://stopartex.com/ttps
+INFO     2026-12-31 12:56:41 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2026-12-31 12:56:41 [scraper.py:170] 📥 [HN #8] Ladybird is now available for Windows
+INFO     2026-12-31 12:56:41 [scraper.py:171] 🔗 [HN #8] URL: https://ladybird.org/posts/windows-alpha/
+INFO     2026-12-31 12:56:41 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2026-12-31 12:56:42 [scraper.py:170] 📥 [HN #9] Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP
+INFO     2026-12-31 12:56:42 [scraper.py:171] 🔗 [HN #9] URL: https://github.com/sunmodza/picgrep
+INFO     2026-12-31 12:56:42 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2026-12-31 12:56:42 [scraper.py:170] 📥 [HN #10] I just stole $960 from the lemmy.1095.me spambots
+INFO     2026-12-31 12:56:42 [scraper.py:171] 🔗 [HN #10] URL: https://fedia.io/m/fediverse@lemmy.world/t/4716636
+INFO     2026-12-31 12:56:42 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2026-12-31 12:56:42 [scraper.py:178] 🎉 [HN] All done.
+
