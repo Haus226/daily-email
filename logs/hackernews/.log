@@ -51412,3 +51412,36 @@ INFO     2027-01-01 13:29:37 [scraper.py:171] 🔗 [HN #10] URL: https://news.yc
 INFO     2027-01-01 13:29:37 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2027-01-01 13:29:37 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2027-01-01 17:58:08 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2027-01-01 17:58:09 [scraper.py:170] 📥 [HN #1] TRELLIS.3
+INFO     2027-01-01 17:58:09 [scraper.py:171] 🔗 [HN #1] URL: https://microsoft.github.io/TRELLIS.3/
+INFO     2027-01-01 17:58:09 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2027-01-01 17:58:09 [scraper.py:170] 📥 [HN #2] localhost has automatic subdomains
+INFO     2027-01-01 17:58:09 [scraper.py:171] 🔗 [HN #2] URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/
+INFO     2027-01-01 17:58:09 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2027-01-01 17:58:09 [scraper.py:170] 📥 [HN #3] What if the bottleneck is software demand, not supply?
+INFO     2027-01-01 17:58:09 [scraper.py:171] 🔗 [HN #3] URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/
+INFO     2027-01-01 17:58:09 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2027-01-01 17:58:09 [scraper.py:170] 📥 [HN #4] Crusader Kings III and AI Use
+INFO     2027-01-01 17:58:09 [scraper.py:171] 🔗 [HN #4] URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/
+INFO     2027-01-01 17:58:09 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2027-01-01 17:58:09 [scraper.py:170] 📥 [HN #5] Public Domain Day 2027 in Literature
+INFO     2027-01-01 17:58:09 [scraper.py:171] 🔗 [HN #5] URL: https://standardebooks.org/blog/public-domain-day-2027
+INFO     2027-01-01 17:58:09 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2027-01-01 17:58:10 [scraper.py:170] 📥 [HN #6] Chongqing on Cyberpunk 35mm
+INFO     2027-01-01 17:58:10 [scraper.py:171] 🔗 [HN #6] URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/
+INFO     2027-01-01 17:58:10 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2027-01-01 17:58:10 [scraper.py:170] 📥 [HN #7] Functor, Applicative, Monad
+INFO     2027-01-01 17:58:10 [scraper.py:171] 🔗 [HN #7] URL: https://vitez.me/functor-applicative-monad
+INFO     2027-01-01 17:58:10 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2027-01-01 17:58:10 [scraper.py:170] 📥 [HN #8] Silicon Valley's obsession with AI looks a lot like religion (2024)
+INFO     2027-01-01 17:58:10 [scraper.py:171] 🔗 [HN #8] URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/
+INFO     2027-01-01 17:58:10 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2027-01-01 17:58:10 [scraper.py:170] 📥 [HN #9] Statular (YC S23) Is Hiring a Founding Legal Engineer
+INFO     2027-01-01 17:58:10 [scraper.py:171] 🔗 [HN #9] URL: https://www.workatastartup.com/jobs/130666
+INFO     2027-01-01 17:58:10 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2027-01-01 17:58:10 [scraper.py:170] 📥 [HN #10] Newer Claude seems more willing to implement user tracking
+INFO     2027-01-01 17:58:10 [scraper.py:171] 🔗 [HN #10] URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking
+INFO     2027-01-01 17:58:10 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2027-01-01 17:58:10 [scraper.py:178] 🎉 [HN] All done.
+
