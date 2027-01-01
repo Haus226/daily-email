@@ -51379,3 +51379,36 @@ INFO     2027-01-01 06:25:09 [scraper.py:171] 🔗 [HN #10] URL: https://history
 INFO     2027-01-01 06:25:09 [scraper.py:174] ✅ [HN #10] Done ✅
 INFO     2027-01-01 06:25:09 [scraper.py:178] 🎉 [HN] All done.
 
+INFO     2027-01-01 13:29:35 [scraper.py:161] 🚀 [HN] Starting to fetch Hacker News
+INFO     2027-01-01 13:29:35 [scraper.py:170] 📥 [HN #1] Codex Desktop sends raw Git diffs to analytics with analytics disabled
+INFO     2027-01-01 13:29:35 [scraper.py:171] 🔗 [HN #1] URL: https://github.com/openai/codex/issues/71902
+INFO     2027-01-01 13:29:35 [scraper.py:174] ✅ [HN #1] Done ✅
+INFO     2027-01-01 13:29:35 [scraper.py:170] 📥 [HN #2] localhost has automatic subdomains
+INFO     2027-01-01 13:29:35 [scraper.py:171] 🔗 [HN #2] URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/
+INFO     2027-01-01 13:29:35 [scraper.py:174] ✅ [HN #2] Done ✅
+INFO     2027-01-01 13:29:35 [scraper.py:170] 📥 [HN #3] The Last Shelf – A Project to Decentralize Anna's Archive
+INFO     2027-01-01 13:29:35 [scraper.py:171] 🔗 [HN #3] URL: https://thelastshelf.org/
+INFO     2027-01-01 13:29:35 [scraper.py:174] ✅ [HN #3] Done ✅
+INFO     2027-01-01 13:29:35 [scraper.py:170] 📥 [HN #4] A toy phone sold on Amazon had a hidden program in it to check in and send texts
+INFO     2027-01-01 13:29:35 [scraper.py:171] 🔗 [HN #4] URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home
+INFO     2027-01-01 13:29:35 [scraper.py:174] ✅ [HN #4] Done ✅
+INFO     2027-01-01 13:29:36 [scraper.py:170] 📥 [HN #5] How not to release historic source code
+INFO     2027-01-01 13:29:36 [scraper.py:171] 🔗 [HN #5] URL: https://www.os2museum.com/wp/how-not-to-release-historic-source-code/
+INFO     2027-01-01 13:29:36 [scraper.py:174] ✅ [HN #5] Done ✅
+INFO     2027-01-01 13:29:36 [scraper.py:170] 📥 [HN #6] Dow dumped record amount of likely cancer-causing toxin into Mississippi River
+INFO     2027-01-01 13:29:36 [scraper.py:171] 🔗 [HN #6] URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/
+INFO     2027-01-01 13:29:36 [scraper.py:174] ✅ [HN #6] Done ✅
+INFO     2027-01-01 13:29:36 [scraper.py:170] 📥 [HN #7] Tell HN: You can't ever change your Anthropic email
+INFO     2027-01-01 13:29:36 [scraper.py:171] 🔗 [HN #7] URL: https://news.ycombinator.com/item?id=51145835
+INFO     2027-01-01 13:29:36 [scraper.py:174] ✅ [HN #7] Done ✅
+INFO     2027-01-01 13:29:36 [scraper.py:170] 📥 [HN #8] River-1-Base: 2.66T-parameter open-weight model
+INFO     2027-01-01 13:29:36 [scraper.py:171] 🔗 [HN #8] URL: https://river.ai/river-1-base
+INFO     2027-01-01 13:29:36 [scraper.py:174] ✅ [HN #8] Done ✅
+INFO     2027-01-01 13:29:36 [scraper.py:170] 📥 [HN #9] Ask HN: What career will you switch to when AI replaces developers?
+INFO     2027-01-01 13:29:36 [scraper.py:171] 🔗 [HN #9] URL: https://news.ycombinator.com/item?id=51146328
+INFO     2027-01-01 13:29:36 [scraper.py:174] ✅ [HN #9] Done ✅
+INFO     2027-01-01 13:29:37 [scraper.py:170] 📥 [HN #10] Tell HN: Opus 5.5 is aggressively checking licenses
+INFO     2027-01-01 13:29:37 [scraper.py:171] 🔗 [HN #10] URL: https://news.ycombinator.com/item?id=51139671
+INFO     2027-01-01 13:29:37 [scraper.py:174] ✅ [HN #10] Done ✅
+INFO     2027-01-01 13:29:37 [scraper.py:178] 🎉 [HN] All done.
+
