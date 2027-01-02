@@ -26614,3 +26614,24 @@ INFO     2027-01-01 17:58:09 [scraper.py:154] ✅ [EO] Successfully fetched.
 
 INFO     2027-01-01 17:58:09 [scraper.py:154] ✅ [EO] Successfully fetched.
 
+INFO     2027-01-02 05:48:11 [scraper.py:111] 🚀 [EO] Starting to fetch Earth Observatory Image of the Day
+INFO     2027-01-02 05:48:12 [scraper.py:76] 🚀 [EO] Starting to fetch LLM Summary
+INFO     2027-01-02 05:48:13 [scraper.py:97] 🤖 [EO] LLM Summary fetched successfully: No summary available
+INFO     2027-01-02 05:48:13 [scraper.py:133] 📥 [EO] Title: 2027 and Still Counting
+INFO     2027-01-02 05:48:13 [scraper.py:134] 🖼️ [EO] Image URL: https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306_th.jpg?fit=clip&w=300&h=200
+INFO     2027-01-02 05:48:13 [scraper.py:154] ✅ [EO] Successfully fetched.
+
+INFO     2027-01-02 05:48:13 [scraper.py:111] 🚀 [EO] Starting to fetch Earth Observatory Image of the Day
+INFO     2027-01-02 05:48:13 [scraper.py:111] 🚀 [EO] Starting to fetch Earth Observatory Image of the Day
+INFO     2027-01-02 05:48:14 [scraper.py:76] 🚀 [EO] Starting to fetch LLM Summary
+INFO     2027-01-02 05:48:14 [scraper.py:76] 🚀 [EO] Starting to fetch LLM Summary
+INFO     2027-01-02 05:48:14 [scraper.py:97] 🤖 [EO] LLM Summary fetched successfully: No summary available
+INFO     2027-01-02 05:48:14 [scraper.py:97] 🤖 [EO] LLM Summary fetched successfully: No summary available
+INFO     2027-01-02 05:48:14 [scraper.py:133] 📥 [EO] Title: 2027 and Still Counting
+INFO     2027-01-02 05:48:14 [scraper.py:133] 📥 [EO] Title: 2027 and Still Counting
+INFO     2027-01-02 05:48:14 [scraper.py:134] 🖼️ [EO] Image URL: https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306_th.jpg?fit=clip&w=300&h=200
+INFO     2027-01-02 05:48:14 [scraper.py:134] 🖼️ [EO] Image URL: https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306_th.jpg?fit=clip&w=300&h=200
+INFO     2027-01-02 05:48:14 [scraper.py:154] ✅ [EO] Successfully fetched.
+
+INFO     2027-01-02 05:48:14 [scraper.py:154] ✅ [EO] Successfully fetched.
+
